@@ -1,59 +1,59 @@
 {
-  "lastChecked": "2026-11-28T14:02:29.336Z",
+  "lastChecked": "2026-11-29T14:05:07.820Z",
   "companies": {
     "lbl-corp": {
       "PLA": "out",
       "PETG": "in",
-      "checkedAt": "2026-11-28T14:02:29.336Z"
+      "checkedAt": "2026-11-29T14:05:07.820Z"
     },
     "monofilament": {
       "PLA": "in",
       "PETG": "in",
       "ABS": "in",
-      "checkedAt": "2026-11-28T14:02:29.336Z"
+      "checkedAt": "2026-11-29T14:05:07.820Z"
     },
     "u3df": {
       "PLA": "in",
       "PETG": "in",
       "ABS": "out",
       "TPU": "unknown",
-      "checkedAt": "2026-11-28T14:02:29.336Z"
+      "checkedAt": "2026-11-29T14:05:07.820Z"
     },
     "plexiwire": {
       "PLA": "in",
       "PETG": "in",
       "ABS": "in",
       "TPU": "in",
-      "checkedAt": "2026-11-28T14:02:29.336Z"
+      "checkedAt": "2026-11-29T14:05:07.820Z"
     },
     "3dfilament": {
       "PLA": "in",
       "ABS": "out",
       "PETG": "in",
-      "checkedAt": "2026-11-28T14:02:29.336Z"
+      "checkedAt": "2026-11-29T14:05:07.820Z"
     },
     "pochatok-filament": {
       "PLA": "in",
       "PETG": "in",
-      "checkedAt": "2026-11-28T14:02:29.336Z"
+      "checkedAt": "2026-11-29T14:05:07.820Z"
     },
     "fainyi-3d": {
       "PLA": "in",
       "PETG": "in",
       "ABS": "unknown",
-      "checkedAt": "2026-11-28T14:02:29.336Z"
+      "checkedAt": "2026-11-29T14:05:07.820Z"
     },
     "polydream": {
       "ABS": "in",
       "PLA": "in",
       "PETG": "in",
-      "checkedAt": "2026-11-28T14:02:29.336Z"
+      "checkedAt": "2026-11-29T14:05:07.820Z"
     },
     "techfil": {
       "PLA": "unknown",
       "PETG": "in",
       "ABS": "in",
-      "checkedAt": "2026-11-28T14:02:29.336Z"
+      "checkedAt": "2026-11-29T14:05:07.820Z"
     }
   }
 }
