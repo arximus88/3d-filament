@@ -119,29 +119,31 @@ const structuredData = {
     margin-bottom: 24px;
   }
   .page-hero h1 {
-    font-size: 2rem;
-    margin: 0 0 8px;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.05;
+    margin: 0 0 10px;
     color: var(--color-text-primary);
   }
   .page-hero .hero-sub {
     color: var(--color-text-secondary);
-    font-size: 1rem;
+    font-size: 1.0625rem;
     max-width: 720px;
   }
   @media (max-width: 640px) {
-    .page-hero h1 { font-size: 1.5rem; }
     .page-hero .hero-sub { font-size: 0.95rem; }
   }
   .filter-section {
     background: var(--color-bg-secondary);
-    padding: 20px;
+    padding: 16px;
     border-radius: var(--radius-lg);
-    margin-bottom: 30px;
+    margin-bottom: 20px;
     border: 1px solid var(--color-border);
   }
   .filter-controls {
     display: flex;
-    gap: 15px;
+    gap: 12px;
     flex-wrap: wrap;
     align-items: flex-end;
   }
@@ -151,9 +153,9 @@ const structuredData = {
     gap: 5px;
   }
   .filter-group label {
-    font-size: 0.9rem;
+    font-size: 0.82rem;
     color: var(--color-text-secondary);
-    font-weight: 500;
+    font-weight: 600;
   }
   .search-box { flex: 1; min-width: 250px; }
   .filter-stock { justify-content: flex-end; }
@@ -164,60 +166,60 @@ const structuredData = {
     cursor: pointer;
     user-select: none;
     color: var(--color-text-primary);
-    font-size: 0.95rem;
-    padding: 8px 0;
+    font-weight: 600;
+    min-height: 44px;
   }
-  .checkbox-label input { cursor: pointer; }
+  .checkbox-label input { cursor: pointer; width: 20px; height: 20px; accent-color: var(--color-ink); }
   .freshness {
     margin-top: 12px;
     font-size: 0.85rem;
     color: var(--color-text-secondary);
-    font-style: italic;
   }
-  select, input {
-    padding: 8px 12px;
+  select, input[type="text"] {
+    height: 44px;
+    padding: 0 12px;
     border-radius: var(--radius-md);
     border: 1px solid var(--color-border);
-    background: var(--color-bg-card);
+    background: var(--color-bg-primary);
     color: var(--color-text-primary);
-    font-size: 0.95rem;
+    font: inherit;
     cursor: pointer;
-    transition: border-color 0.2s, box-shadow 0.2s;
+    transition: border-color 0.15s;
   }
-  select:focus, input:focus {
-    outline: none;
-    border-color: var(--color-accent);
-    box-shadow: 0 0 0 1px var(--color-accent);
-  }
+  select:hover, input[type="text"]:hover { border-color: var(--color-text-secondary); }
   .tabs {
-    display: flex;
-    gap: 10px;
-    margin-bottom: 30px;
+    display: inline-flex;
+    gap: 4px;
+    padding: 4px;
+    margin-bottom: 24px;
+    max-width: 100%;
     overflow-x: auto;
+    background: var(--color-bg-card);
+    border-radius: 12px;
   }
   .tab {
-    padding: 8px 20px;
-    background: var(--color-bg-secondary);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
+    min-height: 44px;
+    padding: 0 18px;
+    background: none;
+    border: 0;
+    border-radius: 8px;
     cursor: pointer;
-    transition: all 0.2s;
+    transition: background 0.15s, color 0.15s;
     white-space: nowrap;
-    font-weight: 500;
-    font-size: 0.95rem;
-    color: var(--color-text-primary);
+    font: inherit;
+    font-weight: 600;
+    color: var(--color-text-secondary);
   }
-  .tab:hover { background: var(--color-bg-card); }
+  .tab:hover { color: var(--color-text-primary); }
   .tab.active {
-    background: var(--color-accent);
-    color: var(--color-bg-primary);
-    border-color: var(--color-accent);
+    background: var(--color-ink);
+    color: var(--color-on-ink);
   }
   .tab-count { opacity: 0.7; font-size: 0.85em; }
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 16px;
     margin-bottom: 40px;
   }
   .no-results {
