@@ -1,0 +1,52 @@
+---
+// Not-found page. Cloudflare Pages serves dist/404.html with status 404 for
+// any path that has no file; without it, Pages falls back to the home page
+// with 200 and every broken link looks like a live copy of the catalog.
+//
+// Colour pages (/material/<slug>/<colour>/) exist only while there are
+// enough offers, so they can disappear between daily builds. For those the
+// script below points the visitor to the material page that is still there.
+import Layout from '../layouts/Layout.astro';
+import { materialSummaries } from '../utils/catalog';
+
+const materials = materialSummaries.slice(0, 8);
+// slug → name of every material page, for the colour-page hint.
+const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.material]));
+---
+
+<Layout title="Сторінку не знайдено — 3D Філамент UA" description="Такої сторінки в каталозі філаменту немає." noindex>
+  <article class="prose not-found">
+    <h1>Такої сторінки немає</h1>
+    <p>
+      Можливо, посилання застаріло: сторінки окремих кольорів з'являються й зникають разом із пропозиціями в магазинах.
+    </p>
+    <p id="materialHint" hidden></p>
+    <p><a class="cta" href="/">До каталогу філаменту →</a></p>
+
+    <h2>Куди ще можна піти</h2>
+    <ul>
+      {materials.map(m => (
+        <li><a href={`/material/${m.slug}/`}>{m.material}</a> — ціни й наявність</li>
+      ))}
+      <li><a href="/prices/">Ціни на філамент</a> за матеріалами</li>
+      <li><a href="/shops/">Магазини й виробники</a></li>
+    </ul>
+  </article>
+</Layout>
+
+<script is:inline define:vars={{ materialNames }}>
+  (function () {
+    var m = location.pathname.match(/^\/material\/([a-z0-9-]+)\/[^/]+\/?$/);
+    var hint = document.getElementById('materialHint');
+    if (!m || !hint || !materialNames[m[1]]) return;
+    var link = document.createElement('a');
+    link.href = '/material/' + m[1] + '/';
+    link.textContent = 'усі пропозиції ' + materialNames[m[1]];
+    hint.append('Цього кольору зараз замало в продажу для окремої сторінки. Подивіться ', link, '.');
+    hint.hidden = false;
+  })();
+</script>
+
+<style>
+  .not-found { margin-bottom: 40px; }
+</style>

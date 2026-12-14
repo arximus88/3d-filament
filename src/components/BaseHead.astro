@@ -4,6 +4,8 @@ interface Props {
   description: string;
   canonicalURL?: string;
   ogImage?: string;
+  /** Error pages: keep out of the index and drop the canonical link. */
+  noindex?: boolean;
 }
 
 const {
@@ -11,6 +13,7 @@ const {
   description,
   canonicalURL = Astro.url.href,
   ogImage = '/og-image.png',
+  noindex = false,
 } = Astro.props;
 ---
 <meta charset="UTF-8" />
@@ -24,9 +27,9 @@ const {
   } catch (e) {}
 </script>
 <meta name="description" content={description} />
-<meta name="robots" content="index, follow" />
+<meta name="robots" content={noindex ? "noindex, follow" : "index, follow"} />
 <meta name="google-site-verification" content="slJLO9GaKVDmRiOxSvPvAm18dNTYtaEtseAMWu4qMEs" />
-<link rel="canonical" href={canonicalURL} />
+{!noindex && <link rel="canonical" href={canonicalURL} />}
 
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
