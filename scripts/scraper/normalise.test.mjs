@@ -10,6 +10,7 @@ import {
 import { extractProducts, parseAvailability } from "./jsonld.mjs";
 import { parseHoroshopColor } from "./adapters/horoshop.mjs";
 import { colorFromTitle, parseListing } from "./adapters/monofilament.mjs";
+import { parseFeed } from "./adapters/armyprint.mjs";
 import { deriveStock } from "./stock.mjs";
 
 // Names below are real listings from the scraped stores.
@@ -219,5 +220,44 @@ describe("deriveStock", () => {
     expect(stock).toEqual({
       a: { PLA: "in", PETG: "out", TPU: "unknown", ABS: "unknown", checkedAt: "2026-11-14T00:00:00.000Z" },
     });
+  });
+});
+
+describe("armyprint feed", () => {
+  // Trimmed from https://armyprint.com/products.json (2026-12-09).
+  const feed = {
+    shop: { min_order_kg: 15 },
+    items: [
+      {
+        name: "Філамент Армія Друк PETG 1.75 мм, хакі, 3 кг нетто",
+        url: "https://armyprint.com/product/petg-khaki/",
+        material: "PETG", color: "Хакі", weight_kg: 3, diameter_mm: 1.75,
+        price_uah: 900, price_per_spool_uah: 900, currency: "UAH",
+        sku: "PETG-KHK-3", image: "https://armyprint.com/photos/spool-khaki.jpg", availability: "in_stock",
+      },
+      {
+        name: "Філамент Армія Друк PETG ESD 1.75 мм, чорний, 3 кг нетто",
+        url: "https://armyprint.com/product/petg-esd-black/",
+        material: "PETG ESD", color: "Чорний", weight_kg: 3, diameter_mm: 1.75,
+        price_uah: 7500, currency: "UAH", sku: "PETG-ESD-BLK-3", availability: "preorder",
+      },
+    ],
+  };
+  const store = { id: "armyprint", type: "manufacturer", brand: "Армія Друк" };
+  const [petg, esd] = parseFeed(feed, store);
+
+  test("maps feed fields onto the catalog record", () => {
+    expect(petg).toMatchObject({
+      store: "armyprint", brand: "Армія Друк", material: "PETG", color: "хакі",
+      weightKg: 3, diameterMm: 1.75, pricePerSpool: 900, pricePerKg: 300, inStock: true, minOrderKg: 15,
+    });
+  });
+
+  test("specialty material, price fallback, unknown availability", () => {
+    expect(esd).toMatchObject({ material: "PETG-ESD", color: "чорний", pricePerSpool: 7500, pricePerKg: 2500, inStock: null });
+  });
+
+  test("other stores carry no minimum order", () => {
+    expect("minOrderKg" in buildProduct(store, { name: "PLA пластик чорний 1 кг", url: "x", price: 500 })).toBe(false);
   });
 });

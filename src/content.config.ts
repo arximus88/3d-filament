@@ -17,6 +17,7 @@ const companies = defineCollection({
     url: z.string().url(),
     materials: z.array(z.string()),
     phone: z.string().optional(),
+    minOrder: z.string().optional(),
     socials,
     description: z.string(),
   }),

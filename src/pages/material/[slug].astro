@@ -53,7 +53,7 @@ if (stats && best) {
   });
   faq.push({
     q: `Де купити найдешевший ${material}?`,
-    a: `Найнижча ціна за кілограм зараз у ${best.brand}: ${best.name} — ${uah(best.pricePerSpool)} за котушку ${kg(best.weightKg)}, тобто ${uah(best.pricePerKg)}/кг. Великі котушки (2–3 кг) зазвичай вигідніші за кілограмові.`,
+    a: `Найнижча ціна за кілограм зараз у ${best.brand}: ${best.name} — ${uah(best.pricePerSpool)} за котушку ${kg(best.weightKg)}, тобто ${uah(best.pricePerKg)}/кг${best.minOrderKg ? ` (продається від ${String(best.minOrderKg).replace('.', ',')} кг за замовлення)` : ''}. Великі котушки (2–3 кг) зазвичай вигідніші за кілограмові.`,
   });
 }
 faq.push({

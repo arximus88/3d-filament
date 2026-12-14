@@ -268,7 +268,7 @@ const round2 = (n) => Math.round(n * 100) / 100;
  * @param {{ id: string, type: string, brand: string }} store
  * @param {object} raw  { name, url, price, currency?, sku?, image?, inStock?,
  *                        brand?, material?, color?, weightKg?, diameterMm?,
- *                        lengthM? }
+ *                        lengthM?, minOrderKg? }
  */
 export function buildProduct(store, raw) {
   const specs = parseSpecs(raw.name);
@@ -291,5 +291,7 @@ export function buildProduct(store, raw) {
     image: raw.image ?? null,
     inStock: raw.inStock ?? null,
     name: raw.name,
+    // Only stores that sell in bulk set it, so other records stay as they were.
+    ...(raw.minOrderKg ? { minOrderKg: raw.minOrderKg } : {}),
   };
 }

@@ -52,7 +52,7 @@ const faq = [
   },
   {
     q: `Де купити ${inline} найдешевше?`,
-    a: `Найнижча ціна за кілограм зараз у ${best.brand}: ${best.name} — ${uah(best.pricePerSpool)} за котушку ${kg(best.weightKg)}, тобто ${uah(best.pricePerKg)}/кг.`,
+    a: `Найнижча ціна за кілограм зараз у ${best.brand}: ${best.name} — ${uah(best.pricePerSpool)} за котушку ${kg(best.weightKg)}, тобто ${uah(best.pricePerKg)}/кг${best.minOrderKg ? ` (продається від ${String(best.minOrderKg).replace('.', ',')} кг за замовлення)` : ''}.`,
   },
   {
     q: `Хто продає ${inline}?`,

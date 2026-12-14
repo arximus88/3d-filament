@@ -10,6 +10,7 @@ import { scrapeProm } from "./adapters/prom.mjs";
 import { scrapeHoroshop } from "./adapters/horoshop.mjs";
 import { scrapeMonofilament } from "./adapters/monofilament.mjs";
 import { scrapeJsonLd } from "./adapters/jsonld.mjs";
+import { scrapeArmyprint } from "./adapters/armyprint.mjs";
 
 export const STORES = [
   // ---- Horoshop ----------------------------------------------------------
@@ -62,6 +63,9 @@ export const STORES = [
   { id: "3dfilament", adapter: scrapeProm, brand: "3DFilament", base: "https://3dfilament.com.ua" },
   { id: "pochatok-filament", adapter: scrapeProm, brand: "Pochatok Filament", base: "https://pochatok-filament.com" },
   { id: "fainyi-3d", adapter: scrapeProm, brand: "Файний 3D", base: "https://fainyi3d.com" },
+
+  // ---- Own JSON feed -----------------------------------------------------
+  { id: "armyprint", adapter: scrapeArmyprint, brand: "Армія Друк", base: "https://armyprint.com" },
 
   // ---- Shop-Express (generic JSON-LD) ------------------------------------
   {
