@@ -21,6 +21,10 @@ const decode = (s) =>
     .replace(/\s+/g, " ")
     .trim();
 
+// Hrefs come HTML-escaped ("…product&amp;product_id=1345"); left as is, the
+// store answers "Товар не знайдений".
+const decodeHref = (s) => s.replace(/&amp;/g, "&");
+
 const parsePrice = (text) => {
   const digits = text?.replace(/[^\d.,]/g, "").replace(",", ".");
   return digits ? Number(digits) : null;
@@ -58,12 +62,12 @@ export function parseListing(html) {
     if (pills.length === 0) {
       // Single-variant product: size is in the title, stock is the buy button.
       const buyHidden = /class="mfil-catalog-card__buy"\s+hidden/.test(card);
-      variants.push({ url: head[1], color, size: title, image, inStock: !buyHidden, price: activePrice });
+      variants.push({ url: decodeHref(head[1]), color, size: title, image, inStock: !buyHidden, price: activePrice });
       continue;
     }
     for (const [, classes, url, size] of pills) {
       variants.push({
-        url,
+        url: decodeHref(url),
         color,
         size: decode(size),
         image,

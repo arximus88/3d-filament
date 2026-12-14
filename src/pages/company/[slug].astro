@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import CompanyCard from '../../components/CompanyCard.astro';
 import { getCollection } from 'astro:content';
 import stockData from '../../data/stock.json';
-import { products, priceStats, materialSlug, materialSummaries, dataDate, plural, uah } from '../../utils/catalog';
+import { materialsOf, products, priceStats, materialSlug, materialSummaries, dataDate, plural, uah } from '../../utils/catalog';
 
 interface Company {
   id: string;
@@ -39,6 +39,7 @@ type CompanyStock = Partial<Record<string, StockStatus>> & { checkedAt?: string 
 const stockByCompany = (stockData.companies ?? {}) as Record<string, CompanyStock>;
 const stock = stockByCompany[company.id];
 const checkedAt = stock?.checkedAt ?? stockData.lastChecked ?? null;
+const materials = materialsOf(company, stock);
 
 // LocalBusiness structured data — only real data from companies.json, no hallucinations
 const localBusiness: Record<string, unknown> = {
@@ -122,7 +123,7 @@ const breadcrumbs = {
         </div>
         <div class="detail-item">
           <span class="detail-label">Матеріали</span>
-          <span>{company.materials.join(', ')}</span>
+          <span>{materials.join(', ')}</span>
         </div>
         {company.minOrder && (
           <div class="detail-item">

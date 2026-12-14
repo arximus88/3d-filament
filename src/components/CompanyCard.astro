@@ -1,4 +1,6 @@
 ---
+import { materialsOf } from '../utils/catalog';
+
 interface Company {
   id: string;
   name: string;
@@ -29,6 +31,13 @@ interface Props {
 
 const { company, stock, productCount = 0, showLink = true } = Astro.props;
 
+// A shop with a big catalog (Monofilament: 17 materials) would bury the
+// card in tags; the rest are summed up as "+N".
+const SHOWN_MATERIALS = 6;
+const materials = materialsOf(company, stock);
+const shownMaterials = materials.slice(0, SHOWN_MATERIALS);
+const moreMaterials = materials.slice(SHOWN_MATERIALS);
+
 function statusFor(material: string): StockStatus {
   const v = stock?.[material];
   return v === 'in' || v === 'out' ? v : 'unknown';
@@ -36,7 +45,7 @@ function statusFor(material: string): StockStatus {
 
 const cardStock: 'in' | 'out' | 'partial' | 'unknown' = (() => {
   if (!stock || stock._error) return 'unknown';
-  const statuses = company.materials.map(statusFor);
+  const statuses = materials.map(statusFor);
   const ins = statuses.filter(s => s === 'in').length;
   const outs = statuses.filter(s => s === 'out').length;
   if (ins > 0 && outs > 0) return 'partial';
@@ -65,7 +74,7 @@ function getOperatorIcon(phone: string): string {
 const phones = company.phone ? company.phone.split(',').map(p => p.trim()).filter(Boolean) : [];
 ---
 
-<div class="card" data-type={company.type} data-city={company.city} data-materials={company.materials.join(',').toLowerCase()} data-stock={cardStock} data-products={productCount}>
+<div class="card" data-type={company.type} data-city={company.city} data-materials={materials.join(',').toLowerCase()} data-stock={cardStock} data-products={productCount}>
   <div class="card-header">
     <h2 class="card-title">
       {showLink
@@ -116,7 +125,7 @@ const phones = company.phone ? company.phone.split(',').map(p => p.trim()).filte
   </div>
 
   <div class="materials">
-    {company.materials.map(mat => {
+    {shownMaterials.map(mat => {
       const s = statusFor(mat);
       return (
         <span class={`material-tag stock-${s}`} title={stockLabel[s]} aria-label={`${mat}: ${stockLabel[s]}`}>
@@ -125,6 +134,11 @@ const phones = company.phone ? company.phone.split(',').map(p => p.trim()).filte
         </span>
       );
     })}
+    {moreMaterials.length > 0 && (
+      <span class="material-tag material-more" title={moreMaterials.join(', ')} aria-label={`Ще: ${moreMaterials.join(', ')}`}>
+        +{moreMaterials.length}
+      </span>
+    )}
     {productCount > 0 && (
       <span class="product-count-tag" title="Товарів у каталозі">
         🧵 {productCount} у каталозі

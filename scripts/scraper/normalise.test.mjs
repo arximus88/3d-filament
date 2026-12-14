@@ -11,7 +11,8 @@ import { extractProducts, parseAvailability } from "./jsonld.mjs";
 import { parseHoroshopColor } from "./adapters/horoshop.mjs";
 import { colorFromTitle, parseListing } from "./adapters/monofilament.mjs";
 import { parseFeed } from "./adapters/armyprint.mjs";
-import { deriveStock } from "./stock.mjs";
+import { promAttributes, specsFromAttributes } from "./adapters/prom.mjs";
+import { companyMaterials, deriveStock } from "./stock.mjs";
 
 // Names below are real listings from the scraped stores.
 
@@ -44,6 +45,9 @@ describe("parseSpecs", () => {
   });
   test("Monofilament pill text", () => {
     expect(parseSpecs("Ø1,75мм / 1,0кг")).toEqual({ weightKg: 1, diameterMm: 1.75, lengthM: null });
+  });
+  test("weight spelled out", () => {
+    expect(parseSpecs("Нитка PETG, Білий (1.75 мм/3 кілограм)").weightKg).toBe(3);
   });
   test("grams", () => {
     expect(parseSpecs("TPU 500 г 1.75 мм").weightKg).toBe(0.5);
@@ -206,6 +210,34 @@ describe("Monofilament", () => {
       { url: "https://m/ua/pla-bilij-075", color: "білий", size: "Ø1,75мм / 0,75кг", image: "https://m/white.webp", inStock: false, price: 490 },
       { url: "https://m/ua/pla-wood", color: "wood", size: "PLA Wood Ø1,75мм Вага:0,75кг", image: "https://m/wood.webp", inStock: true, price: 820 },
     ]);
+  });
+
+  test("HTML-escaped hrefs are decoded", () => {
+    const html = card(`<h4><a href="https://m/ua/index.php?route=product/product&amp;product_id=1">PLA Білий</a></h4>
+      <a class="mfil-catalog-variant-pill" href="https://m/ua/index.php?route=product/product&amp;product_id=2" title="x"><span class="mfil-catalog-variant-pill__text">Ø1,75мм / 1,0кг</span></a>
+      <p class="price"> 490грн </p>`);
+    expect(parseListing(html).map((v) => v.url)).toEqual(["https://m/ua/index.php?route=product/product&product_id=2"]);
+  });
+});
+
+describe("Prom spec table", () => {
+  const html = `<tr data-qaid="attribute_item"><td class="b-product-info__cell" data-qaid="attribute_name">Колір</td><td class="b-product-info__cell" data-qaid="attribute_value">Білий</td></tr>
+    <tr data-qaid="attribute_item"><td class="b-product-info__cell" data-qaid="attribute_name">Вага</td><td class="b-product-info__cell" data-qaid="attribute_value">0.75 кг</td></tr>`;
+  test("attributes", () => {
+    expect(promAttributes(html)).toEqual({ "Колір": "Білий", "Вага": "0.75 кг" });
+  });
+  test("weight and colour", () => {
+    expect(specsFromAttributes(promAttributes(html))).toEqual({ weightKg: 0.75, color: "білий" });
+  });
+  test("an implausible weight is ignored", () => {
+    expect(specsFromAttributes({ "Вага": "750 кг" }).weightKg).toBeNull();
+  });
+});
+
+describe("companyMaterials", () => {
+  test("hand list first, then missing catalog families by count", () => {
+    const items = ["PLA", "PLA+", "ASA", "Nylon-CF", "Nylon", "Nylon", "PETG", "?"].map((material) => ({ material }));
+    expect(companyMaterials(["PLA", "TPU"], items)).toEqual(["PLA", "TPU", "Nylon", "ASA", "PETG"]);
   });
 });
 

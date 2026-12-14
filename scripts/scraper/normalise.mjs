@@ -67,7 +67,7 @@ export function parseSpecs(name) {
     }
   }
 
-  const kg = name.match(new RegExp(`(\\d+(?:[.,]\\d+)?)\\s*(?:кг|kg)${END}`, "iu"));
+  const kg = name.match(new RegExp(`(\\d+(?:[.,]\\d+)?)\\s*(?:кг|kg|кілограм\\p{L}*|килограм\\p{L}*)${END}`, "iu"));
   if (kg) specs.weightKg = num(kg[1]);
   else {
     const g = name.match(new RegExp(`(\\d{2,4})\\s*(?:грам\\p{L}*|гр\\.?|г|g)${END}`, "iu"));
@@ -137,6 +137,8 @@ const COLOR_RU_UK = {
   "цвет": "",
   "коричневыйполупрозрачный": "коричневий напівпрозорий",
   "индиго": "індиго",
+  // English colour words some Ukrainian stores use.
+  "clear": "прозорий",
 };
 
 // Cheap fallback for Russian adjectives missing from the dictionary.

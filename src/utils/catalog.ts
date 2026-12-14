@@ -48,6 +48,17 @@ export const dataDate = new Date(lastChecked)
 /** Companies that have products in the catalog, i.e. are actually scraped. */
 export const trackedCompanies = companies.filter(c => products.some(p => p.store === c.id));
 
+/**
+ * Materials to show for a company: the order stock.json was written in
+ * (hand-listed ones, then the rest of its catalog by product count), or the
+ * hand list for companies the scraper doesn't cover.
+ */
+export function materialsOf(company: { materials: string[] }, stock?: Record<string, unknown> | null): string[] {
+  if (!stock || stock._error) return company.materials;
+  const keys = Object.keys(stock).filter(k => k !== 'checkedAt' && k !== '_error');
+  return keys.length ? keys : company.materials;
+}
+
 export const uah = (n: number) => `${Math.round(n).toLocaleString('uk-UA')} грн`;
 
 /** "мін. замовлення 15 кг" for bulk-only sellers, null for everyone else. */

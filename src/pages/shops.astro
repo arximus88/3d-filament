@@ -5,12 +5,12 @@ import { getCollection } from 'astro:content';
 import stockData from '../data/stock.json';
 import productsData from '../data/products.json';
 import { relativeTime } from '../utils/relativeTime';
+import { materialsOf } from '../utils/catalog';
 
 const allCompanies = await getCollection('companies');
 const companies = allCompanies.map(c => c.data);
 
 const cities = [...new Set(companies.map(c => c.city))].sort();
-const materials = [...new Set(companies.flatMap(c => c.materials))].sort();
 
 const manufacturerCount = companies.filter(c => c.type === 'manufacturer').length;
 const shopCount = companies.filter(c => c.type === 'shop').length;
@@ -22,6 +22,7 @@ const productCountByStore: Record<string, number> = {};
 for (const p of (productsData.products ?? []) as Array<{ store: string }>) {
   productCountByStore[p.store] = (productCountByStore[p.store] ?? 0) + 1;
 }
+const materials = [...new Set(companies.flatMap(c => materialsOf(c, stockByCompany[c.id])))].sort();
 const lastChecked = stockData.lastChecked ?? null;
 const freshnessLabel = relativeTime(lastChecked);
 

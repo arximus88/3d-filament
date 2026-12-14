@@ -6,9 +6,13 @@
 // the whole catalog on every store, so the group listings from the sitemap
 // are walked too. Listings also carry nozzles, pens and sample sets — only
 // filament spools are kept.
+//
+// Some stores (Pochatok) leave the spool weight out of the product name; it
+// is only in the spec table of the product page. Those few pages are opened
+// to read it (and the colour, when the name has none).
 
 import { extractProducts } from "../jsonld.mjs";
-import { buildProduct, looksLikeFilament } from "../normalise.mjs";
+import { buildProduct, findColor, looksLikeFilament, normaliseColor, parseSpecs } from "../normalise.mjs";
 
 const MAX_PAGES = 80;
 
@@ -24,6 +28,26 @@ async function groupUrls(store, http) {
   return urls;
 }
 
+const decodeEntities = (s) =>
+  s.replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d))).replace(/&quot;/g, '"').replace(/&amp;/g, "&");
+
+/** The spec table of a Prom product page: { "Вага": "0.75 кг", "Колір": "Білий", … }. */
+export function promAttributes(html) {
+  const attrs = {};
+  const re = /data-qaid="attribute_name">([^<]+)<\/td>\s*<td[^>]*data-qaid="attribute_value">([^<]+)</g;
+  for (const [, name, value] of html.matchAll(re)) attrs[decodeEntities(name).trim()] = decodeEntities(value).trim();
+  return attrs;
+}
+
+/** Weight and colour from the spec table, for what the name didn't say. */
+export function specsFromAttributes(attrs) {
+  const weightKg = parseSpecs(attrs["Вага"] ?? "").weightKg;
+  return {
+    weightKg: weightKg && weightKg >= 0.1 && weightKg <= 10 ? weightKg : null,
+    color: attrs["Колір"] ? normaliseColor(attrs["Колір"]) : null,
+  };
+}
+
 /**
  * @param {object} store  registry entry; `store.base` is the origin
  * @param {{ http: ReturnType<import("../http.mjs").createClient>, log: Function }} ctx
@@ -33,6 +57,7 @@ export async function scrapeProm(store, { http, log }) {
   const errors = [];
   const seen = new Set();
   let skipped = 0;
+  let detailLookups = 0;
 
   const listings = [`${store.base}/ua/product_list`];
   try {
@@ -63,10 +88,21 @@ export async function scrapeProm(store, { http, log }) {
           skipped++;
           continue;
         }
-        products.push(buildProduct(store, { ...it, brand: store.brand }));
+        const raw = { ...it, brand: store.brand };
+        if (parseSpecs(it.name).weightKg === null) {
+          try {
+            const extra = specsFromAttributes(promAttributes(await http.get(it.url)));
+            detailLookups++;
+            if (extra.weightKg) raw.weightKg = extra.weightKg;
+            if (extra.color && !findColor(it.name)) raw.color = extra.color;
+          } catch (err) {
+            errors.push({ url: it.url, error: String(err.message ?? err) });
+          }
+        }
+        products.push(buildProduct(store, raw));
       }
     }
   }
-  log(`  ${listings.length} listings: ${products.length} filaments, ${skipped} other items skipped`);
+  log(`  ${listings.length} listings: ${products.length} filaments, ${skipped} other items skipped, ${detailLookups} product pages read for weight`);
   return { products, errors };
 }
