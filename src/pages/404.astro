@@ -414,7 +414,8 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
     font-size: 0.95rem;
   }
 
-  .nf-hint a {
+  /* The link is created by the script, so it has no scope attribute. */
+  .nf-hint :global(a) {
     color: var(--color-info);
     font-weight: 600;
     text-decoration: underline;
