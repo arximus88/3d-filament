@@ -77,6 +77,7 @@ const structuredData = {
         <label for="sortFilter">Сортування</label>
         <select id="sortFilter">
           <option value="default">За замовчуванням</option>
+          <option value="products_desc">Найбільше в каталозі</option>
           <option value="name_asc">За алфавітом (А-Я)</option>
           <option value="name_desc">За алфавітом (Я-А)</option>
         </select>
@@ -184,6 +185,9 @@ const structuredData = {
     cursor: pointer;
     transition: border-color 0.2s, box-shadow 0.2s;
   }
+  select:hover, input[type="text"]:hover {
+    border-color: color-mix(in srgb, var(--color-border), var(--color-text-secondary) 45%);
+  }
   select:focus, input:focus {
     outline: none;
     border-color: var(--color-accent);
@@ -236,6 +240,8 @@ const structuredData = {
 <script>
   // Client-side filtering (cards pre-rendered for SEO, JS enhances interactivity)
   const cards = Array.from(document.querySelectorAll<HTMLElement>('.card'));
+  // The server order, so "За замовчуванням" can bring it back after a sort.
+  const serverOrder = new Map(cards.map((card, i) => [card, i]));
   const searchInput = document.getElementById('search') as HTMLInputElement;
   const cityFilter = document.getElementById('cityFilter') as HTMLSelectElement;
   const materialFilter = document.getElementById('materialFilter') as HTMLSelectElement;
@@ -289,7 +295,11 @@ const structuredData = {
     });
 
     // Sort
-    if (sort === 'name_asc' || sort === 'name_desc') {
+    visible.sort((a, b) => serverOrder.get(a)! - serverOrder.get(b)!);
+    if (sort === 'products_desc') {
+      // Most products in the catalog first; ties keep the server order.
+      visible.sort((a, b) => Number(b.dataset.products ?? 0) - Number(a.dataset.products ?? 0));
+    } else if (sort === 'name_asc' || sort === 'name_desc') {
       visible.sort((a, b) => {
         const aName = a.querySelector('.card-title')?.textContent?.trim() || '';
         const bName = b.querySelector('.card-title')?.textContent?.trim() || '';

@@ -65,7 +65,7 @@ function getOperatorIcon(phone: string): string {
 const phones = company.phone ? company.phone.split(',').map(p => p.trim()).filter(Boolean) : [];
 ---
 
-<div class="card" data-type={company.type} data-city={company.city} data-materials={company.materials.join(',').toLowerCase()} data-stock={cardStock}>
+<div class="card" data-type={company.type} data-city={company.city} data-materials={company.materials.join(',').toLowerCase()} data-stock={cardStock} data-products={productCount}>
   <div class="card-header">
     <h2 class="card-title">
       {showLink

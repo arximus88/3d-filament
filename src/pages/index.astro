@@ -268,7 +268,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   </div>
   <template id="rowTemplate">
     <tr class="product-row">
-      <td><span class="row-color"><span class="swatch swatch-sm" aria-hidden="true"></span><span data-cell="color"></span></span></td>
+      <td><span class="row-color"><span class="spool" aria-hidden="true"></span><span data-cell="color"></span></span></td>
       <td><span class="tag tag-material" data-cell="material"></span></td>
       <td data-cell="brand"></td>
       <td><a class="row-link" data-cell="name" target="_blank" rel="noopener noreferrer"></a></td>
@@ -347,6 +347,11 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
       </article>
       );
     })}
+  </div>
+
+  <div class="show-more" id="showMore" hidden>
+    <button type="button" class="show-more-btn" id="showMoreBtn"></button>
+    <span class="show-more-note" id="showMoreNote"></span>
   </div>
 
   <div class="no-results" id="noResults" style="display:none">
@@ -514,7 +519,20 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     color: var(--color-text-primary);
     font-size: 0.95rem;
     min-width: 140px;
+    transition: border-color 0.15s, background-color 0.15s;
   }
+  select { cursor: pointer; }
+  /* A slight hover: the border warms toward the text colour. */
+  :is(select, input[type="text"], .color-dropdown summary):hover {
+    border-color: color-mix(in srgb, var(--color-border), var(--color-text-secondary) 45%);
+  }
+  :is(select, input[type="text"]):focus-visible,
+  .color-dropdown summary:focus-visible {
+    outline: none;
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 1px var(--color-accent);
+  }
+  .checkbox-label:hover { color: var(--color-accent-text); }
   .results-bar {
     display: flex;
     justify-content: space-between;
@@ -566,6 +584,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     cursor: pointer;
     list-style: none;
     font-size: 0.95rem;
+    transition: border-color 0.15s;
   }
   .color-dropdown summary::-webkit-details-marker { display: none; }
   .color-dropdown summary::after {
@@ -661,7 +680,36 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   .product-table tbody tr:last-child td { border-bottom: 0; }
   .product-table .num { text-align: right; font-variant-numeric: tabular-nums; }
   .row-color {
-    display: inline-flex; align-items: center; gap: 8px;
+    display: inline-flex; align-items: center; gap: 10px;
+  }
+  /* A spool seen from the side: grey flange rim, the filament wound in its
+     colour (a hex or the multicolour gradient), faint winding lines, a
+     soft highlight, and the hub with its hole. */
+  .spool {
+    --flange: light-dark(#b9bfc8, #687083);
+    position: relative;
+    flex: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background:
+      radial-gradient(circle at 34% 30%, rgba(255, 255, 255, 0.45), transparent 42%),
+      repeating-radial-gradient(circle, transparent 0 1.1px, rgba(0, 0, 0, 0.13) 1.1px 1.5px),
+      var(--filament, #888);
+    box-shadow:
+      inset 0 0 0 1.5px var(--flange),
+      inset 0 0 0 2.5px rgba(0, 0, 0, 0.18);
+  }
+  .spool::after {
+    content: '';
+    position: absolute;
+    inset: 6px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--color-bg-secondary) 0 1.6px, var(--flange) 2px);
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+  }
+  .product-table tbody tr:hover .spool::after {
+    background: radial-gradient(circle, var(--color-bg-card) 0 1.6px, var(--flange) 2px);
   }
   .row-link {
     color: var(--color-text-primary);
@@ -856,6 +904,28 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     .product-price { flex-direction: column; align-items: flex-start; gap: 6px; }
     .price-spool { font-size: 1.15rem; }
   }
+  .show-more {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 28px;
+  }
+  .show-more[hidden] { display: none; }
+  .show-more-btn {
+    padding: 10px 22px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+    background: var(--color-bg-secondary);
+    color: var(--color-text-primary);
+    font: inherit;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 0.15s, color 0.15s;
+  }
+  .show-more-btn:hover { border-color: var(--color-accent); color: var(--color-accent-text); }
+  .show-more-btn:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  .show-more-note { font-size: 0.85rem; color: var(--color-text-secondary); }
   .no-results {
     text-align: center;
     padding: 60px 20px;
@@ -904,6 +974,13 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   let domSort = 'ppk_asc';
   // Cards passing the current filters, in sort order.
   let visible: HTMLElement[] = [];
+  // How many of them are shown; "Показати ще" adds a page. Every card stays
+  // in the HTML (search engines and Ctrl+F before JS), only display changes.
+  const PAGE = 48;
+  let limit = PAGE;
+  const showMore = document.getElementById('showMore')!;
+  const showMoreBtn = document.getElementById('showMoreBtn') as HTMLButtonElement;
+  const showMoreNote = document.getElementById('showMoreNote')!;
   const rowCache = new Map<HTMLElement, HTMLTableRowElement>();
 
   // Restore from URL
@@ -939,10 +1016,10 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     const d = card.dataset;
     const orDash = (value: string | undefined, unit = '') => (Number(value) ? `${value}${unit}` : '—');
 
-    const swatch = row.querySelector<HTMLElement>('.swatch')!;
+    const spool = row.querySelector<HTMLElement>('.spool')!;
     const cardSwatch = card.querySelector<HTMLElement>('.meta-color .swatch');
-    if (cardSwatch) swatch.style.background = cardSwatch.style.background;
-    else swatch.remove();
+    if (cardSwatch) spool.style.setProperty('--filament', cardSwatch.style.background);
+    else spool.remove();
     cell('color').textContent = d.color || '—';
     cell('material').textContent = d.material ?? '';
     cell('brand').textContent = d.brand ?? '';
@@ -963,7 +1040,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
 
   function renderTable() {
     tableBody.replaceChildren(
-      ...visible.map(card => {
+      ...visible.slice(0, limit).map(card => {
         let row = rowCache.get(card);
         if (!row) rowCache.set(card, (row = buildRow(card)));
         return row;
@@ -1093,12 +1170,9 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
       grid.append(...cards);
       domSort = sortF.value;
     }
-    visible = [];
-    for (const card of cards) {
-      const show = matches(card, q, mat, brand, color, currentStore, diameter, weight, onlyInStock);
-      card.style.display = show ? '' : 'none';
-      if (show) visible.push(card);
-    }
+    visible = cards.filter(card => matches(card, q, mat, brand, color, currentStore, diameter, weight, onlyInStock));
+    limit = PAGE;
+    showPage();
 
     const n = visible.length;
     summary.textContent = `Знайдено ${n} ${PRODUCT_WORD[plural.select(n)]}`;
@@ -1108,10 +1182,27 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
       noResultsTitle.textContent = title as string;
       noResultsHint.textContent = hint as string;
     }
-    applyView();
     syncSortIndicators();
     updateUrl();
   }
+
+  // Show the first `limit` matching cards (or rows) and the button for more.
+  function showPage() {
+    const shown = new Set(visible.slice(0, limit));
+    for (const card of cards) card.style.display = shown.has(card) ? '' : 'none';
+    const rest = visible.length - shown.size;
+    showMore.hidden = rest <= 0;
+    if (rest > 0) {
+      const next = Math.min(PAGE, rest);
+      showMoreBtn.textContent = `Показати ще ${next}`;
+      showMoreNote.textContent = `Показано ${shown.size} з ${visible.length}`;
+    }
+    applyView();
+  }
+  showMoreBtn.addEventListener('click', () => {
+    limit += PAGE;
+    showPage();
+  });
 
   // Mirror sortF.value onto the table headers (aria-sort drives the arrow).
   function syncSortIndicators() {
