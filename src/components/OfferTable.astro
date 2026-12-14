@@ -2,7 +2,7 @@
 // Offers as a table: photo and name, seller, spool size, price, price per kg.
 // Also emits nothing but markup — structured data is the page's job.
 import { resizedImg } from '../utils/imgProxy';
-import { imageAlt, uah, type Offer } from '../utils/catalog';
+import { imageAlt, minOrderNote, uah, type Offer } from '../utils/catalog';
 
 interface Props {
   offers: Offer[];
@@ -35,9 +35,23 @@ const kg = (n: number) => `${String(n).replace('.', ',')} кг`;
           <td>{o.brand}</td>
           <td class="num">{kg(o.weightKg)}</td>
           <td class="num">{uah(o.pricePerSpool)}</td>
-          <td class="num"><strong>{uah(o.pricePerKg)}</strong></td>
+          <td class="num">
+            <strong>{uah(o.pricePerKg)}</strong>
+            {minOrderNote(o) && <small class="min-order">{minOrderNote(o)}</small>}
+          </td>
         </tr>
       ))}
     </tbody>
   </table>
 </div>
+
+<style>
+  /* Bulk-only sellers: the minimum order sits under the price per kg. */
+  .min-order {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: var(--color-text-secondary);
+    white-space: nowrap;
+  }
+</style>

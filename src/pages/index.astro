@@ -5,7 +5,7 @@ import companies from '../data/companies.json';
 import { relativeTime } from '../utils/relativeTime';
 import { resizedImg } from '../utils/imgProxy';
 import { colorHex, solidColorHex } from '../utils/colorHex';
-import { materialSummaries, imageAlt, productSchema } from '../utils/catalog';
+import { materialSummaries, imageAlt, minOrderNote, productSchema } from '../utils/catalog';
 
 interface Product {
   store: string;
@@ -25,6 +25,7 @@ interface Product {
   inStock: boolean | null;
   name: string | null;
   checkedAt?: string;
+  minOrderKg?: number;
 }
 
 const data = productsData as { lastChecked: string; products: Product[]; stats: Record<string, { products: number }> };
@@ -274,7 +275,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
       <td class="num" data-cell="weight"></td>
       <td class="num" data-cell="diameter"></td>
       <td class="num" data-cell="pps"></td>
-      <td class="num" data-cell="ppk"></td>
+      <td class="num"><span data-cell="ppk"></span><small class="min-order" data-cell="minorder"></small></td>
       <td><span class="tag" data-cell="stock"></span></td>
     </tr>
   </template>
@@ -297,6 +298,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
         data-pps={pps ?? 0}
         data-weight={p.weightKg ?? 0}
         data-diameter={p.diameterMm ?? 0}
+        data-minorder={minOrderNote(p) ?? undefined}
         data-search={`${p.name ?? ''} ${p.sku ?? ''} ${p.color ?? ''} ${p.brand}`.toLowerCase()}
       >
         <a class="product-card-link" href={p.url} target="_blank" rel="noopener noreferrer">
@@ -339,6 +341,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
               }
               {ppk !== null && <span class="price-kg">{Math.round(ppk)} грн/кг</span>}
             </div>
+            {ppk !== null && minOrderNote(p) && <p class="min-order">{minOrderNote(p)}</p>}
           </div>
         </a>
       </article>
@@ -838,6 +841,13 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     white-space: nowrap;
   }
   .stock-note { font-size: 0.85rem; color: var(--color-text-secondary); }
+  /* Bulk-only sellers: the minimum order under the price (card and table). */
+  .min-order {
+    margin: 0;
+    font-size: 0.75rem;
+    color: var(--color-text-secondary);
+  }
+  td .min-order { display: block; white-space: nowrap; }
   .stock-note-0 { color: var(--color-danger); }
   @media (max-width: 560px) {
     .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
@@ -943,6 +953,8 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     cell('diameter').textContent = orDash(d.diameter, ' мм');
     cell('pps').textContent = orDash(d.pps);
     cell('ppk').textContent = Number(d.ppk) ? String(Math.round(Number(d.ppk))) : '—';
+    if (Number(d.ppk) && d.minorder) cell('minorder').textContent = d.minorder;
+    else cell('minorder').remove();
     const stock = cell('stock');
     stock.classList.add(d.instock === '1' ? 'tag-in' : d.instock === '0' ? 'tag-out' : 'tag-unknown');
     stock.textContent = d.instock === '1' ? 'В наявн.' : d.instock === '0' ? 'Немає' : 'Уточнюйте';

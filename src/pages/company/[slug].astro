@@ -13,6 +13,7 @@ interface Company {
   url: string;
   materials: string[];
   phone?: string;
+  minOrder?: string;
   description: string;
   socials?: {
     telegram?: string;
@@ -123,6 +124,12 @@ const breadcrumbs = {
           <span class="detail-label">Матеріали</span>
           <span>{company.materials.join(', ')}</span>
         </div>
+        {company.minOrder && (
+          <div class="detail-item">
+            <span class="detail-label">Мінімальне замовлення</span>
+            <span>{company.minOrder}</span>
+          </div>
+        )}
         {checkedAt && (
           <div class="detail-item">
             <span class="detail-label">Наявність перевірено</span>

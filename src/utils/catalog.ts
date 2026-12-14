@@ -23,6 +23,8 @@ export interface Product {
   inStock: boolean | null;
   name: string | null;
   checkedAt?: string;
+  /** Smallest order the seller accepts, kg (bulk-only sellers). */
+  minOrderKg?: number;
 }
 
 export interface Company {
@@ -47,6 +49,10 @@ export const dataDate = new Date(lastChecked)
 export const trackedCompanies = companies.filter(c => products.some(p => p.store === c.id));
 
 export const uah = (n: number) => `${Math.round(n).toLocaleString('uk-UA')} грн`;
+
+/** "мін. замовлення 15 кг" for bulk-only sellers, null for everyone else. */
+export const minOrderNote = (p: { minOrderKg?: number }) =>
+  p.minOrderKg ? `мін. замовлення ${String(p.minOrderKg).replace('.', ',')} кг` : null;
 
 const pluralRules = new Intl.PluralRules('uk');
 /** plural(3, 'пропозиція', 'пропозиції', 'пропозицій') → "3 пропозиції" */
