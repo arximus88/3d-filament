@@ -8,6 +8,9 @@ const SITE = 'https://filaments.borys.app';
 
 export default defineConfig({
   site: SITE,
+  // The CSS is small (≈ 6 KiB compressed per page), so inline it: two
+  // render-blocking stylesheet requests cost more than the bytes do.
+  build: { inlineStylesheets: 'always' },
   integrations: [
     sitemap({
       // Every page is rebuilt from fresh data on each deploy.
