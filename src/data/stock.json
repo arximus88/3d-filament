@@ -1,10 +1,10 @@
 {
-  "lastChecked": "2026-12-14T16:41:13.120Z",
+  "lastChecked": "2026-12-14T22:15:53.143Z",
   "companies": {
     "lbl-corp": {
-      "PLA": "out",
+      "PLA": "in",
       "PETG": "in",
-      "checkedAt": "2026-12-13T19:51:37.057Z"
+      "checkedAt": "2026-12-14T22:15:53.143Z"
     },
     "monofilament": {
       "PLA": "in",
@@ -21,7 +21,7 @@
       "PP": "out",
       "HIPS": "out",
       "Composite": "out",
-      "checkedAt": "2026-12-14T16:41:13.120Z"
+      "checkedAt": "2026-12-14T22:15:53.143Z"
     },
     "u3df": {
       "PLA": "in",
@@ -32,7 +32,7 @@
       "PCTG": "out",
       "Nylon": "out",
       "PC": "out",
-      "checkedAt": "2026-12-13T19:51:37.057Z"
+      "checkedAt": "2026-12-14T22:15:53.143Z"
     },
     "plexiwire": {
       "PLA": "in",
@@ -41,47 +41,47 @@
       "TPU": "in",
       "ASA": "in",
       "Nylon": "in",
-      "checkedAt": "2026-12-13T19:51:37.057Z"
+      "checkedAt": "2026-12-14T22:15:53.143Z"
     },
     "3dfilament": {
       "PLA": "in",
       "ABS": "out",
       "PETG": "in",
-      "checkedAt": "2026-12-13T19:51:37.057Z"
+      "checkedAt": "2026-12-14T22:15:53.143Z"
     },
     "pochatok-filament": {
       "PLA": "in",
       "PETG": "in",
       "PVA": "out",
-      "checkedAt": "2026-12-14T16:41:13.120Z"
+      "checkedAt": "2026-12-14T22:15:53.143Z"
     },
     "fainyi-3d": {
       "PLA": "in",
       "PETG": "in",
       "ABS": "unknown",
-      "checkedAt": "2026-12-13T19:51:37.057Z"
+      "checkedAt": "2026-12-14T22:15:53.143Z"
     },
     "polydream": {
-      "ABS": "in",
+      "ABS": "out",
       "PLA": "in",
       "PETG": "in",
       "ASA": "in",
       "TPU": "in",
       "Nylon": "in",
       "mABS": "in",
-      "checkedAt": "2026-12-13T19:51:37.057Z"
+      "checkedAt": "2026-12-14T22:15:53.143Z"
     },
     "techfil": {
       "PLA": "unknown",
       "PETG": "in",
       "ABS": "in",
       "ASA": "in",
-      "checkedAt": "2026-12-13T19:51:37.057Z"
+      "checkedAt": "2026-12-14T22:15:53.143Z"
     },
     "armyprint": {
       "PETG": "in",
       "PETG-ESD": "in",
-      "checkedAt": "2026-12-14T14:08:22.974Z"
+      "checkedAt": "2026-12-14T22:15:53.143Z"
     }
   }
 }
