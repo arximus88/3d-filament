@@ -142,7 +142,8 @@ export function productSchema(p: (typeof products)[number]) {
     name: p.name ?? `${p.material} ${p.color ?? ''}`.trim(),
     url: p.url,
     image: p.image ?? undefined,
-    sku: p.sku ?? undefined,
+    // Google rejects SKUs with whitespace ("…_Transparent Yellow"); skip those.
+    sku: p.sku && !/\s/.test(p.sku) ? p.sku : undefined,
     category: 'Філамент для 3D-друку',
     material: p.material,
     color: p.color ?? undefined,
