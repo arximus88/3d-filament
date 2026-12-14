@@ -25,216 +25,107 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
 
       <svg class="nf-svg" viewBox="0 0 640 276" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
-          <!-- Horizontal FDM layer-line texture -->
+          <!-- FDM layer lines, 6 px per layer -->
           <pattern id="nf-layers" width="8" height="6" patternUnits="userSpaceOnUse">
-            <line x1="0" y1="5.5" x2="8" y2="5.5" stroke="var(--color-on-accent)" stroke-opacity="0.24" stroke-width="1" />
-            <line x1="0" y1="1.5" x2="8" y2="1.5" stroke="var(--color-bg-secondary)" stroke-opacity="0.14" stroke-width="0.8" />
+            <line x1="0" y1="5.5" x2="8" y2="5.5" stroke="var(--color-on-accent)" stroke-opacity="0.22" />
           </pattern>
-          <!-- Subtle slicer background grid -->
           <pattern id="nf-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-            <path d="M 24 0 L 0 0 0 24" stroke="var(--color-border)" stroke-opacity="0.45" stroke-width="1" />
+            <path d="M24 0H0V24" stroke="var(--color-border)" stroke-opacity="0.45" />
           </pattern>
-          <!-- Clip for the lower clean part of "0" -->
-          <clipPath id="nf-zero-bot">
-            <rect x="210" y="168" width="140" height="72" />
-          </clipPath>
-          <!-- Clip for the upper shifted part of "0" -->
-          <clipPath id="nf-zero-top">
-            <rect x="210" y="108" width="140" height="60" />
-          </clipPath>
+          <!-- Digits share one box: 104 wide, from y 112 (top) to 226 (bed) -->
+          <path id="nf-four" fill-rule="evenodd" d="M62 112H88V174H104V196H88V226H62V196H0V174ZM62 148 36 174H62Z" />
+          <path id="nf-zero" fill-rule="evenodd" d="M44 112H60A44 44 0 0 1 104 156V182A44 44 0 0 1 60 226H44A44 44 0 0 1 0 182V156A44 44 0 0 1 44 112ZM52 138A26 26 0 0 1 78 164V174A26 26 0 0 1 52 200 26 26 0 0 1 26 174V164A26 26 0 0 1 52 138Z" />
+          <!-- The "0" shifts at y 186: a layer boundary, on the straight part of the sides -->
+          <clipPath id="nf-below"><rect x="0" y="186" width="640" height="60" /></clipPath>
+          <clipPath id="nf-above"><rect x="0" y="100" width="640" height="86" /></clipPath>
         </defs>
 
-        <!-- Chamber background grid -->
         <rect x="12" y="10" width="616" height="218" rx="8" fill="url(#nf-grid)" />
 
-        <!-- X-axis gantry rails & end brackets -->
-        <g class="nf-gantry">
-          <rect x="18" y="24" width="12" height="28" rx="3" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.5" />
-          <rect x="610" y="24" width="12" height="28" rx="3" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.5" />
-          <line x1="30" y1="32" x2="610" y2="32" stroke="var(--color-border)" stroke-width="3" />
-          <line x1="30" y1="44" x2="610" y2="44" stroke="var(--color-border)" stroke-width="3" />
-          <!-- Belt line -->
-          <line x1="30" y1="38" x2="610" y2="38" stroke="var(--color-text-secondary)" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4 3" />
+        <!-- X gantry -->
+        <g>
+          <rect x="18" y="33" width="12" height="28" rx="3" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.5" />
+          <rect x="610" y="33" width="12" height="28" rx="3" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.5" />
+          <path d="M30 41H610M30 53H610" stroke="var(--color-border)" stroke-width="3" />
+          <path d="M30 47H610" stroke="var(--color-text-secondary)" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4 3" />
         </g>
 
-        <!-- Heated build plate (PEI sheet) -->
-        <g class="nf-bed">
-          <!-- Plate shadow -->
+        <!-- Build plate -->
+        <g>
           <ellipse cx="320" cy="257" rx="284" ry="8" fill="var(--color-text-primary)" fill-opacity="0.06" />
-          <!-- Top surface -->
-          <path d="M 46 226 L 594 226 L 618 248 L 22 248 Z" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.5" />
-          <!-- Perspective bed grid lines -->
-          <line x1="120" y1="226" x2="104" y2="248" stroke="var(--color-border)" stroke-opacity="0.6" stroke-width="1" />
-          <line x1="220" y1="226" x2="212" y2="248" stroke="var(--color-border)" stroke-opacity="0.6" stroke-width="1" />
-          <line x1="320" y1="226" x2="320" y2="248" stroke="var(--color-border)" stroke-opacity="0.6" stroke-width="1" />
-          <line x1="420" y1="226" x2="428" y2="248" stroke="var(--color-border)" stroke-opacity="0.6" stroke-width="1" />
-          <line x1="520" y1="226" x2="536" y2="248" stroke="var(--color-border)" stroke-opacity="0.6" stroke-width="1" />
-          <line x1="34" y1="237" x2="606" y2="237" stroke="var(--color-border)" stroke-opacity="0.55" stroke-width="1" />
-          <!-- Front plate thickness -->
+          <path d="M46 226H594L618 248H22Z" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.5" />
+          <path d="M120 226 104 248M220 226 212 248M320 226V248M420 226 428 248M520 226 536 248M34 237H606" stroke="var(--color-border)" stroke-opacity="0.6" />
           <rect x="22" y="248" width="596" height="7" rx="2" fill="var(--color-border)" />
-          <!-- Bed clips -->
           <rect x="52" y="244" width="22" height="7" rx="2" fill="var(--color-text-secondary)" fill-opacity="0.55" />
           <rect x="566" y="244" width="22" height="7" rx="2" fill="var(--color-text-secondary)" fill-opacity="0.55" />
         </g>
 
-        <!-- DIGIT 1: Cleanly printed "4" with brim and FDM layer lines -->
-        <g class="nf-digit-1">
-          <!-- Brim on the bed -->
-          <ellipse cx="144" cy="234" rx="52" ry="5" fill="var(--color-accent)" fill-opacity="0.18" />
-          <!-- Solid printed "4" -->
-          <path
-            d="M 150 116 L 176 116 L 176 186 L 194 186 L 194 208 L 176 208 L 176 234 L 150 234 L 150 208 L 92 208 L 92 186 L 150 116 Z M 150 148 L 118 186 L 150 186 Z"
-            fill="var(--color-accent)"
-            fill-rule="evenodd"
-          />
-          <path
-            d="M 150 116 L 176 116 L 176 186 L 194 186 L 194 208 L 176 208 L 176 234 L 150 234 L 150 208 L 92 208 L 92 186 L 150 116 Z M 150 148 L 118 186 L 150 186 Z"
-            fill="url(#nf-layers)"
-            fill-rule="evenodd"
-          />
-          <path
-            d="M 150 116 L 176 116 L 176 186 L 194 186 L 194 208 L 176 208 L 176 234 L 150 234 L 150 208 L 92 208 L 92 186 L 150 116 Z M 150 148 L 118 186 L 150 186 Z"
-            stroke="var(--color-accent-text)"
-            stroke-opacity="0.35"
-            stroke-width="1.2"
-            fill-rule="evenodd"
-          />
-        </g>
-
-        <!-- DIGIT 2: "0" with a classic mid-print layer shift -->
-        <g class="nf-digit-2">
-          <!-- Brim -->
-          <ellipse cx="276" cy="234" rx="52" ry="5" fill="var(--color-accent)" fill-opacity="0.18" />
-
-          <!-- Bottom half of "0" (properly aligned) -->
-          <g clip-path="url(#nf-zero-bot)">
-            <path
-              d="M 276 116 C 310 116 326 138 326 175 C 326 212 310 234 276 234 C 242 234 226 212 226 175 C 226 138 242 116 276 116 Z M 276 138 C 258 138 252 152 252 175 C 252 198 258 212 276 212 C 294 212 300 198 300 175 C 300 152 294 138 276 138 Z"
-              fill="var(--color-accent)"
-              fill-rule="evenodd"
-            />
-            <path
-              d="M 276 116 C 310 116 326 138 326 175 C 326 212 310 234 276 234 C 242 234 226 212 226 175 C 226 138 242 116 276 116 Z M 276 138 C 258 138 252 152 252 175 C 252 198 258 212 276 212 C 294 212 300 198 300 175 C 300 152 294 138 276 138 Z"
-              fill="url(#nf-layers)"
-              fill-rule="evenodd"
-            />
+        <!-- Shifted left so the spaghetti spilling right keeps the group centred -->
+        <g transform="translate(-16 0)">
+          <!-- Brims: where each print meets the plate -->
+          <g fill="var(--color-accent)" fill-opacity="0.18">
+            <ellipse cx="203" cy="228" rx="30" ry="4" />
+            <ellipse cx="320" cy="228" rx="60" ry="4" />
+            <ellipse cx="483" cy="228" rx="30" ry="4" />
           </g>
 
-          <!-- Top half of "0" (shifted right by +14px!) -->
-          <g transform="translate(14, 0)" clip-path="url(#nf-zero-top)">
-            <path
-              d="M 276 116 C 310 116 326 138 326 175 C 326 212 310 234 276 234 C 242 234 226 212 226 175 C 226 138 242 116 276 116 Z M 276 138 C 258 138 252 152 252 175 C 252 198 258 212 276 212 C 294 212 300 198 300 175 C 300 152 294 138 276 138 Z"
-              fill="var(--color-accent)"
-              fill-rule="evenodd"
-            />
-            <path
-              d="M 276 116 C 310 116 326 138 326 175 C 326 212 310 234 276 234 C 242 234 226 212 226 175 C 226 138 242 116 276 116 Z M 276 138 C 258 138 252 152 252 175 C 252 198 258 212 276 212 C 294 212 300 198 300 175 C 300 152 294 138 276 138 Z"
-              fill="url(#nf-layers)"
-              fill-rule="evenodd"
-            />
+          <!-- 4: printed clean -->
+          <g transform="translate(128 0)">
+            <use href="#nf-four" fill="var(--color-accent)" />
+            <use href="#nf-four" fill="url(#nf-layers)" />
           </g>
 
-          <!-- Tiny loose overhang strands at the layer-shift seam -->
-          <path d="M 326 168 Q 344 172 340 183" stroke="var(--color-accent)" stroke-width="2.4" stroke-linecap="round" />
-          <path d="M 240 168 Q 225 173 229 182" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" />
-        </g>
-
-        <!-- DIGIT 3: Ghost slicer wireframe of the missing "4" + detached base + spaghetti nest -->
-        <g class="nf-digit-3">
-          <!-- Dashed slicer preview showing what was supposed to print -->
-          <path
-            d="M 442 116 L 468 116 L 468 186 L 486 186 L 486 208 L 468 208 L 468 234 L 442 234 L 442 208 L 384 208 L 384 186 L 442 116 Z M 442 148 L 410 186 L 442 186 Z"
-            stroke="var(--color-text-secondary)"
-            stroke-opacity="0.38"
-            stroke-width="1.5"
-            stroke-dasharray="5 4"
-            fill-rule="evenodd"
-          />
-
-          <!-- First few layers that warped and peeled off the plate -->
-          <path
-            d="M 438 234 L 470 234 L 472 220 Q 456 223 441 215 Z"
-            fill="var(--color-accent)"
-          />
-          <path
-            d="M 384 228 Q 402 235 426 232"
-            stroke="var(--color-accent)"
-            stroke-width="4"
-            stroke-linecap="round"
-          />
-
-          <!-- Spaghetti pile (layered curls for depth) -->
-          <g class="nf-spaghetti" stroke-linecap="round" stroke-linejoin="round">
-            <!-- Back darker strands -->
-            <path
-              d="M 374 231 C 364 210, 396 196, 412 216 C 424 232, 396 239, 418 220 C 440 201, 466 184, 492 202 C 516 218, 496 239, 524 232 C 546 227, 550 202, 528 194"
-              stroke="var(--color-accent-text)"
-              stroke-opacity="0.55"
-              stroke-width="3.2"
-            />
-            <path
-              d="M 392 212 C 378 186, 418 164, 438 184 C 454 200, 424 224, 456 218 C 488 212, 514 176, 488 160 C 466 146, 444 174, 474 188 C 504 202, 536 184, 526 216"
-              stroke="var(--color-accent)"
-              stroke-width="3.6"
-            />
-            <!-- Mid bright curls -->
-            <path
-              d="M 366 226 C 388 220, 382 186, 412 192 C 438 197, 428 232, 462 228 C 492 224, 476 182, 506 186 C 534 190, 530 228, 554 233"
-              stroke="var(--color-accent-hover)"
-              stroke-width="3"
-            />
-            <path
-              d="M 412 174 C 428 148, 468 144, 472 172 C 476 196, 434 206, 446 180 C 458 154, 498 156, 510 178 C 520 198, 488 224, 514 230"
-              stroke="var(--color-accent)"
-              stroke-width="2.8"
-            />
-            <!-- Stray loose loops spilling over the front edge -->
-            <path
-              d="M 432 228 C 444 242, 470 245, 484 233 C 496 222, 478 210, 498 214"
-              stroke="var(--color-accent)"
-              stroke-width="2.6"
-            />
-            <path
-              d="M 396 234 C 388 242, 372 241, 362 235"
-              stroke="var(--color-accent-hover)"
-              stroke-width="2.4"
-            />
+          <!-- 0: layer shift — bottom layers sit true, everything above y 186 moved 12 px -->
+          <g transform="translate(268 0)">
+            <use href="#nf-zero" clip-path="url(#nf-above)" stroke="var(--color-text-secondary)" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5 4" />
+            <g clip-path="url(#nf-below)">
+              <use href="#nf-zero" fill="var(--color-accent)" />
+              <use href="#nf-zero" fill="url(#nf-layers)" />
+            </g>
+            <g transform="translate(12 0)" clip-path="url(#nf-above)">
+              <use href="#nf-zero" fill="var(--color-accent)" />
+              <use href="#nf-zero" fill="url(#nf-layers)" />
+            </g>
+            <!-- Sagging extrusion under the overhang -->
+            <path d="M104 187Q110 193 115 187" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" />
           </g>
-        </g>
 
-        <!-- Moving extruder carriage + nozzle extruding into thin air -->
-        <g class="nf-carriage">
-          <!-- Bowden filament tube curving up -->
-          <path d="M 456 20 C 456 8, 476 6, 494 12" stroke="var(--color-text-secondary)" stroke-width="2.5" stroke-linecap="round" />
-          <!-- Filament inside tube -->
-          <path d="M 456 20 C 456 10, 474 8, 492 13" stroke="var(--color-accent)" stroke-width="1.2" stroke-linecap="round" />
+          <!-- 4: never printed. Slicer preview, the first layers that let go, and the spaghetti -->
+          <g transform="translate(408 0)">
+            <use href="#nf-four" fill="var(--color-accent)" fill-opacity="0.12" />
+          </g>
 
-          <!-- Carriage housing -->
-          <rect x="430" y="20" width="52" height="44" rx="6" fill="var(--color-bg-secondary)" stroke="var(--color-border)" stroke-width="1.8" />
-          <!-- Fan grille details -->
-          <circle cx="456" cy="42" r="12" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.3" />
-          <circle cx="456" cy="42" r="4" fill="var(--color-text-secondary)" fill-opacity="0.5" />
-          <!-- Status LED on carriage -->
-          <circle class="nf-led" cx="473" cy="29" r="2.6" fill="var(--color-danger)" />
+          <g class="nf-nest" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 1">
+            <path pathLength="1" stroke="var(--color-accent-text)" stroke-opacity="0.5" stroke-width="3" d="M404 230C398 212 426 204 436 218 446 232 420 236 440 222 460 206 488 200 506 214 522 226 508 236 530 230 548 224 548 206 532 202" />
+            <path pathLength="1" stroke="var(--color-accent)" stroke-width="3.4" d="M420 214C412 194 444 186 456 200 468 214 444 226 470 222 496 218 512 192 494 186 478 180 466 200 488 206 510 212 538 200 532 222" />
+            <path pathLength="1" stroke="var(--color-accent-hover)" stroke-width="3" d="M398 228C416 222 412 198 436 202 458 206 450 230 478 228 504 226 494 196 518 200 540 204 536 226 556 231" />
+            <path pathLength="1" stroke="var(--color-accent)" stroke-width="2.8" d="M452 196C462 178 492 176 496 192 500 206 470 212 478 196 486 180 514 184 520 198" />
+            <path pathLength="1" stroke="var(--color-accent)" stroke-width="2.6" d="M446 230C456 240 480 241 492 232 502 224 488 214 506 218" />
+          </g>
 
-          <!-- Heatsink fins -->
-          <line x1="444" y1="69" x2="468" y2="69" stroke="var(--color-text-secondary)" stroke-width="2" stroke-linecap="round" />
-          <line x1="446" y1="74" x2="466" y2="74" stroke="var(--color-text-secondary)" stroke-width="2" stroke-linecap="round" />
+          <!-- First two layers of the stem: peeled off the plate -->
+          <rect x="470" y="214" width="26" height="12" rx="1.5" fill="var(--color-accent)" transform="rotate(-14 496 226)" stroke="var(--color-accent-text)" stroke-opacity="0.5" />
 
-          <!-- Heatblock -->
-          <rect x="444" y="79" width="24" height="12" rx="2" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.5" />
+          <!-- Slicer outline on top, so the missing "4" reads through the tangle -->
+          <use class="nf-ghost" href="#nf-four" x="408" stroke="var(--color-text-secondary)" stroke-opacity="0.85" stroke-width="2" stroke-dasharray="6 4" stroke-linejoin="round" />
 
-          <!-- Brass nozzle -->
-          <path d="M 450 91 L 462 91 L 458 103 L 454 103 Z" fill="var(--color-accent)" stroke="var(--color-accent-text)" stroke-opacity="0.5" stroke-width="1" />
-
-          <!-- Fresh extruded strand curling in mid-air -->
-          <path
-            class="nf-strand"
-            d="M 456 103 C 456 122, 438 124, 444 139 C 450 153, 472 146, 464 162"
-            stroke="var(--color-accent)"
-            stroke-width="2.6"
-            stroke-linecap="round"
-          />
+          <!-- Print head: arrives over the "4", then keeps extruding into air -->
+          <g class="nf-head-in">
+            <g class="nf-head-drift">
+              <path class="nf-hang" pathLength="1" stroke-dasharray="1 1" d="M483 112C483 130 470 136 474 150 478 164 496 164 490 178 486 188 476 190 480 196" stroke="var(--color-accent)" stroke-width="2.6" stroke-linecap="round" />
+              <g transform="translate(27 9)">
+                <path d="M456 20C456 8 476 6 494 12" stroke="var(--color-text-secondary)" stroke-width="2.5" stroke-linecap="round" />
+                <path d="M456 20C456 10 474 8 492 13" stroke="var(--color-accent)" stroke-width="1.2" stroke-linecap="round" />
+                <rect x="430" y="20" width="52" height="44" rx="6" fill="var(--color-bg-secondary)" stroke="var(--color-border)" stroke-width="1.8" />
+                <circle cx="456" cy="42" r="12" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.3" />
+                <circle cx="456" cy="42" r="4" fill="var(--color-text-secondary)" fill-opacity="0.5" />
+                <circle class="nf-led" cx="473" cy="29" r="2.6" fill="var(--color-danger)" />
+                <path d="M444 69H468M446 74H466" stroke="var(--color-text-secondary)" stroke-width="2" stroke-linecap="round" />
+                <rect x="444" y="79" width="24" height="12" rx="2" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.5" />
+                <path d="M450 91H462L458 103H454Z" fill="var(--color-accent)" stroke="var(--color-accent-text)" stroke-opacity="0.5" />
+              </g>
+            </g>
+          </g>
         </g>
       </svg>
     </figure>
@@ -377,22 +268,40 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
     transform: translateY(-1px);
   }
 
-  /* Motion: only when the visitor allows it */
+  /* Motion: only when the visitor allows it. Without it every element sits
+     in its final place, so the reduced-motion frame is the finished scene.
+     Story: the head glides in from the "0", the strand drops, the nest
+     grows, then the head keeps idling over the empty "4" for good. */
   @media (prefers-reduced-motion: no-preference) {
     .nf-dot,
     .nf-led {
       animation: nf-blink 1.8s ease-in-out infinite;
     }
 
-    .nf-carriage {
-      animation: nf-print-head 5.6s ease-in-out infinite;
+    .nf-head-in {
+      animation: nf-head-in 1.4s cubic-bezier(0.45, 0, 0.2, 1) both;
     }
 
-    .nf-strand {
-      transform-box: fill-box;
-      transform-origin: top center;
-      animation: nf-sway 2.8s ease-in-out infinite;
+    .nf-head-drift {
+      animation: nf-drift 7s ease-in-out 3.4s infinite;
     }
+
+    .nf-hang {
+      transform-box: fill-box;
+      transform-origin: 50% 0;
+      animation:
+        nf-draw 0.7s ease-out 1.3s both,
+        nf-sway 7s ease-in-out 3.4s infinite;
+    }
+
+    .nf-nest path {
+      animation: nf-draw 0.9s ease-out both;
+    }
+    .nf-nest path:nth-child(1) { animation-delay: 1.7s; }
+    .nf-nest path:nth-child(2) { animation-delay: 1.9s; }
+    .nf-nest path:nth-child(3) { animation-delay: 2.1s; }
+    .nf-nest path:nth-child(4) { animation-delay: 2.3s; }
+    .nf-nest path:nth-child(5) { animation-delay: 2.5s; }
   }
 
   @keyframes nf-blink {
@@ -400,15 +309,26 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
     50% { opacity: 0.35; }
   }
 
-  @keyframes nf-print-head {
-    0%, 100% { transform: translateX(0px); }
-    35% { transform: translateX(46px); }
-    72% { transform: translateX(-48px); }
+  @keyframes nf-head-in {
+    from { transform: translateX(-163px); }
   }
 
+  @keyframes nf-drift {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(10px); }
+  }
+
+  /* The strand trails behind the head as it drifts. */
   @keyframes nf-sway {
     0%, 100% { transform: rotate(0deg); }
-    50% { transform: rotate(7deg); }
+    50% { transform: rotate(4deg); }
+  }
+
+  /* The dash hides the round cap only with opacity, hence both. */
+  @keyframes nf-draw {
+    from { stroke-dashoffset: 1; opacity: 0; }
+    15% { opacity: 1; }
+    to { stroke-dashoffset: 0; opacity: 1; }
   }
 
   @media (max-width: 480px) {
@@ -419,6 +339,12 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
 
     .nf-btn {
       width: 100%;
+    }
+
+    /* The SVG shrinks to ~55 %: keep the missing "4" outline legible. */
+    .nf-ghost {
+      stroke-width: 3.2;
+      stroke-dasharray: 8 5;
     }
   }
 </style>
