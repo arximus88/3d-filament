@@ -15,22 +15,272 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
 ---
 
 <Layout title="Сторінку не знайдено — 3D Філамент UA" description="Такої сторінки в каталозі філаменту немає." noindex>
-  <article class="prose not-found">
-    <h1>Такої сторінки немає</h1>
-    <p>
-      Можливо, посилання застаріло: сторінки окремих кольорів з'являються й зникають разом із пропозиціями в магазинах.
-    </p>
-    <p id="materialHint" hidden></p>
-    <p><a class="cta" href="/">До каталогу філаменту →</a></p>
+  <article class="nf">
+    <figure class="nf-stage" aria-hidden="true">
+      <div class="nf-hud">
+        <span class="nf-status">
+          <span class="nf-dot"></span>
+          <span>ERR 404 · Спагеті-детектор</span>
+        </span>
+        <span class="nf-telemetry">
+          <span>Сопло 210°C</span>
+          <span class="nf-sep">·</span>
+          <span>Стіл 60°C</span>
+          <span class="nf-sep">·</span>
+          <span>Шар 404</span>
+        </span>
+      </div>
 
-    <h2>Куди ще можна піти</h2>
-    <ul>
-      {materials.map(m => (
-        <li><a href={`/material/${m.slug}/`}>{m.material}</a> — ціни й наявність</li>
-      ))}
-      <li><a href="/prices/">Ціни на філамент</a> за матеріалами</li>
-      <li><a href="/shops/">Магазини й виробники</a></li>
-    </ul>
+      <svg class="nf-svg" viewBox="0 0 640 276" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <!-- Horizontal FDM layer-line texture -->
+          <pattern id="nf-layers" width="8" height="6" patternUnits="userSpaceOnUse">
+            <line x1="0" y1="5.5" x2="8" y2="5.5" stroke="var(--color-on-accent)" stroke-opacity="0.24" stroke-width="1" />
+            <line x1="0" y1="1.5" x2="8" y2="1.5" stroke="var(--color-bg-secondary)" stroke-opacity="0.14" stroke-width="0.8" />
+          </pattern>
+          <!-- Subtle slicer background grid -->
+          <pattern id="nf-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+            <path d="M 24 0 L 0 0 0 24" stroke="var(--color-border)" stroke-opacity="0.45" stroke-width="1" />
+          </pattern>
+          <!-- Clip for the lower clean part of "0" -->
+          <clipPath id="nf-zero-bot">
+            <rect x="210" y="168" width="140" height="72" />
+          </clipPath>
+          <!-- Clip for the upper shifted part of "0" -->
+          <clipPath id="nf-zero-top">
+            <rect x="210" y="108" width="140" height="60" />
+          </clipPath>
+        </defs>
+
+        <!-- Chamber background grid -->
+        <rect x="12" y="10" width="616" height="218" rx="8" fill="url(#nf-grid)" />
+
+        <!-- X-axis gantry rails & end brackets -->
+        <g class="nf-gantry">
+          <rect x="18" y="24" width="12" height="28" rx="3" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.5" />
+          <rect x="610" y="24" width="12" height="28" rx="3" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.5" />
+          <line x1="30" y1="32" x2="610" y2="32" stroke="var(--color-border)" stroke-width="3" />
+          <line x1="30" y1="44" x2="610" y2="44" stroke="var(--color-border)" stroke-width="3" />
+          <!-- Belt line -->
+          <line x1="30" y1="38" x2="610" y2="38" stroke="var(--color-text-secondary)" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4 3" />
+        </g>
+
+        <!-- Heated build plate (PEI sheet) -->
+        <g class="nf-bed">
+          <!-- Plate shadow -->
+          <ellipse cx="320" cy="257" rx="284" ry="8" fill="var(--color-text-primary)" fill-opacity="0.06" />
+          <!-- Top surface -->
+          <path d="M 46 226 L 594 226 L 618 248 L 22 248 Z" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.5" />
+          <!-- Perspective bed grid lines -->
+          <line x1="120" y1="226" x2="104" y2="248" stroke="var(--color-border)" stroke-opacity="0.6" stroke-width="1" />
+          <line x1="220" y1="226" x2="212" y2="248" stroke="var(--color-border)" stroke-opacity="0.6" stroke-width="1" />
+          <line x1="320" y1="226" x2="320" y2="248" stroke="var(--color-border)" stroke-opacity="0.6" stroke-width="1" />
+          <line x1="420" y1="226" x2="428" y2="248" stroke="var(--color-border)" stroke-opacity="0.6" stroke-width="1" />
+          <line x1="520" y1="226" x2="536" y2="248" stroke="var(--color-border)" stroke-opacity="0.6" stroke-width="1" />
+          <line x1="34" y1="237" x2="606" y2="237" stroke="var(--color-border)" stroke-opacity="0.55" stroke-width="1" />
+          <!-- Front plate thickness -->
+          <rect x="22" y="248" width="596" height="7" rx="2" fill="var(--color-border)" />
+          <!-- Bed clips -->
+          <rect x="52" y="244" width="22" height="7" rx="2" fill="var(--color-text-secondary)" fill-opacity="0.55" />
+          <rect x="566" y="244" width="22" height="7" rx="2" fill="var(--color-text-secondary)" fill-opacity="0.55" />
+        </g>
+
+        <!-- DIGIT 1: Cleanly printed "4" with brim and FDM layer lines -->
+        <g class="nf-digit-1">
+          <!-- Brim on the bed -->
+          <ellipse cx="144" cy="234" rx="52" ry="5" fill="var(--color-accent)" fill-opacity="0.18" />
+          <!-- Solid printed "4" -->
+          <path
+            d="M 150 116 L 176 116 L 176 186 L 194 186 L 194 208 L 176 208 L 176 234 L 150 234 L 150 208 L 92 208 L 92 186 L 150 116 Z M 150 148 L 118 186 L 150 186 Z"
+            fill="var(--color-accent)"
+            fill-rule="evenodd"
+          />
+          <path
+            d="M 150 116 L 176 116 L 176 186 L 194 186 L 194 208 L 176 208 L 176 234 L 150 234 L 150 208 L 92 208 L 92 186 L 150 116 Z M 150 148 L 118 186 L 150 186 Z"
+            fill="url(#nf-layers)"
+            fill-rule="evenodd"
+          />
+          <path
+            d="M 150 116 L 176 116 L 176 186 L 194 186 L 194 208 L 176 208 L 176 234 L 150 234 L 150 208 L 92 208 L 92 186 L 150 116 Z M 150 148 L 118 186 L 150 186 Z"
+            stroke="var(--color-accent-text)"
+            stroke-opacity="0.35"
+            stroke-width="1.2"
+            fill-rule="evenodd"
+          />
+        </g>
+
+        <!-- DIGIT 2: "0" with a classic mid-print layer shift -->
+        <g class="nf-digit-2">
+          <!-- Brim -->
+          <ellipse cx="276" cy="234" rx="52" ry="5" fill="var(--color-accent)" fill-opacity="0.18" />
+
+          <!-- Bottom half of "0" (properly aligned) -->
+          <g clip-path="url(#nf-zero-bot)">
+            <path
+              d="M 276 116 C 310 116 326 138 326 175 C 326 212 310 234 276 234 C 242 234 226 212 226 175 C 226 138 242 116 276 116 Z M 276 138 C 258 138 252 152 252 175 C 252 198 258 212 276 212 C 294 212 300 198 300 175 C 300 152 294 138 276 138 Z"
+              fill="var(--color-accent)"
+              fill-rule="evenodd"
+            />
+            <path
+              d="M 276 116 C 310 116 326 138 326 175 C 326 212 310 234 276 234 C 242 234 226 212 226 175 C 226 138 242 116 276 116 Z M 276 138 C 258 138 252 152 252 175 C 252 198 258 212 276 212 C 294 212 300 198 300 175 C 300 152 294 138 276 138 Z"
+              fill="url(#nf-layers)"
+              fill-rule="evenodd"
+            />
+          </g>
+
+          <!-- Top half of "0" (shifted right by +14px!) -->
+          <g transform="translate(14, 0)" clip-path="url(#nf-zero-top)">
+            <path
+              d="M 276 116 C 310 116 326 138 326 175 C 326 212 310 234 276 234 C 242 234 226 212 226 175 C 226 138 242 116 276 116 Z M 276 138 C 258 138 252 152 252 175 C 252 198 258 212 276 212 C 294 212 300 198 300 175 C 300 152 294 138 276 138 Z"
+              fill="var(--color-accent)"
+              fill-rule="evenodd"
+            />
+            <path
+              d="M 276 116 C 310 116 326 138 326 175 C 326 212 310 234 276 234 C 242 234 226 212 226 175 C 226 138 242 116 276 116 Z M 276 138 C 258 138 252 152 252 175 C 252 198 258 212 276 212 C 294 212 300 198 300 175 C 300 152 294 138 276 138 Z"
+              fill="url(#nf-layers)"
+              fill-rule="evenodd"
+            />
+          </g>
+
+          <!-- Tiny loose overhang strands at the layer-shift seam -->
+          <path d="M 326 168 Q 344 172 340 183" stroke="var(--color-accent)" stroke-width="2.4" stroke-linecap="round" />
+          <path d="M 240 168 Q 225 173 229 182" stroke="var(--color-accent)" stroke-width="2" stroke-linecap="round" />
+        </g>
+
+        <!-- DIGIT 3: Ghost slicer wireframe of the missing "4" + detached base + spaghetti nest -->
+        <g class="nf-digit-3">
+          <!-- Dashed slicer preview showing what was supposed to print -->
+          <path
+            d="M 442 116 L 468 116 L 468 186 L 486 186 L 486 208 L 468 208 L 468 234 L 442 234 L 442 208 L 384 208 L 384 186 L 442 116 Z M 442 148 L 410 186 L 442 186 Z"
+            stroke="var(--color-text-secondary)"
+            stroke-opacity="0.38"
+            stroke-width="1.5"
+            stroke-dasharray="5 4"
+            fill-rule="evenodd"
+          />
+
+          <!-- First few layers that warped and peeled off the plate -->
+          <path
+            d="M 438 234 L 470 234 L 472 220 Q 456 223 441 215 Z"
+            fill="var(--color-accent)"
+          />
+          <path
+            d="M 384 228 Q 402 235 426 232"
+            stroke="var(--color-accent)"
+            stroke-width="4"
+            stroke-linecap="round"
+          />
+
+          <!-- Spaghetti pile (layered curls for depth) -->
+          <g class="nf-spaghetti" stroke-linecap="round" stroke-linejoin="round">
+            <!-- Back darker strands -->
+            <path
+              d="M 374 231 C 364 210, 396 196, 412 216 C 424 232, 396 239, 418 220 C 440 201, 466 184, 492 202 C 516 218, 496 239, 524 232 C 546 227, 550 202, 528 194"
+              stroke="var(--color-accent-text)"
+              stroke-opacity="0.55"
+              stroke-width="3.2"
+            />
+            <path
+              d="M 392 212 C 378 186, 418 164, 438 184 C 454 200, 424 224, 456 218 C 488 212, 514 176, 488 160 C 466 146, 444 174, 474 188 C 504 202, 536 184, 526 216"
+              stroke="var(--color-accent)"
+              stroke-width="3.6"
+            />
+            <!-- Mid bright curls -->
+            <path
+              d="M 366 226 C 388 220, 382 186, 412 192 C 438 197, 428 232, 462 228 C 492 224, 476 182, 506 186 C 534 190, 530 228, 554 233"
+              stroke="var(--color-accent-hover)"
+              stroke-width="3"
+            />
+            <path
+              d="M 412 174 C 428 148, 468 144, 472 172 C 476 196, 434 206, 446 180 C 458 154, 498 156, 510 178 C 520 198, 488 224, 514 230"
+              stroke="var(--color-accent)"
+              stroke-width="2.8"
+            />
+            <!-- Stray loose loops spilling over the front edge -->
+            <path
+              d="M 432 228 C 444 242, 470 245, 484 233 C 496 222, 478 210, 498 214"
+              stroke="var(--color-accent)"
+              stroke-width="2.6"
+            />
+            <path
+              d="M 396 234 C 388 242, 372 241, 362 235"
+              stroke="var(--color-accent-hover)"
+              stroke-width="2.4"
+            />
+          </g>
+        </g>
+
+        <!-- Moving extruder carriage + nozzle extruding into thin air -->
+        <g class="nf-carriage">
+          <!-- Bowden filament tube curving up -->
+          <path d="M 456 20 C 456 8, 476 6, 494 12" stroke="var(--color-text-secondary)" stroke-width="2.5" stroke-linecap="round" />
+          <!-- Filament inside tube -->
+          <path d="M 456 20 C 456 10, 474 8, 492 13" stroke="var(--color-accent)" stroke-width="1.2" stroke-linecap="round" />
+
+          <!-- Carriage housing -->
+          <rect x="430" y="20" width="52" height="44" rx="6" fill="var(--color-bg-secondary)" stroke="var(--color-border)" stroke-width="1.8" />
+          <!-- Fan grille details -->
+          <circle cx="456" cy="42" r="12" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.3" />
+          <circle cx="456" cy="42" r="4" fill="var(--color-text-secondary)" fill-opacity="0.5" />
+          <!-- Status LED on carriage -->
+          <circle class="nf-led" cx="473" cy="29" r="2.6" fill="var(--color-danger)" />
+
+          <!-- Heatsink fins -->
+          <line x1="444" y1="69" x2="468" y2="69" stroke="var(--color-text-secondary)" stroke-width="2" stroke-linecap="round" />
+          <line x1="446" y1="74" x2="466" y2="74" stroke="var(--color-text-secondary)" stroke-width="2" stroke-linecap="round" />
+
+          <!-- Heatblock -->
+          <rect x="444" y="79" width="24" height="12" rx="2" fill="var(--color-bg-card)" stroke="var(--color-border)" stroke-width="1.5" />
+
+          <!-- Brass nozzle -->
+          <path d="M 450 91 L 462 91 L 458 103 L 454 103 Z" fill="var(--color-accent)" stroke="var(--color-accent-text)" stroke-opacity="0.5" stroke-width="1" />
+
+          <!-- Fresh extruded strand curling in mid-air -->
+          <path
+            class="nf-strand"
+            d="M 456 103 C 456 122, 438 124, 444 139 C 450 153, 472 146, 464 162"
+            stroke="var(--color-accent)"
+            stroke-width="2.6"
+            stroke-linecap="round"
+          />
+        </g>
+      </svg>
+    </figure>
+
+    <div class="nf-copy">
+      <h1>Сторінка відклеїлась від столу</h1>
+      <p class="nf-lead">
+        Принтер чесно домалював її в повітря, але вийшли самі спагеті.
+        Можливо, в адресі одруківка, або сторінка конкретного кольору зникла, коли скінчились пропозиції в магазинах.
+      </p>
+
+      <p id="materialHint" class="nf-hint" hidden></p>
+
+      <div class="nf-actions">
+        <a class="nf-btn nf-btn-primary" href="/">До каталогу філаменту →</a>
+        <button type="button" class="nf-btn nf-btn-ghost" id="retryPrint">↻ Перезапустити друк</button>
+      </div>
+      <p id="retryNote" class="nf-retry-note" role="status" aria-live="polite" hidden></p>
+    </div>
+
+    <section class="nf-nav" aria-labelledby="nf-nav-title">
+      <h2 id="nf-nav-title">Куди піти далі</h2>
+      <ul class="nf-chips">
+        {materials.map(m => (
+          <li><a href={`/material/${m.slug}/`}>{m.material}</a></li>
+        ))}
+      </ul>
+      <ul class="nf-links">
+        <li>
+          <a href="/prices/">Ціни на філамент</a>
+          <span> — порівняння й діапазони за матеріалами</span>
+        </li>
+        <li>
+          <a href="/shops/">Магазини й виробники</a>
+          <span> — усі українські продавці в каталозі</span>
+        </li>
+      </ul>
+    </section>
   </article>
 </Layout>
 
@@ -38,15 +288,303 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
   (function () {
     var m = location.pathname.match(/^\/material\/([a-z0-9-]+)\/[^/]+\/?$/);
     var hint = document.getElementById('materialHint');
-    if (!m || !hint || !materialNames[m[1]]) return;
-    var link = document.createElement('a');
-    link.href = '/material/' + m[1] + '/';
-    link.textContent = 'усі пропозиції ' + materialNames[m[1]];
-    hint.append('Цього кольору зараз замало в продажу для окремої сторінки. Подивіться ', link, '.');
-    hint.hidden = false;
+    if (m && hint && materialNames[m[1]]) {
+      var link = document.createElement('a');
+      link.href = '/material/' + m[1] + '/';
+      link.textContent = 'усі пропозиції ' + materialNames[m[1]];
+      hint.append('Цього кольору зараз замало в продажу для окремої сторінки — але сам матеріал на місці. Подивіться ', link, '.');
+      hint.hidden = false;
+    }
+
+    var btn = document.getElementById('retryPrint');
+    var note = document.getElementById('retryNote');
+    var stage = document.querySelector('.nf-stage');
+    if (!btn || !note) return;
+
+    var excuses = [
+      'G28 виконано. Знову спагеті — цієї сторінки справді немає.',
+      'Підняли температуру столу до 65°C. Не допомогло: адреса все одно порожня.',
+      'Спробували з клеєм-олівцем. Прилипло все, крім цієї сторінки.',
+      'Навіть Benchy не врятує битий лінк. Краще в каталог!'
+    ];
+    var attempt = 0;
+    btn.addEventListener('click', function () {
+      note.textContent = excuses[attempt % excuses.length];
+      note.hidden = false;
+      attempt += 1;
+      if (stage) {
+        stage.classList.remove('is-homing');
+        void stage.offsetWidth;
+        stage.classList.add('is-homing');
+      }
+    });
   })();
 </script>
 
 <style>
-  .not-found { margin-bottom: 40px; }
+  .nf {
+    max-width: 760px;
+    margin: 4px auto 48px;
+  }
+
+  .nf-stage {
+    background: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    margin-bottom: 28px;
+    box-shadow: var(--shadow-lift);
+  }
+
+  .nf-hud {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 16px;
+    padding: 10px 16px;
+    background: var(--color-bg-card);
+    border-bottom: 1px solid var(--color-border);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+  }
+
+  .nf-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-danger);
+    font-weight: 600;
+  }
+
+  .nf-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-danger);
+    flex: none;
+  }
+
+  .nf-telemetry {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .nf-sep {
+    opacity: 0.5;
+  }
+
+  .nf-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .nf-copy {
+    margin-bottom: 32px;
+  }
+
+  .nf-copy h1 {
+    font-size: clamp(1.65rem, 4.2vw, 2.25rem);
+    letter-spacing: -0.02em;
+    line-height: 1.18;
+    margin-bottom: 12px;
+    color: var(--color-text-primary);
+  }
+
+  .nf-lead {
+    color: var(--color-text-secondary);
+    font-size: 1.02rem;
+    max-width: 62ch;
+    margin-bottom: 18px;
+  }
+
+  .nf-hint {
+    background: var(--color-info-bg);
+    border: 1px solid color-mix(in srgb, var(--color-info) 35%, var(--color-border));
+    border-left: 3px solid var(--color-info);
+    border-radius: var(--radius-md);
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    color: var(--color-text-primary);
+    font-size: 0.95rem;
+  }
+
+  .nf-hint a {
+    color: var(--color-info);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 3px;
+  }
+
+  .nf-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .nf-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: var(--radius-md);
+    font-size: 0.96rem;
+    font-weight: 600;
+    font-family: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.15s;
+  }
+
+  .nf-btn-primary {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+    border: 1px solid transparent;
+  }
+
+  .nf-btn-primary:hover {
+    background: var(--color-accent-hover);
+    transform: translateY(-1px);
+  }
+
+  .nf-btn-ghost {
+    background: var(--color-bg-secondary);
+    color: var(--color-text-primary);
+    border: 1px solid var(--color-border);
+  }
+
+  .nf-btn-ghost:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent-text);
+  }
+
+  .nf-retry-note {
+    margin-top: 12px;
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+  }
+
+  .nf-nav {
+    border-top: 1px solid var(--color-border);
+    padding-top: 24px;
+  }
+
+  .nf-nav h2 {
+    font-size: 1.15rem;
+    letter-spacing: -0.01em;
+    margin-bottom: 14px;
+    color: var(--color-text-primary);
+  }
+
+  .nf-chips {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+
+  .nf-chips a {
+    display: inline-block;
+    padding: 5px 13px;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    background: var(--color-bg-secondary);
+    color: var(--color-text-primary);
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: border-color 0.15s, color 0.15s;
+  }
+
+  .nf-chips a:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent-text);
+  }
+
+  .nf-links {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+  }
+
+  .nf-links a {
+    color: var(--color-info);
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+
+  .nf-links a:hover {
+    color: var(--color-accent-text);
+  }
+
+  /* Motion: only when the visitor allows it */
+  @media (prefers-reduced-motion: no-preference) {
+    .nf-dot,
+    .nf-led {
+      animation: nf-blink 1.8s ease-in-out infinite;
+    }
+
+    .nf-carriage {
+      animation: nf-print-head 5.6s ease-in-out infinite;
+    }
+
+    .nf-strand {
+      transform-box: fill-box;
+      transform-origin: top center;
+      animation: nf-sway 2.8s ease-in-out infinite;
+    }
+
+    .nf-stage.is-homing .nf-carriage {
+      animation: nf-home-cycle 1.4s ease-in-out 1, nf-print-head 5.6s ease-in-out 1.4s infinite;
+    }
+  }
+
+  @keyframes nf-blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.35; }
+  }
+
+  @keyframes nf-print-head {
+    0%, 100% { transform: translateX(0px); }
+    35% { transform: translateX(46px); }
+    72% { transform: translateX(-48px); }
+  }
+
+  @keyframes nf-home-cycle {
+    0% { transform: translateX(0px); }
+    35% { transform: translateX(-390px); }
+    55% { transform: translateX(-390px); }
+    100% { transform: translateX(0px); }
+  }
+
+  @keyframes nf-sway {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(7deg); }
+  }
+
+  @media (max-width: 480px) {
+    .nf-hud {
+      padding: 8px 12px;
+      font-size: 0.74rem;
+    }
+
+    .nf-btn {
+      width: 100%;
+    }
+  }
 </style>
