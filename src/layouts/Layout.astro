@@ -7,9 +7,10 @@ interface Props {
   title: string;
   description: string;
   canonicalURL?: string;
+  noindex?: boolean;
 }
 
-const { title, description, canonicalURL } = Astro.props;
+const { title, description, canonicalURL, noindex } = Astro.props;
 ---
 
 <!doctype html>
@@ -19,6 +20,7 @@ const { title, description, canonicalURL } = Astro.props;
       title={title}
       description={description}
       canonicalURL={canonicalURL}
+      noindex={noindex}
     />
     <slot name="head" />
     <style is:global>
