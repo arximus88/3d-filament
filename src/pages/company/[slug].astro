@@ -147,6 +147,7 @@ const breadcrumbs = {
           </div>
         )}
       </div>
+      <p class="fix-link">Неточність у даних? <a href={`/report/?reason=shop&page=/company/${company.id}/`} rel="nofollow">Повідомте</a></p>
     </div>
   </div>
 
@@ -210,6 +211,8 @@ const breadcrumbs = {
     font-size: 1.2rem;
   }
   .details-grid { display: flex; flex-direction: column; gap: 12px; }
+  .fix-link { margin-top: 18px; font-size: 0.85rem; color: var(--color-text-secondary); }
+  .fix-link a { color: var(--color-accent-text); }
   .detail-item {
     display: flex;
     flex-direction: column;

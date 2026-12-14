@@ -323,6 +323,7 @@ const { title, description, canonicalURL, noindex } = Astro.props;
         <a href="/prices/">Ціни</a>
         <a href="/shops/">Магазини</a>
         <a href="/about/">Про каталог</a>
+        <a href={`/report/?page=${encodeURIComponent(Astro.url.pathname)}`} rel="nofollow">Виправити дані</a>
         <button type="button" id="ruLink">На русский</button>
       </nav>
       <p>Ціни й наявність зібрано з сайтів магазинів {dataDate}</p>

@@ -15,6 +15,8 @@ export default defineConfig({
     sitemap({
       // Every page is rebuilt from fresh data on each deploy.
       lastmod: new Date(),
+      // The report form is noindex, so it stays out of the sitemap too.
+      filter: (page) => !page.endsWith('/report/'),
     }),
   ],
 });

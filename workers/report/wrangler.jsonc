@@ -1,0 +1,17 @@
+// The "Виправити дані" form on filaments.borys.app/report/ posts here.
+// A Worker route on the same hostname keeps the form same-origin and the
+// Pages project untouched. Deploy: bunx wrangler deploy (from this folder).
+//
+// Secrets (not in the repo, set with `bunx wrangler secret put <NAME>`):
+//   TURNSTILE_SECRET  secret key of the "3D Filament report form" widget
+//   REPORT_TO         where reports go; must be a verified Email Routing
+//                     destination address on the account
+{
+  "name": "filaments-report",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "filaments.borys.app/api/report", "zone_name": "borys.app" }],
+  "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["filaments@borys.app"] }],
+  "observability": { "enabled": true }
+}
