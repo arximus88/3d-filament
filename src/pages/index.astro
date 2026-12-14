@@ -43,8 +43,10 @@ const firstScreen = products.filter(p => p.inStock === true && p.diameterMm === 
 const eager = new Set(firstScreen.map(p => p.url));
 const highPriority = new Set(firstScreen.slice(0, 2).map(p => p.url));
 
-const materials = [...new Set(products.map(p => p.material))].sort();
-const brands = [...new Set(products.map(p => p.brand))].sort();
+// Case-insensitive, so "mABS" sits next to "HIPS"/"Nylon", not after "TPU".
+const byName = (a: string, b: string) => a.localeCompare(b, 'uk', { sensitivity: 'base' });
+const materials = [...new Set(products.map(p => p.material))].sort(byName);
+const brands = [...new Set(products.map(p => p.brand))].sort(byName);
 // Colours are sorted by how many products carry them (popular ones first),
 // then alphabetically as a stable secondary key.
 const colorCounts = new Map<string, number>();
@@ -1171,6 +1173,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
       domSort = sortF.value;
     }
     visible = cards.filter(card => matches(card, q, mat, brand, color, currentStore, diameter, weight, onlyInStock));
+    updateFacetCounts(q, mat, brand, color, diameter, weight, onlyInStock);
     limit = PAGE;
     showPage();
 
@@ -1184,6 +1187,37 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     }
     syncSortIndicators();
     updateUrl();
+  }
+
+  // Each material and brand option shows how many products picking it would
+  // give, under every other filter as it is now: "PLA (214)". Options that
+  // would give nothing are greyed out (the selected one stays choosable).
+  function setCounts(select: HTMLSelectElement, counts: Map<string, number>, total: number) {
+    for (const opt of select.options) {
+      opt.dataset.label ??= opt.textContent ?? '';
+      const n = opt.value === 'all' ? total : counts.get(opt.value) ?? 0;
+      opt.textContent = `${opt.dataset.label} (${n})`;
+      opt.disabled = n === 0 && !opt.selected;
+    }
+  }
+  function updateFacetCounts(q: string, mat: string, brand: string, color: string, diameter: string, weight: string, onlyInStock: boolean) {
+    const byMaterial = new Map<string, number>();
+    const byBrand = new Map<string, number>();
+    let materialTotal = 0;
+    let brandTotal = 0;
+    for (const card of cards) {
+      const { material = '', brand: cardBrand = '' } = card.dataset;
+      if (matches(card, q, 'all', brand, color, currentStore, diameter, weight, onlyInStock)) {
+        materialTotal++;
+        byMaterial.set(material, (byMaterial.get(material) ?? 0) + 1);
+      }
+      if (matches(card, q, mat, 'all', color, currentStore, diameter, weight, onlyInStock)) {
+        brandTotal++;
+        byBrand.set(cardBrand, (byBrand.get(cardBrand) ?? 0) + 1);
+      }
+    }
+    setCounts(materialF, byMaterial, materialTotal);
+    setCounts(brandF, byBrand, brandTotal);
   }
 
   // Show the first `limit` matching cards (or rows) and the button for more.
