@@ -156,10 +156,18 @@ const phones = company.phone ? company.phone.split(',').map(p => p.trim()).filte
     flex-direction: column;
     gap: 12px;
   }
-  .card:hover {
+  /* Only a card with a link to its company page reacts to hover: the
+     title link stretches over the whole card, and the phones, socials and
+     buttons sit above it. On the company page itself the card is static. */
+  .card:has(.company-link) { position: relative; cursor: pointer; }
+  .card:has(.company-link):hover {
     transform: translateY(-2px);
     border-color: var(--color-accent);
   }
+  .card:has(.company-link:focus-visible) { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  .company-link::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+  .company-link:focus-visible { outline: none; }
+  .card a:not(.company-link) { position: relative; z-index: 1; }
   .card-header {
     display: flex;
     justify-content: space-between;
