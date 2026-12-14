@@ -9,7 +9,6 @@
 import Layout from '../layouts/Layout.astro';
 import { materialSummaries } from '../utils/catalog';
 
-const materials = materialSummaries.slice(0, 8);
 // slug → name of every material page, for the colour-page hint.
 const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.material]));
 ---
@@ -21,13 +20,6 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
         <span class="nf-status">
           <span class="nf-dot"></span>
           <span>ERR 404 · Спагеті-детектор</span>
-        </span>
-        <span class="nf-telemetry">
-          <span>Сопло 210°C</span>
-          <span class="nf-sep">·</span>
-          <span>Стіл 60°C</span>
-          <span class="nf-sep">·</span>
-          <span>Шар 404</span>
         </span>
       </div>
 
@@ -249,38 +241,12 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
 
     <div class="nf-copy">
       <h1>Сторінка відклеїлась від столу</h1>
-      <p class="nf-lead">
-        Принтер чесно домалював її в повітря, але вийшли самі спагеті.
-        Можливо, в адресі одруківка, або сторінка конкретного кольору зникла, коли скінчились пропозиції в магазинах.
-      </p>
-
       <p id="materialHint" class="nf-hint" hidden></p>
 
       <div class="nf-actions">
         <a class="nf-btn nf-btn-primary" href="/">До каталогу філаменту →</a>
-        <button type="button" class="nf-btn nf-btn-ghost" id="retryPrint">↻ Перезапустити друк</button>
       </div>
-      <p id="retryNote" class="nf-retry-note" role="status" aria-live="polite" hidden></p>
     </div>
-
-    <section class="nf-nav" aria-labelledby="nf-nav-title">
-      <h2 id="nf-nav-title">Куди піти далі</h2>
-      <ul class="nf-chips">
-        {materials.map(m => (
-          <li><a href={`/material/${m.slug}/`}>{m.material}</a></li>
-        ))}
-      </ul>
-      <ul class="nf-links">
-        <li>
-          <a href="/prices/">Ціни на філамент</a>
-          <span> — порівняння й діапазони за матеріалами</span>
-        </li>
-        <li>
-          <a href="/shops/">Магазини й виробники</a>
-          <span> — усі українські продавці в каталозі</span>
-        </li>
-      </ul>
-    </section>
   </article>
 </Layout>
 
@@ -292,32 +258,9 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
       var link = document.createElement('a');
       link.href = '/material/' + m[1] + '/';
       link.textContent = 'усі пропозиції ' + materialNames[m[1]];
-      hint.append('Цього кольору зараз замало в продажу для окремої сторінки — але сам матеріал на місці. Подивіться ', link, '.');
+      hint.append('Цього кольору зараз мало в продажу. Ось ', link, '.');
       hint.hidden = false;
     }
-
-    var btn = document.getElementById('retryPrint');
-    var note = document.getElementById('retryNote');
-    var stage = document.querySelector('.nf-stage');
-    if (!btn || !note) return;
-
-    var excuses = [
-      'G28 виконано. Знову спагеті — цієї сторінки справді немає.',
-      'Підняли температуру столу до 65°C. Не допомогло: адреса все одно порожня.',
-      'Спробували з клеєм-олівцем. Прилипло все, крім цієї сторінки.',
-      'Навіть Benchy не врятує битий лінк. Краще в каталог!'
-    ];
-    var attempt = 0;
-    btn.addEventListener('click', function () {
-      note.textContent = excuses[attempt % excuses.length];
-      note.hidden = false;
-      attempt += 1;
-      if (stage) {
-        stage.classList.remove('is-homing');
-        void stage.offsetWidth;
-        stage.classList.add('is-homing');
-      }
-    });
   })();
 </script>
 
@@ -366,18 +309,6 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
     flex: none;
   }
 
-  .nf-telemetry {
-    display: inline-flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 6px;
-    font-variant-numeric: tabular-nums;
-  }
-
-  .nf-sep {
-    opacity: 0.5;
-  }
-
   .nf-svg {
     display: block;
     width: 100%;
@@ -386,31 +317,20 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
 
   .nf-copy {
     margin-bottom: 32px;
+    text-align: center;
   }
 
   .nf-copy h1 {
     font-size: clamp(1.65rem, 4.2vw, 2.25rem);
     letter-spacing: -0.02em;
     line-height: 1.18;
-    margin-bottom: 12px;
+    margin-bottom: 20px;
     color: var(--color-text-primary);
-  }
-
-  .nf-lead {
-    color: var(--color-text-secondary);
-    font-size: 1.02rem;
-    max-width: 62ch;
-    margin-bottom: 18px;
   }
 
   .nf-hint {
-    background: var(--color-info-bg);
-    border: 1px solid color-mix(in srgb, var(--color-info) 35%, var(--color-border));
-    border-left: 3px solid var(--color-info);
-    border-radius: var(--radius-md);
-    padding: 12px 16px;
-    margin-bottom: 20px;
-    color: var(--color-text-primary);
+    margin: -8px 0 20px;
+    color: var(--color-text-secondary);
     font-size: 0.95rem;
   }
 
@@ -427,6 +347,7 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
     display: flex;
     flex-wrap: wrap;
     align-items: center;
+    justify-content: center;
     gap: 12px;
   }
 
@@ -456,83 +377,6 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
     transform: translateY(-1px);
   }
 
-  .nf-btn-ghost {
-    background: var(--color-bg-secondary);
-    color: var(--color-text-primary);
-    border: 1px solid var(--color-border);
-  }
-
-  .nf-btn-ghost:hover {
-    border-color: var(--color-accent);
-    color: var(--color-accent-text);
-  }
-
-  .nf-retry-note {
-    margin-top: 12px;
-    font-size: 0.9rem;
-    color: var(--color-text-secondary);
-  }
-
-  .nf-nav {
-    border-top: 1px solid var(--color-border);
-    padding-top: 24px;
-  }
-
-  .nf-nav h2 {
-    font-size: 1.15rem;
-    letter-spacing: -0.01em;
-    margin-bottom: 14px;
-    color: var(--color-text-primary);
-  }
-
-  .nf-chips {
-    list-style: none;
-    padding: 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 18px;
-  }
-
-  .nf-chips a {
-    display: inline-block;
-    padding: 5px 13px;
-    border: 1px solid var(--color-border);
-    border-radius: 999px;
-    background: var(--color-bg-secondary);
-    color: var(--color-text-primary);
-    font-size: 0.9rem;
-    font-weight: 500;
-    text-decoration: none;
-    transition: border-color 0.15s, color 0.15s;
-  }
-
-  .nf-chips a:hover {
-    border-color: var(--color-accent);
-    color: var(--color-accent-text);
-  }
-
-  .nf-links {
-    list-style: none;
-    padding: 0;
-    display: grid;
-    gap: 8px;
-    font-size: 0.95rem;
-    color: var(--color-text-secondary);
-  }
-
-  .nf-links a {
-    color: var(--color-info);
-    font-weight: 500;
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 3px;
-  }
-
-  .nf-links a:hover {
-    color: var(--color-accent-text);
-  }
-
   /* Motion: only when the visitor allows it */
   @media (prefers-reduced-motion: no-preference) {
     .nf-dot,
@@ -549,10 +393,6 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
       transform-origin: top center;
       animation: nf-sway 2.8s ease-in-out infinite;
     }
-
-    .nf-stage.is-homing .nf-carriage {
-      animation: nf-home-cycle 1.4s ease-in-out 1, nf-print-head 5.6s ease-in-out 1.4s infinite;
-    }
   }
 
   @keyframes nf-blink {
@@ -564,13 +404,6 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
     0%, 100% { transform: translateX(0px); }
     35% { transform: translateX(46px); }
     72% { transform: translateX(-48px); }
-  }
-
-  @keyframes nf-home-cycle {
-    0% { transform: translateX(0px); }
-    35% { transform: translateX(-390px); }
-    55% { transform: translateX(-390px); }
-    100% { transform: translateX(0px); }
   }
 
   @keyframes nf-sway {
