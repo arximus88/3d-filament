@@ -214,11 +214,10 @@ const { title, description, canonicalURL, noindex } = Astro.props;
 
       /* One frame for every page: the content's left edge is the logo's
          (.site-header-inner and .container share --page-wide and padding).
-         Nothing is centred inside it. Running text stops at --measure,
-         tables and stat tiles at --page-read; both start at the left edge. */
+         Nothing is centred inside it. Running text stops at --measure;
+         tables and stat tiles fill the frame, like the catalog grid. */
       :root {
         --page-wide: 1400px;
-        --page-read: 960px;
         --measure: 72ch;
       }
 
@@ -292,7 +291,6 @@ const { title, description, canonicalURL, noindex } = Astro.props;
       .table-wrap .offer img { flex: none; border-radius: var(--radius-sm); background: #fff; object-fit: cover; }
 
       /* Pages of text and tables: left-aligned, text lines kept readable. */
-      .prose { max-width: var(--page-read); }
       .prose :is(p, ul, ol, h2, h3, .faq-item) { max-width: var(--measure); }
       .prose h2 { font-size: 1.3rem; letter-spacing: -0.01em; margin: 36px 0 12px; }
       .prose h3 { font-size: 1.02rem; margin-bottom: 4px; }
