@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
 import CompanyCard from '../components/CompanyCard.astro';
 import { getCollection } from 'astro:content';
 import stockData from '../data/stock.json';
@@ -48,10 +49,9 @@ const structuredData = {
 >
   <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 
-  <section class="page-hero">
-    <h1>Магазини та виробники</h1>
-    <p class="hero-sub">{companies.length} українських продавців 3D-філаменту: контакти, міста, асортимент. Натисни «До каталогу» щоб одразу відфільтрувати товари обраного магазину. Немає вашого магазину? <a href="/report/?reason=add" rel="nofollow">Запропонуйте</a>.</p>
-  </section>
+  <PageHeader title="Магазини та виробники" crumbs={[{ label: 'Магазини', href: '/shops/' }]}>
+    <p class="page-lead">{companies.length} українських продавців 3D-філаменту: контакти, міста, асортимент. Натисни «До каталогу» щоб одразу відфільтрувати товари обраного магазину. Немає вашого магазину? <a href="/report/?reason=add" rel="nofollow">Запропонуйте</a>.</p>
+  </PageHeader>
 
   <!-- Filter Section -->
   <div class="filter-section">
@@ -117,24 +117,6 @@ const structuredData = {
 </Layout>
 
 <style>
-  .page-hero {
-    margin-bottom: 24px;
-  }
-  .page-hero h1 {
-    font-size: 2rem;
-    margin: 0 0 8px;
-    color: var(--color-text-primary);
-  }
-  .page-hero .hero-sub {
-    color: var(--color-text-secondary);
-    font-size: 1rem;
-    max-width: 720px;
-  }
-  .page-hero .hero-sub a { color: var(--color-accent-text); }
-  @media (max-width: 640px) {
-    .page-hero h1 { font-size: 1.5rem; }
-    .page-hero .hero-sub { font-size: 0.95rem; }
-  }
   .filter-section {
     background: var(--color-bg-secondary);
     padding: 20px;

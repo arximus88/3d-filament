@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
 import { products, dataDate, lastChecked, trackedCompanies, companies, plural } from '../utils/catalog';
 
 const untracked = companies.length - trackedCompanies.length;
@@ -9,7 +10,7 @@ const description = `Як працює каталог філаменту: цін
 
 <Layout title={title} description={description}>
   <article class="prose">
-    <h1>Про каталог</h1>
+    <PageHeader title="Про каталог" crumbs={[{ label: 'Про каталог', href: '/about/' }]} />
     <p>
       3D Філамент UA — незалежний каталог пластику для 3D-друку від українських виробників і магазинів.
       Він нічого не продає: кожен товар веде на сайт продавця. Мета — дати змогу за хвилину порівняти ціни

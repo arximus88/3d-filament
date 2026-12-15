@@ -1,9 +1,10 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import CompanyCard from '../../components/CompanyCard.astro';
+import PageHeader from '../../components/PageHeader.astro';
 import { getCollection } from 'astro:content';
 import stockData from '../../data/stock.json';
 import { materialsOf, products, priceStats, materialSlug, materialSummaries, dataDate, plural, uah } from '../../utils/catalog';
+import { operatorIcon, splitPhones } from '../../utils/phone';
 
 interface Company {
   id: string;
@@ -38,7 +39,8 @@ type StockStatus = 'in' | 'out' | 'unknown';
 type CompanyStock = Partial<Record<string, StockStatus>> & { checkedAt?: string | null; _error?: string };
 const stockByCompany = (stockData.companies ?? {}) as Record<string, CompanyStock>;
 const stock = stockByCompany[company.id];
-const checkedAt = stock?.checkedAt ?? stockData.lastChecked ?? null;
+// Only shops we actually track get a check date; others have none to show.
+const checkedAt = stock && !stock._error ? stock.checkedAt ?? null : null;
 const materials = materialsOf(company, stock);
 
 // LocalBusiness structured data — only real data from companies.json, no hallucinations
@@ -55,10 +57,8 @@ const localBusiness: Record<string, unknown> = {
   },
 };
 
-if (company.phone) {
-  const phones = company.phone.split(',').map((p: string) => p.trim());
-  localBusiness.telephone = phones.length === 1 ? phones[0] : phones;
-}
+const phones = splitPhones(company.phone);
+if (phones.length) localBusiness.telephone = phones.length === 1 ? phones[0] : phones;
 
 const sameAs: string[] = [];
 if (company.socials?.telegram) sameAs.push(company.socials.telegram);
@@ -87,155 +87,192 @@ const description = ownProducts.length
   ? `${company.name} (${company.city}): ${plural(ownProducts.length, 'товар', 'товари', 'товарів')} у каталозі, ${inStockCount} у наявності${overall ? `, ціни від ${uah(overall.min)} за кг` : ''}. Матеріали: ${range.map(r => r.material).slice(0, 6).join(', ')}. Оновлено ${dataDate}.`
   : `${company.name}: ${company.description} Матеріали: ${company.materials.join(', ')}. Місто: ${company.city}.`;
 
-const SITE = Astro.site!.origin;
-const breadcrumbs = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Каталог філаменту', item: SITE + '/' },
-    { '@type': 'ListItem', position: 2, name: 'Магазини', item: `${SITE}/shops/` },
-    { '@type': 'ListItem', position: 3, name: company.name, item: `${SITE}/company/${company.id}/` },
-  ],
+const stockLabel = { in: 'у наявності', out: 'немає в наявності', unknown: 'наявність невідома' } as const;
+const stockOf = (m: string): keyof typeof stockLabel => {
+  const v = stock && !stock._error ? stock[m] : undefined;
+  return v === 'in' || v === 'out' ? v : 'unknown';
 };
+const site = new URL(company.url).hostname.replace(/^www\./, '');
 ---
 
 <Layout title={title} description={description}>
   <script type="application/ld+json" set:html={JSON.stringify(localBusiness)} />
-  <script type="application/ld+json" set:html={JSON.stringify(breadcrumbs)} />
 
-  <div style="margin-bottom: 20px;">
-    <a href="/shops/" class="back-link">← Назад до магазинів</a>
-  </div>
+  <article class="prose">
+    <PageHeader
+      title={company.name}
+      crumbs={[{ label: 'Магазини', href: '/shops/' }, { label: company.name, href: `/company/${company.id}/` }]}
+    >
+      <p class="page-meta">
+        {typeLabel} · {company.city}
+        {checkedAt && <> · наявність перевірено <time datetime={checkedAt}>{new Date(checkedAt).toLocaleString('uk-UA', { dateStyle: 'long', timeStyle: 'short', timeZone: 'Europe/Kyiv' })}</time></>}
+      </p>
+    </PageHeader>
 
-  <div class="company-page">
-    <CompanyCard company={company} stock={stock} productCount={ownProducts.length} showLink={false} />
+    {ownProducts.length > 0 && (
+      <dl class="stat-row">
+        <div><dt>Товарів у каталозі</dt><dd>{ownProducts.length}</dd></div>
+        <div><dt>У наявності</dt><dd>{inStockCount}</dd></div>
+        <div><dt>Ціна від</dt><dd>{overall ? `${uah(overall.min)}/кг` : '—'}</dd></div>
+        <div><dt>Матеріалів</dt><dd>{range.length}</dd></div>
+      </dl>
+    )}
 
-    <div class="company-details">
-      <h2>Деталі</h2>
-      <div class="details-grid">
-        <div class="detail-item">
-          <span class="detail-label">Тип</span>
-          <span>{typeLabel}</span>
+    <p>{company.description}</p>
+    {ownProducts.length > 0 && (
+      <p><a class="cta" href={`/?store=${company.id}`}>Усі товари {company.name} у каталозі ({ownProducts.length}) →</a></p>
+    )}
+
+    {range.length > 0 && (
+      <section>
+        <h2>Асортимент і ціни</h2>
+        <p>
+          Станом на {dataDate}. Ціна «від» — найнижча за кілограм серед котушок від 0,5 кг у наявності.
+        </p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label={`Асортимент і ціни ${company.name}`}>
+          <table>
+            <thead>
+              <tr><th scope="col" class="grow">Матеріал</th><th scope="col" class="num">Товарів</th><th scope="col" class="num">У наявності</th><th scope="col" class="num">Ціна від</th></tr>
+            </thead>
+            <tbody>
+              {range.map(r => (
+                <tr>
+                  <td>
+                    {materialPages.has(r.material)
+                      ? <a href={`/material/${materialSlug(r.material)}/`}><strong>{r.material}</strong></a>
+                      : <strong>{r.material}</strong>}
+                  </td>
+                  <td class="num">{r.total}</td>
+                  <td class="num">{r.inStock}</td>
+                  <td class="num">{r.stats ? `${uah(r.stats.min)}/кг` : '—'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
-        <div class="detail-item">
-          <span class="detail-label">Місто</span>
-          <span>{company.city}</span>
+      </section>
+    )}
+
+    <section>
+      <h2>Контакти й умови</h2>
+      <dl class="facts">
+        <div>
+          <dt>Сайт</dt>
+          <dd><a href={company.url} target="_blank" rel="noopener noreferrer">{site}</a></dd>
         </div>
-        <div class="detail-item">
-          <span class="detail-label">Матеріали</span>
-          <span>{materials.join(', ')}</span>
+        {phones.length > 0 && (
+          <div>
+            <dt>{phones.length > 1 ? 'Телефони' : 'Телефон'}</dt>
+            <dd class="facts-list">
+              {phones.map(p => (
+                <a href={`tel:${p.replace(/[\s-]/g, '')}`} class="icon-link">
+                  <svg class="info-icon" aria-hidden="true"><use href={operatorIcon(p)}></use></svg>{p}
+                </a>
+              ))}
+            </dd>
+          </div>
+        )}
+        {sameAs.length > 0 && (
+          <div>
+            <dt>Соцмережі</dt>
+            <dd class="facts-list">
+              {company.socials?.telegram && (
+                <a href={company.socials.telegram} target="_blank" rel="noopener noreferrer" class="icon-link">
+                  <svg class="info-icon" aria-hidden="true"><use href="#icon-telegram"></use></svg>Telegram
+                </a>
+              )}
+              {company.socials?.instagram && (
+                <a href={company.socials.instagram} target="_blank" rel="noopener noreferrer" class="icon-link">
+                  <svg class="info-icon" aria-hidden="true"><use href="#icon-instagram"></use></svg>Instagram
+                </a>
+              )}
+            </dd>
+          </div>
+        )}
+        <div>
+          <dt>Місто</dt>
+          <dd>{company.city}</dd>
         </div>
         {company.minOrder && (
-          <div class="detail-item">
-            <span class="detail-label">Мінімальне замовлення</span>
-            <span>{company.minOrder}</span>
+          <div>
+            <dt>Мінімальне замовлення</dt>
+            <dd>{company.minOrder}</dd>
           </div>
         )}
-        {checkedAt && (
-          <div class="detail-item">
-            <span class="detail-label">Наявність перевірено</span>
-            <span>{new Date(checkedAt).toLocaleString('uk-UA')}</span>
-          </div>
-        )}
-        {company.phone && (
-          <div class="detail-item">
-            <span class="detail-label">Телефон</span>
-            <div>
-              {company.phone.split(',').map((p: string) => (
-                <a href={`tel:${p.trim().replace(/[\s-]/g, '')}`} class="phone-link">{p.trim()}</a>
-              ))}
-            </div>
-          </div>
-        )}
-      </div>
-      <p class="fix-link">Неточність у даних? <a href={`/report/?reason=shop&page=/company/${company.id}/`} rel="nofollow">Повідомте</a></p>
-    </div>
-  </div>
-
-  {range.length > 0 && (
-    <section class="prose company-range">
-      <h2>Асортимент і ціни {company.name}</h2>
-      <p>
-        У каталозі {plural(ownProducts.length, 'товар', 'товари', 'товарів')} цього продавця, з них {inStockCount} у наявності
-        станом на {dataDate}. Ціна «від» — найнижча за кілограм серед котушок від 0,5 кг у наявності.
-      </p>
-      <div class="table-wrap" tabindex="0" role="region" aria-label={`Асортимент ${company.name}`}>
-        <table>
-          <thead>
-            <tr><th scope="col">Матеріал</th><th scope="col" class="num">Товарів</th><th scope="col" class="num">У наявності</th><th scope="col" class="num">Ціна від</th></tr>
-          </thead>
-          <tbody>
-            {range.map(r => (
-              <tr>
-                <td>
-                  {materialPages.has(r.material)
-                    ? <a href={`/material/${materialSlug(r.material)}/`}><strong>{r.material}</strong></a>
-                    : <strong>{r.material}</strong>}
-                </td>
-                <td class="num">{r.total}</td>
-                <td class="num">{r.inStock}</td>
-                <td class="num">{r.stats ? `${uah(r.stats.min)}/кг` : '—'}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-      <p><a class="cta" href={`/?store=${company.id}`}>Усі товари {company.name} у каталозі →</a></p>
+        <div>
+          <dt>Матеріали</dt>
+          <dd>
+            <ul class="stock-tags">
+              {materials.map(m => {
+                const s = stockOf(m);
+                return <li class={`stock-${s}`} title={stockLabel[s]}><span class="visually-hidden">{m}: {stockLabel[s]}</span><span aria-hidden="true">{m}</span></li>;
+              })}
+            </ul>
+          </dd>
+        </div>
+      </dl>
+      <p class="muted">Неточність у даних? <a href={`/report/?reason=shop&page=/company/${company.id}/`} rel="nofollow">Повідомте</a>.</p>
     </section>
-  )}
+  </article>
 </Layout>
 
 <style>
-  .back-link {
-    color: var(--color-accent-text);
-    text-decoration: none;
-    font-size: 0.95rem;
-    transition: opacity 0.2s;
-  }
-  .back-link:hover { opacity: 0.8; }
-  .company-range { max-width: none; }
-  .company-page {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
-    margin-bottom: 40px;
-  }
-  .company-details {
-    background: var(--color-bg-secondary);
+  .facts {
     border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
-    padding: 20px;
+    background: var(--color-bg-secondary);
+    margin-bottom: 14px;
   }
-  .company-details h2 {
-    color: var(--color-accent-text);
-    margin-bottom: 16px;
-    font-size: 1.2rem;
-  }
-  .details-grid { display: flex; flex-direction: column; gap: 12px; }
-  .fix-link { margin-top: 18px; font-size: 0.85rem; color: var(--color-text-secondary); }
-  .fix-link a { color: var(--color-accent-text); }
-  .detail-item {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    padding-bottom: 12px;
+  .facts > div {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 4px 16px;
+    padding: 10px 14px;
     border-bottom: 1px solid var(--color-border);
   }
-  .detail-item:last-child { border-bottom: none; padding-bottom: 0; }
-  .detail-label {
-    font-size: 0.8rem;
+  .facts > div:last-child { border-bottom: 0; }
+  .facts dt { color: var(--color-text-secondary); font-size: 0.9rem; }
+  .facts-list { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+  .prose .icon-link { display: inline-flex; align-items: center; gap: 8px; }
+  .stock-tags { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .prose .stock-tags li {
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 1px 8px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background: var(--color-bg-card);
     color: var(--color-text-secondary);
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-    font-weight: 600;
+    font-size: 0.85rem;
   }
-  .phone-link {
-    color: var(--color-accent-text);
-    text-decoration: none;
-    display: block;
+  .stock-tags li::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: currentColor;
+    opacity: 0.5;
   }
-  .phone-link:hover { text-decoration: underline; }
-  @media (max-width: 768px) {
-    .company-page { grid-template-columns: 1fr; }
+  .prose .stock-tags .stock-in { background: var(--color-success-bg); border-color: var(--color-success); color: var(--color-success); }
+  .prose .stock-tags .stock-out {
+    background: var(--color-danger-bg);
+    border-color: var(--color-danger);
+    color: var(--color-danger);
+    text-decoration: line-through;
+    text-decoration-color: color-mix(in srgb, var(--color-danger) 60%, transparent);
+  }
+  .stock-tags :is(.stock-in, .stock-out)::before { opacity: 1; }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  @media (max-width: 640px) {
+    .facts > div { grid-template-columns: 1fr; }
   }
 </style>

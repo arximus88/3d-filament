@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import PageHeader from '../components/PageHeader.astro';
 import {
   products,
   dataDate,
@@ -33,23 +34,13 @@ const petg = materialSummaries.find(m => m.material === 'PETG')?.stats;
 
 const title = 'Ціни на філамент для 3D-друку в Україні — зведення за матеріалами';
 const description = `Скільки коштує пластик для 3D-принтера: PLA${pla ? ` від ${uah(pla.min)}/кг` : ''}, PETG${petg ? ` від ${uah(petg.min)}/кг` : ''} та інші. ${products.length} товарів від ${trackedCompanies.length} українських продавців, оновлено ${dataDate}.`;
-
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Каталог філаменту', item: Astro.site!.href },
-    { '@type': 'ListItem', position: 2, name: 'Ціни', item: new URL('/prices/', Astro.site).href },
-  ],
-};
 ---
 
 <Layout title={title} description={description}>
-  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
-
   <article class="prose">
-    <h1>Ціни на філамент в Україні</h1>
-    <p class="updated">Дані зібрано з сайтів продавців <time datetime={lastChecked}>{dataDate}</time>.</p>
+    <PageHeader title="Ціни на філамент в Україні" crumbs={[{ label: 'Ціни', href: '/prices/' }]}>
+      <p class="page-meta">Дані зібрано з сайтів продавців <time datetime={lastChecked}>{dataDate}</time>.</p>
+    </PageHeader>
 
     <p>
       У каталозі {plural(products.length, 'товар', 'товари', 'товарів')} від {plural(trackedCompanies.length, 'українського продавця', 'українських продавців', 'українських продавців')},
@@ -65,7 +56,7 @@ const jsonLd = {
         <table>
           <thead>
             <tr>
-              <th scope="col">Матеріал</th>
+              <th scope="col" class="grow">Матеріал</th>
               <th scope="col" class="num">Від, грн/кг</th>
               <th scope="col" class="num">Медіана, грн/кг</th>
               <th scope="col" class="num">У наявності</th>

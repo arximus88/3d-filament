@@ -1,0 +1,56 @@
+---
+// The top of every inner page: breadcrumbs, H1, then whatever the page puts
+// in the slot (a "data collected on…" line, a lead paragraph). The visible
+// breadcrumbs and the BreadcrumbList data come from the same list, so they
+// can't drift apart. Styles live in Layout.astro (.page-header).
+
+interface Crumb {
+  /** Visible label; also the name in BreadcrumbList. */
+  label: string;
+  href: string;
+}
+
+interface Props {
+  title?: string;
+  /** Trail after the home page; the last entry is the current page. */
+  crumbs?: Crumb[];
+}
+
+const { title, crumbs = [] } = Astro.props;
+const site = Astro.site!;
+
+const trail = crumbs.length ? [{ label: 'Каталог', href: '/' }, ...crumbs] : [];
+const breadcrumbList = trail.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: trail.map((c, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        // The home crumb reads "Каталог" on screen; in search results the
+        // longer name says what the catalog is of.
+        name: i === 0 ? 'Каталог філаменту' : c.label,
+        item: new URL(c.href, site).href,
+      })),
+    }
+  : null;
+---
+
+<header class="page-header">
+  {trail.length > 0 && (
+    <nav class="crumbs" aria-label="Навігаційний ланцюжок">
+      <ol>
+        {trail.map((c, i) => (
+          <li>
+            {i < trail.length - 1
+              ? <a href={c.href}>{c.label}</a>
+              : <span aria-current="page">{c.label}</span>}
+          </li>
+        ))}
+      </ol>
+    </nav>
+  )}
+  <h1><slot name="title">{title}</slot></h1>
+  <slot />
+</header>
+{breadcrumbList && <script type="application/ld+json" set:html={JSON.stringify(breadcrumbList)} />}
