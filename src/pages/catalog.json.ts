@@ -6,11 +6,11 @@
 // confirmed in stock, because out-of-stock prices are often stale.
 
 import type { APIRoute } from 'astro';
-import { products, trackedCompanies, lastChecked } from '../utils/catalog';
+import { allProducts, allTrackedCompanies, lastChecked, type Product } from '../utils/catalog';
 
 export const GET: APIRoute = ({ site }) => {
   const url = (path: string) => new URL(path, site).href;
-  const inStock = (p: (typeof products)[number]) => p.inStock === true;
+  const inStock = (p: Product) => p.inStock === true;
 
   const body = {
     name: '3D Філамент UA',
@@ -23,18 +23,24 @@ export const GET: APIRoute = ({ site }) => {
       'pricePerKg = pricePerSpool / weightKg.',
       'Prices are null unless inStock is true: out-of-stock prices on seller sites are often stale.',
       'minOrderKg is set only for sellers that sell in bulk (e.g. boxes of several spools).',
+      'origin is "ua" for Ukrainian filament brands and "imported" for foreign brands sold by Ukrainian shops; brandCountry (ISO 3166-1 alpha-2) is set for imported brands. Price summaries on the site count only origin "ua".',
+      'seller is the shop the product is sold by (sellers[].id); brand is the filament brand, which differs from the seller for resellers.',
+      'sellers[].assortment, when known: "ua_only" (only Ukrainian brands), "mixed", or "imported_only".',
     ],
-    sellers: trackedCompanies.map(c => ({
+    sellers: allTrackedCompanies.map(c => ({
       id: c.id,
       name: c.name,
       type: c.type,
       city: c.city,
+      ...(c.assortment ? { assortment: c.assortment } : {}),
       website: c.url,
       page: url(`/company/${c.id}/`),
     })),
-    products: products.map(p => ({
+    products: allProducts.map(p => ({
       seller: p.store,
       brand: p.brand,
+      origin: p.origin ?? 'ua',
+      ...(p.brandCountry ? { brandCountry: p.brandCountry } : {}),
       name: p.name,
       material: p.material,
       color: p.color,

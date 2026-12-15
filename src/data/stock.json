@@ -71,6 +71,21 @@
       "mABS": "in",
       "checkedAt": "2026-12-14T22:15:53.143Z"
     },
+    "3d4u": {
+      "PLA": "in",
+      "PETG": "in",
+      "ABS": "in",
+      "TPU": "in",
+      "ASA": "in",
+      "PCTG": "in",
+      "Nylon": "in",
+      "PP": "in",
+      "CPE": "in",
+      "PC": "out",
+      "FLEX": "in",
+      "HIPS": "out",
+      "checkedAt": "2026-12-15T13:25:10.857Z"
+    },
     "techfil": {
       "PLA": "unknown",
       "PETG": "in",

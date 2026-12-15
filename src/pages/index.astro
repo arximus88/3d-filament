@@ -5,36 +5,32 @@ import companies from '../data/companies.json';
 import { relativeTime } from '../utils/relativeTime';
 import { resizedImg } from '../utils/imgProxy';
 import { colorHex, solidColorHex } from '../utils/colorHex';
-import { materialSummaries, imageAlt, minOrderNote, productSchema } from '../utils/catalog';
-
-interface Product {
-  store: string;
-  storeType: string;
-  brand: string;
-  material: string;
-  color: string | null;
-  weightKg: number | null;
-  lengthM: number | null;
-  diameterMm: number | null;
-  pricePerSpool: number | null;
-  pricePerKg: number | null;
-  currency: string;
-  sku: string | null;
-  url: string;
-  image: string | null;
-  inStock: boolean | null;
-  name: string | null;
-  checkedAt?: string;
-  minOrderKg?: number;
-}
+import {
+  materialSummaries,
+  imageAlt,
+  minOrderNote,
+  productSchema,
+  isImported,
+  brandIsSeller,
+  storeName,
+  type Product,
+} from '../utils/catalog';
 
 const data = productsData as { lastChecked: string; products: Product[]; stats: Record<string, { products: number }> };
 const lastChecked = data.lastChecked;
 
 // Cards are rendered in the order the page opens with (price per kg, cheapest
-// first, unpriced last), so the client doesn't reshuffle 1000+ nodes on load.
+// first, unpriced last; on a tie Ukrainian brands first), so the client
+// doesn't reshuffle 1000+ nodes on load.
 const sortKey = (p: Product) => (p.inStock === true && p.pricePerKg) || Infinity;
-const products = [...data.products].sort((a, b) => sortKey(a) - sortKey(b));
+const allProducts = [...data.products].sort(
+  (a, b) => sortKey(a) - sortKey(b) || Number(isImported(a)) - Number(isImported(b)),
+);
+// "Ukrainian Filament First": everything the page says by default (counts,
+// filters, title, structured data) is about Ukrainian brands. Imported ones
+// are rendered too, but hidden until «Показати імпортні бренди» is on.
+const products = allProducts.filter(p => !isImported(p));
+const importedCount = allProducts.length - products.length;
 
 // The cards visible under the default filters (in stock, 1.75 mm) without
 // scrolling: their photos load eagerly, the first two with high priority —
@@ -45,13 +41,24 @@ const highPriority = new Set(firstScreen.slice(0, 2).map(p => p.url));
 
 // Case-insensitive, so "mABS" sits next to "HIPS"/"Nylon", not after "TPU".
 const byName = (a: string, b: string) => a.localeCompare(b, 'uk', { sensitivity: 'base' });
-const materials = [...new Set(products.map(p => p.material))].sort(byName);
-const brands = [...new Set(products.map(p => p.brand))].sort(byName);
+const materials = [...new Set(allProducts.map(p => p.material))].sort(byName);
+const brands = [...new Set(allProducts.map(p => p.brand))].sort(byName);
+// Filter options only imported products have: hidden while the toggle is off.
+const uaMaterials = new Set(products.map(p => p.material));
+const uaBrands = new Set(products.map(p => p.brand));
 // Colours are sorted by how many products carry them (popular ones first),
 // then alphabetically as a stable secondary key.
 const colorCounts = new Map<string, number>();
 for (const p of products) if (p.color) colorCounts.set(p.color, (colorCounts.get(p.color) ?? 0) + 1);
 const colors = [...colorCounts.entries()]
+  .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'uk'))
+  .map(([c]) => c);
+// Colours only imported products have go last, hidden while the toggle is off.
+const importedColorCounts = new Map<string, number>();
+for (const p of allProducts) {
+  if (p.color && !colorCounts.has(p.color)) importedColorCounts.set(p.color, (importedColorCounts.get(p.color) ?? 0) + 1);
+}
+const importedColors = [...importedColorCounts.entries()]
   .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'uk'))
   .map(([c]) => c);
 const storeCount = new Set(products.map(p => p.store)).size;
@@ -75,7 +82,7 @@ function visiblePrice<T>(inStock: boolean | null, price: T): T | null {
 // Store id → display name, for every store that has products.
 const STORE_NAMES: Record<string, string> = Object.fromEntries(
   (companies as Array<{ id: string; name: string }>)
-    .filter(c => products.some(p => p.store === c.id))
+    .filter(c => allProducts.some(p => p.store === c.id))
     .map(c => [c.id, c.name]),
 );
 
@@ -129,7 +136,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   <script type="application/ld+json" set:html={JSON.stringify(webSite)} />
   <header class="catalog-header">
     <h1>Каталог філаменту</h1>
-    <p class="subtitle">{products.length} товарів від {storeCount} {storeCount === 1 ? 'продавця' : 'продавців'} • {relativeTime(lastChecked)}</p>
+    <p class="subtitle">{products.length} товарів від {storeCount} {storeCount === 1 ? 'продавця' : 'продавців'}{importedCount > 0 && <span id="importedSubtitle" hidden> + {importedCount} імпортних</span>} • {relativeTime(lastChecked)}</p>
     <nav class="material-links" aria-label="Ціни за матеріалами">
       {materialSummaries.slice(0, 8).map(m => <a href={`/material/${m.slug}/`}>{m.material}</a>)}
       <a href="/prices/">усі ціни →</a>
@@ -154,14 +161,14 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
         <label for="materialFilter">Матеріал</label>
         <select id="materialFilter">
           <option value="all">Всі</option>
-          {materials.map(m => <option value={m}>{m}</option>)}
+          {materials.map(m => <option value={m} data-imported-only={uaMaterials.has(m) ? undefined : ''}>{m}</option>)}
         </select>
       </div>
       <div class="filter-group">
         <label for="brandFilter">Бренд</label>
         <select id="brandFilter">
           <option value="all">Всі</option>
-          {brands.map(b => <option value={b}>{b}</option>)}
+          {brands.map(b => <option value={b} data-imported-only={uaBrands.has(b) ? undefined : ''}>{b}</option>)}
         </select>
       </div>
       <div class="filter-group">
@@ -181,6 +188,13 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
                 <span class="swatch" style={`background:${colorHex(c)}`} aria-hidden="true"></span>
                 <span class="color-name">{c}</span>
                 <span class="color-count">{colorCounts.get(c)}</span>
+              </button>
+            ))}
+            {importedColors.map(c => (
+              <button type="button" class="color-option" data-value={c} data-imported-only hidden>
+                <span class="swatch" style={`background:${colorHex(c)}`} aria-hidden="true"></span>
+                <span class="color-name">{c}</span>
+                <span class="color-count">{importedColorCounts.get(c)}</span>
               </button>
             ))}
           </div>
@@ -228,6 +242,15 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
           Тільки в наявності
         </label>
       </div>
+      {importedCount > 0 && (
+        <div class="filter-group filter-origin">
+          <label for="showImported" class="checkbox-label">
+            <input type="checkbox" id="showImported" />
+            Показати імпортні бренди
+          </label>
+          <p class="filter-hint">Закордонний філамент з українських магазинів</p>
+        </div>
+      )}
     </aside>
 
     <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
@@ -283,7 +306,10 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   </template>
 
   <div class="product-grid" id="productGrid">
-    {products.map(p => {
+    {allProducts.map(p => {
+      const imported = isImported(p);
+      // Name the shop when it isn't the brand itself (resellers).
+      const seller = brandIsSeller(p) ? null : storeName(p.store);
       const code = stockCode(p.inStock);
       const pps = visiblePrice(p.inStock, p.pricePerSpool);
       const ppk = visiblePrice(p.inStock, p.pricePerKg);
@@ -301,7 +327,9 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
         data-weight={p.weightKg ?? 0}
         data-diameter={p.diameterMm ?? 0}
         data-minorder={minOrderNote(p) ?? undefined}
-        data-search={`${p.name ?? ''} ${p.sku ?? ''} ${p.color ?? ''} ${p.brand}`.toLowerCase()}
+        data-search={`${p.name ?? ''} ${p.sku ?? ''} ${p.color ?? ''} ${p.brand}${seller ? ` ${seller}` : ''}`.toLowerCase()}
+        data-origin={imported ? 'imported' : undefined}
+        data-seller={seller ?? undefined}
       >
         <a class="product-card-link" href={p.url} target="_blank" rel="noopener noreferrer">
           <div class="product-image" style={`color:${solidColorHex(p.color)}`}>
@@ -323,9 +351,15 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
           <div class="product-info">
             <div class="product-top">
               <span class="tag tag-material">{p.material}</span>
+              {imported && (
+                <span class="tag tag-origin" title="Закордонний бренд">
+                  Імпорт{p.brandCountry && <span class="origin-country"> · {p.brandCountry}</span>}
+                </span>
+              )}
               <span class="product-brand">{p.brand}</span>
             </div>
             <h2 class="product-name">{p.name ?? `${p.material} ${p.color ?? ''}`}</h2>
+            {seller && <p class="product-seller">у {seller}</p>}
             <div class="product-meta">
               {p.color && (
                 <span class="meta-color">
@@ -465,6 +499,12 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     font-weight: 500;
   }
   .filter-stock { margin-top: 4px; }
+  .filter-origin { margin-top: -6px; gap: 0; }
+  .filter-hint {
+    margin: 0 0 0 26px;
+    font-size: 0.78rem;
+    color: var(--color-text-secondary);
+  }
   .checkbox-label {
     display: inline-flex; align-items: center; gap: 8px;
     cursor: pointer; user-select: none;
@@ -609,6 +649,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     flex-direction: column;
     gap: 2px;
   }
+  .color-option[hidden] { display: none; }
   .color-option {
     display: inline-flex;
     align-items: center;
@@ -794,6 +835,8 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     gap: 8px;
   }
   .product-brand {
+    order: 2;
+    margin-left: auto;
     font-size: 0.72rem;
     font-weight: 600;
     letter-spacing: 0.06em;
@@ -818,6 +861,32 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     border-color: transparent;
     font-weight: 600;
   }
+  /* Origin marks, shown only with «Показати імпортні бренди» on: a neutral
+     "Імпорт" tag on foreign brands, a quieter "UA" on Ukrainian ones. */
+  /* Imported cards stay hidden until the toggle is on, also before the
+     script runs (the script only ever clears inline display). */
+  .product-grid:not(.show-imported) .product-card[data-origin="imported"] { display: none; }
+  .tag-origin { order: 1; font-weight: 600; }
+  .product-grid.show-imported .product-card:not([data-origin]) .product-top::before {
+    content: 'UA';
+    order: 1;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 1px 6px;
+    border-radius: 999px;
+    color: var(--color-text-secondary);
+    border: 1px solid var(--color-border);
+  }
+  .product-seller {
+    margin: -4px 0 0;
+    font-size: 0.8rem;
+    color: var(--color-text-secondary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .row-seller { display: block; font-size: 0.75rem; color: var(--color-text-secondary); }
   .tag-in {
     background: var(--color-success-bg);
     color: var(--color-success);
@@ -905,6 +974,12 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     .product-name { font-size: 0.85rem; }
     .product-price { flex-direction: column; align-items: flex-start; gap: 6px; }
     .price-spool { font-size: 1.15rem; }
+    .origin-country { display: none; }
+    /* Two columns leave no room for three marks: only «Імпорт» tells cards
+       apart, and a long brand moves to its own line instead of "DEVI…". */
+    .product-grid.show-imported .product-card:not([data-origin]) .product-top::before { display: none; }
+    .product-top { flex-wrap: wrap; row-gap: 4px; justify-content: flex-start; }
+    .product-brand { flex-shrink: 0; max-width: 100%; }
   }
   .show-more {
     display: flex;
@@ -962,6 +1037,10 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   const colorF = document.getElementById('colorFilter') as HTMLInputElement;
   const sortF = document.getElementById('sortFilter') as HTMLSelectElement;
   const inStockOnly = document.getElementById('inStockOnly') as HTMLInputElement;
+  // Absent when the catalog has no imported products at all.
+  const showImported = document.getElementById('showImported') as HTMLInputElement | null;
+  const importedSubtitle = document.getElementById('importedSubtitle');
+  const importedOnlyOptions = document.querySelectorAll<HTMLOptionElement | HTMLButtonElement>('[data-imported-only]');
   const colorDropdown = document.getElementById('colorDropdown') as HTMLDetailsElement;
   const colorSummary = document.getElementById('colorSummary')!;
   const viewBtns = document.querySelectorAll<HTMLButtonElement>('.view-btn');
@@ -995,6 +1074,11 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   if (params.get('sort')) sortF.value = params.get('sort')!;
   if (params.get('q')) search.value = params.get('q')!;
   if (params.get('instock') === '0') inStockOnly.checked = false;
+  if (showImported && params.get('origin') === 'all') showImported.checked = true;
+  // A link to a brand only imported products have (?brand=Fiberlogy) shows it.
+  if (showImported && [materialF, brandF].some(f => f.selectedOptions[0]?.hasAttribute('data-imported-only'))) {
+    showImported.checked = true;
+  }
   if (params.get('view') === 'table') currentView = 'table';
   if (params.get('store')) {
     currentStore = params.get('store')!;
@@ -1025,6 +1109,12 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     cell('color').textContent = d.color || '—';
     cell('material').textContent = d.material ?? '';
     cell('brand').textContent = d.brand ?? '';
+    if (d.seller) {
+      const seller = document.createElement('small');
+      seller.className = 'row-seller';
+      seller.textContent = `у ${d.seller}`;
+      cell('brand').append(seller);
+    }
     const link = cell('name') as HTMLAnchorElement;
     link.href = card.querySelector<HTMLAnchorElement>('.product-card-link')!.href;
     link.textContent = card.querySelector('.product-name')?.textContent ?? '—';
@@ -1098,6 +1188,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     if (sortF.value !== 'ppk_asc') p.set('sort', sortF.value);
     if (search.value) p.set('q', search.value);
     if (!inStockOnly.checked) p.set('instock', '0');
+    if (showImported?.checked) p.set('origin', 'all');
     if (currentView === 'table') p.set('view', 'table');
     if (currentStore !== 'all') p.set('store', currentStore);
     window.history.replaceState({}, '', window.location.pathname + (p.toString() ? '?' + p.toString() : ''));
@@ -1113,7 +1204,9 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     return '2plus';
   }
 
-  function matches(el: HTMLElement, q: string, mat: string, brand: string, color: string, store: string, diameter: string, weight: string, onlyInStock: boolean) {
+  function matches(el: HTMLElement, q: string, mat: string, brand: string, color: string, store: string, diameter: string, weight: string, onlyInStock: boolean, withImported = showImported?.checked ?? false) {
+    // Ukrainian brands only, unless «Показати імпортні бренди» is on.
+    if (!withImported && el.dataset.origin === 'imported') return false;
     if (mat !== 'all' && el.dataset.material !== mat) return false;
     if (brand !== 'all' && el.dataset.brand !== brand) return false;
     if (color !== 'all' && el.dataset.color !== color) return false;
@@ -1135,6 +1228,9 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     if (!m) return () => 0;
     const [, key, dir] = m;
     const sign = dir === 'asc' ? 1 : -1;
+    // On a tie Ukrainian brands go first, whatever the direction.
+    const uaFirst = (a: HTMLElement, b: HTMLElement) =>
+      Number(a.dataset.origin === 'imported') - Number(b.dataset.origin === 'imported');
     if (NUMERIC_KEYS.has(key)) {
       return (a: HTMLElement, b: HTMLElement) => {
         const av = Number(a.dataset[key] ?? 0);
@@ -1143,12 +1239,12 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
         // those go last in either direction.
         if (av === 0 && bv !== 0) return 1;
         if (bv === 0 && av !== 0) return -1;
-        return sign * (av - bv);
+        return sign * (av - bv) || uaFirst(a, b);
       };
     }
     if (STRING_KEYS.has(key)) {
       return (a: HTMLElement, b: HTMLElement) =>
-        sign * (a.dataset[key] ?? '').localeCompare(b.dataset[key] ?? '', 'uk');
+        sign * (a.dataset[key] ?? '').localeCompare(b.dataset[key] ?? '', 'uk') || uaFirst(a, b);
     }
     return () => 0;
   }
@@ -1164,6 +1260,11 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     const diameter = diameterF.value;
     const weight = weightF.value;
     const onlyInStock = inStockOnly.checked;
+    const withImported = showImported?.checked ?? false;
+    grid.classList.toggle('show-imported', withImported);
+    if (importedSubtitle) importedSubtitle.hidden = !withImported;
+    // Options only imported products have exist only while they can match.
+    importedOnlyOptions.forEach(o => { o.hidden = !withImported; });
 
     // Filtering never changes the relative order, so the DOM is reordered
     // only when the sort itself changes.
@@ -1184,6 +1285,11 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
       const [title, hint] = EMPTY_JOKES.find(([re]) => re.test(q))?.slice(1) ?? EMPTY_DEFAULT;
       noResultsTitle.textContent = title as string;
       noResultsHint.textContent = hint as string;
+      // Nothing Ukrainian matches, but imported brands would: say so.
+      if (showImported && !withImported) {
+        const hidden = cards.filter(card => matches(card, q, mat, brand, color, currentStore, diameter, weight, onlyInStock, true)).length;
+        if (hidden > 0) noResultsHint.textContent = `Серед імпортних брендів є ${hidden} ${PRODUCT_WORD[plural.select(hidden)]} — увімкніть «Показати імпортні бренди» у фільтрах.`;
+      }
     }
     syncSortIndicators();
     updateUrl();
@@ -1270,6 +1376,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   weightF.addEventListener('change', apply);
   sortF.addEventListener('change', apply);
   inStockOnly.addEventListener('change', apply);
+  showImported?.addEventListener('change', apply);
   document.getElementById('storePillClear')?.addEventListener('click', e => {
     e.preventDefault();
     currentStore = 'all';

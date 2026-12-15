@@ -18,6 +18,9 @@ const companies = defineCollection({
     materials: z.array(z.string()),
     phone: z.string().optional(),
     minOrder: z.string().optional(),
+    // What the shop sells: only Ukrainian brands, a mix, or only imported
+    // ones. Set only where it is known for sure.
+    assortment: z.enum(['ua_only', 'mixed', 'imported_only']).optional(),
     socials,
     description: z.string(),
   }),

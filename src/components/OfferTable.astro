@@ -2,7 +2,7 @@
 // Offers as a table: photo and name, seller, spool size, price, price per kg.
 // Also emits nothing but markup — structured data is the page's job.
 import { resizedImg } from '../utils/imgProxy';
-import { imageAlt, minOrderNote, uah, type Offer } from '../utils/catalog';
+import { brandIsSeller, imageAlt, minOrderNote, storeName, uah, type Offer } from '../utils/catalog';
 
 interface Props {
   offers: Offer[];
@@ -32,7 +32,13 @@ const kg = (n: number) => `${String(n).replace('.', ',')} кг`;
               <span>{o.name}</span>
             </a>
           </td>
-          <td>{o.brand}</td>
+          {/* The seller is the shop. A manufacturer selling its own brand keeps
+              the brand's name ("LBL", not "LBL Corp"); a reseller shows the
+              shop's name with the brand under it (styled inline: SEO pages
+              inline this component's CSS, and own-brand rows must not change). */}
+          <td>
+            {brandIsSeller(o) ? o.brand : <>{storeName(o.store)}<small style="display:block;font-size:0.75rem;color:var(--color-text-secondary)">{o.brand}</small></>}
+          </td>
           <td class="num">{kg(o.weightKg)}</td>
           <td class="num">{uah(o.pricePerSpool)}</td>
           <td class="num">

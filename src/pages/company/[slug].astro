@@ -3,7 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import { getCollection } from 'astro:content';
 import stockData from '../../data/stock.json';
-import { materialsOf, products, priceStats, materialSlug, materialSummaries, dataDate, plural, uah } from '../../utils/catalog';
+import { materialsOf, allProducts, isImported, priceStats, materialSlug, materialSummaries, dataDate, plural, uah } from '../../utils/catalog';
 import { operatorIcon, splitPhones } from '../../utils/phone';
 
 interface Company {
@@ -66,7 +66,15 @@ if (company.socials?.instagram) sameAs.push(company.socials.instagram);
 if (sameAs.length > 0) localBusiness.sameAs = sameAs;
 
 // What this seller has in the catalog, per material, cheapest first.
-const ownProducts = products.filter(p => p.store === company.id);
+// Imported brands count here (it's the shop's own range) and are marked.
+const ownProducts = allProducts.filter(p => p.store === company.id);
+const importedProducts = ownProducts.filter(isImported);
+// Foreign brands this shop sells, with their country: "Fiberlogy (PL)".
+const importedBrands = [...new Map(importedProducts.map(p => [p.brand, p.brandCountry])).entries()]
+  .sort((a, b) => a[0].localeCompare(b[0], 'uk'))
+  .map(([brand, country]) => (country ? `${brand} (${country})` : brand));
+// The catalog hides imported brands until the toggle is on; the shop link turns it on.
+const catalogLink = `/?store=${company.id}${importedProducts.length ? '&origin=all' : ''}`;
 const materialPages = new Set(materialSummaries.map(m => m.material));
 const range = [...Map.groupBy(ownProducts, p => p.material)]
   .map(([material, items]) => ({
@@ -74,6 +82,7 @@ const range = [...Map.groupBy(ownProducts, p => p.material)]
     total: items.length,
     inStock: items.filter(p => p.inStock === true).length,
     stats: priceStats(items),
+    imported: items.some(isImported),
   }))
   .sort((a, b) => b.total - a.total);
 const inStockCount = ownProducts.filter(p => p.inStock === true).length;
@@ -119,8 +128,18 @@ const site = new URL(company.url).hostname.replace(/^www\./, '');
     )}
 
     <p>{company.description}</p>
+    {importedBrands.length > 0 && (
+      <p class="import-note">
+        <span class="tag-import">Імпорт</span>
+        {company.name} продає закордонні бренди: {importedBrands.join(', ')}.
+        {importedProducts.length < ownProducts.length
+          ? ` ${plural(importedProducts.length, 'товар', 'товари', 'товарів')} з ${ownProducts.length} — імпортні.`
+          : ''}
+        {' '}Вони показуються в каталозі за перемикачем «Показати імпортні бренди» й не входять у зведені ціни на сторінках матеріалів.
+      </p>
+    )}
     {ownProducts.length > 0 && (
-      <p><a class="cta" href={`/?store=${company.id}`}>Усі товари {company.name} у каталозі ({ownProducts.length}) →</a></p>
+      <p><a class="cta" href={catalogLink}>Усі товари {company.name} у каталозі ({ownProducts.length}) →</a></p>
     )}
 
     {range.length > 0 && (
@@ -141,6 +160,7 @@ const site = new URL(company.url).hostname.replace(/^www\./, '');
                     {materialPages.has(r.material)
                       ? <a href={`/material/${materialSlug(r.material)}/`}><strong>{r.material}</strong></a>
                       : <strong>{r.material}</strong>}
+                    {r.imported && importedProducts.length < ownProducts.length && <span class="tag-import">імпорт</span>}
                   </td>
                   <td class="num">{r.total}</td>
                   <td class="num">{r.inStock}</td>
@@ -217,6 +237,20 @@ const site = new URL(company.url).hostname.replace(/^www\./, '');
 </Layout>
 
 <style>
+  .import-note { color: var(--color-text-secondary); }
+  .tag-import {
+    display: inline-block;
+    margin: 0 6px 0 0;
+    padding: 0 7px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background: var(--color-bg-secondary);
+    color: var(--color-text-secondary);
+    font-size: 0.75rem;
+    font-weight: 600;
+    vertical-align: 1px;
+  }
+  td .tag-import { margin: 0 0 0 6px; }
   .facts {
     border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);

@@ -1,6 +1,12 @@
 // Build-time view of the scraped catalog shared by the content pages
 // (material pages, price summary, llms.txt): typed products, formatting and
 // the price statistics those pages quote.
+//
+// "Ukrainian Filament First": the catalog's core is filament of Ukrainian
+// brands (`uaProducts`). Foreign brands sold by Ukrainian shops
+// (`origin: 'imported'`) are an opt-in layer: they show on the home page
+// behind a toggle and on their shop's page, but never in price summaries,
+// material / colour / comparison pages, FAQs or structured data.
 
 import productsData from '../data/products.json';
 import companiesData from '../data/companies.json';
@@ -25,6 +31,10 @@ export interface Product {
   checkedAt?: string;
   /** Smallest order the seller accepts, kg (bulk-only sellers). */
   minOrderKg?: number;
+  /** Brand origin; missing means 'ua' (records scraped before the field existed). */
+  origin?: 'ua' | 'imported';
+  /** Brand's home country, ISO 3166-1 alpha-2 (imported brands only), e.g. "PL". */
+  brandCountry?: string;
 }
 
 export interface Company {
@@ -34,9 +44,16 @@ export interface Company {
   city: string;
   url: string;
   materials: string[];
+  /** What the shop sells: only Ukrainian brands, a mix, or only imported ones. */
+  assortment?: 'ua_only' | 'mixed' | 'imported_only';
 }
 
-export const products = productsData.products as Product[];
+export const isImported = (p: { origin?: string }) => p.origin === 'imported';
+
+/** Every scraped product, Ukrainian and imported brands alike. */
+export const allProducts = productsData.products as Product[];
+/** Products of Ukrainian brands: the base of every summary and SEO page. */
+export const uaProducts = allProducts.filter(p => !isImported(p));
 export const companies = companiesData as Company[];
 export const lastChecked: string = productsData.lastChecked;
 
@@ -45,8 +62,25 @@ export const dataDate = new Date(lastChecked)
   .toLocaleDateString('uk-UA', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Kyiv' })
   .replace(/\s*р\.$/, '');
 
-/** Companies that have products in the catalog, i.e. are actually scraped. */
-export const trackedCompanies = companies.filter(c => products.some(p => p.store === c.id));
+/** Companies with Ukrainian-brand products in the catalog: the sellers price summaries count. */
+export const trackedCompanies = companies.filter(c => uaProducts.some(p => p.store === c.id));
+/** Every scraped company, including shops that sell only imported brands. */
+export const allTrackedCompanies = companies.filter(c => allProducts.some(p => p.store === c.id));
+
+/** Display name of the shop a product is sold by. */
+export const storeName = (store: string) => companies.find(c => c.id === store)?.name ?? store;
+
+/**
+ * True when the brand is the seller itself (a manufacturer's own shop):
+ * "LBL" at "LBL Corp", "Файний 3D" at "Fainyi 3D". False for a reseller
+ * such as Fiberlogy at 3D4U, where the seller has to be named separately.
+ */
+export function brandIsSeller(p: { brand: string; store: string }) {
+  const brand = colorSlug(p.brand);
+  const seller = colorSlug(storeName(p.store));
+  return brand === seller || seller.startsWith(`${brand}-`) || brand.startsWith(`${seller}-`);
+}
+
 
 /**
  * Materials to show for a company: the order stock.json was written in
@@ -128,7 +162,7 @@ export interface MaterialSummary {
 const MIN_PRODUCTS_FOR_PAGE = 5;
 
 /** Every material that gets its own page, most products first. */
-export const materialSummaries: MaterialSummary[] = [...Map.groupBy(products, p => p.material)]
+export const materialSummaries: MaterialSummary[] = [...Map.groupBy(uaProducts, p => p.material)]
   .filter(([, items]) => items.length >= MIN_PRODUCTS_FOR_PAGE)
   .map(([material, items]) => ({
     material,
@@ -147,7 +181,7 @@ export function imageAlt(p: { brand: string; material: string; color: string | n
 }
 
 /** schema.org Product for one catalog record, with the facts a photo is matched against. */
-export function productSchema(p: (typeof products)[number]) {
+export function productSchema(p: Product) {
   return {
     '@type': 'Product',
     name: p.name ?? `${p.material} ${p.color ?? ''}`.trim(),

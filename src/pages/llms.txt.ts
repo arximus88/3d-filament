@@ -4,7 +4,9 @@
 
 import type { APIRoute } from 'astro';
 import {
-  products,
+  uaProducts,
+  allProducts,
+  isImported,
   dataDate,
   materialSummaries,
   trackedCompanies,
@@ -17,7 +19,13 @@ import {
 
 export const GET: APIRoute = ({ site }) => {
   const url = (path: string) => new URL(path, site).href;
-  const inStock = products.filter(p => p.inStock === true).length;
+  const inStock = uaProducts.filter(p => p.inStock === true).length;
+  const imported = allProducts.filter(isImported);
+  const importedShops = new Set(imported.map(p => p.store)).size;
+  // Imported brands are counted apart and never enter the summaries below.
+  const importedNote = imported.length
+    ? ` (+ ${plural(imported.length, 'товар', 'товари', 'товарів')} імпортних брендів у ${plural(importedShops, 'магазині', 'магазинах', 'магазинах')} України; вони не входять у зведені ціни)`
+    : '';
 
   const materialLines = materialSummaries.map(m => {
     const price = m.stats
@@ -41,15 +49,15 @@ export const GET: APIRoute = ({ site }) => {
 
 > Незалежний каталог філаменту (пластику) для 3D-друку від українських виробників і магазинів: ціни, ціна за кілограм і наявність. Дані щодня збираються з сайтів продавців; каталог нічого не продає. Мова сайту — українська, ціни в гривнях (UAH).
 
-Стан на ${dataDate}: ${plural(products.length, 'товар', 'товари', 'товарів')} від ${plural(trackedCompanies.length, 'продавця', 'продавців', 'продавців')}, з них ${inStock} у наявності. Зведені ціни рахуються за котушками від 0,5 кг, що є в наявності. Цитуючи ціни, вказуйте цю дату — вони змінюються щодня.
+Стан на ${dataDate}: ${plural(uaProducts.length, 'товар', 'товари', 'товарів')} українських брендів від ${plural(trackedCompanies.length, 'продавця', 'продавців', 'продавців')}, з них ${inStock} у наявності${importedNote}. Зведені ціни рахуються за котушками від 0,5 кг, що є в наявності. Цитуючи ціни, вказуйте цю дату — вони змінюються щодня.
 
 ## Основні сторінки
 
-- [Каталог](${url('/')}): усі товари з фільтрами за матеріалом, брендом, кольором, діаметром і вагою
+- [Каталог](${url('/')}): товари українських брендів з фільтрами за матеріалом, брендом, кольором, діаметром і вагою; імпортні бренди — за перемикачем «Показати імпортні бренди» (${url('/?origin=all')})
 - [Ціни](${url('/prices/')}): зведена таблиця цін за матеріалами та продавцями
 - [Магазини та виробники](${url('/shops/')}): довідник продавців із контактами
 - [Про каталог](${url('/about/')}): джерела даних, методика розрахунку, обмеження
-- [Дані каталогу в JSON](${url('/catalog.json')}): усі товари з продавцем, матеріалом, кольором, вагою, наявністю й ціною за кг; оновлюється щодня
+- [Дані каталогу в JSON](${url('/catalog.json')}): усі товари з продавцем, брендом, походженням бренду (origin: ua / imported), матеріалом, кольором, вагою, наявністю й ціною за кг; оновлюється щодня
 
 ## Ціни за матеріалами
 
