@@ -12,6 +12,13 @@ import { parseHoroshopColor } from "./adapters/horoshop.mjs";
 import { colorFromTitle, parseListing } from "./adapters/monofilament.mjs";
 import { parseFeed } from "./adapters/armyprint.mjs";
 import { promAttributes, specsFromAttributes } from "./adapters/prom.mjs";
+import {
+  parseAvailability as prestashopAvailability,
+  parseListingItem,
+  prestashopBrand,
+  prestashopMaterial,
+  prestashopWeight,
+} from "./adapters/prestashop.mjs";
 import { companyMaterials, deriveStock } from "./stock.mjs";
 
 // Names below are real listings from the scraped stores.
@@ -139,6 +146,18 @@ describe("buildProduct", () => {
     expect(p.color).toBe("індиго");
     expect(p.pricePerKg).toBeNull();
     expect(p.inStock).toBeNull();
+  });
+  test("Ukrainian records carry no origin field (missing means ua)", () => {
+    const p = buildProduct(store, { name: "PLA пластик 1 кг", url: "x", price: 500, origin: "ua", brandCountry: "UA" });
+    expect("origin" in p).toBe(false);
+    expect("brandCountry" in p).toBe(false);
+  });
+  test("imported records keep origin and brand country", () => {
+    const p = buildProduct(
+      { id: "3d4u", type: "shop", brand: "3D4U" },
+      { name: "PLA 1 кг", url: "x", price: 900, brand: "Devil Design", origin: "imported", brandCountry: "PL" },
+    );
+    expect(p).toMatchObject({ store: "3d4u", brand: "Devil Design", origin: "imported", brandCountry: "PL" });
   });
 });
 
@@ -291,5 +310,85 @@ describe("armyprint feed", () => {
 
   test("other stores carry no minimum order", () => {
     expect("minOrderKg" in buildProduct(store, { name: "PLA пластик чорний 1 кг", url: "x", price: 500 })).toBe(false);
+  });
+});
+
+// Real 3d4u.com.ua listing items (PrestaShop JSON), trimmed to the fields used.
+describe("PrestaShop (3D4U)", () => {
+  const store = { id: "3d4u", type: "shop", brand: "3D4U", origin: "imported" };
+
+  test.each([
+    ["PETG 1.75 Зелений Пластик для 3D-принтерів 1 кг", "PETG"],
+    ["SILK 1.75 холодний зелений Пластик для 3D-принтерів 1 кг", "PLA"],
+    ["SILK DUAL 1.75 Холодний Зелений / Білий Пластик для 3D-принтерів 1 кг", "PLA"],
+    ["Fiberlogy FiberSilk 1.75 мм Синій 850 г", "PLA"],
+    ["Fiberlogy FiberWood 1.75 мм Натуральний 750 г (з натуральним деревом)", "PLA"],
+    ["Fiberlogy FiberFlex 30D Червоний 1.75 мм 850 г", "FLEX"],
+    ["Fiberlogy MattFlex 40D Білий 1.75 мм 850 г", "FLEX"],
+    ["Fiberlogy Nylon PAN 1.75 мм Натуральний 750 г", "Nylon"],
+    ["Fiberlogy PAN+GFN 1.75 мм Чорний 750 г", "Nylon-GF"],
+    ["Fiberlogy PLA+CF 1.75 мм Чорний 850 г (посилений вуглеволокном)", "PLA-CF"],
+    ["Fiberlogy PETG+PTFE 1.75 мм Чорний 750 г", "PETG"],
+    ["ABS+ 1.75 натуральний Пластик для 3D-принтерів 800 г", "ABS+"],
+    ["Fiberlogy CPE HT 1.75 мм Прозорий 750 г", "CPE"],
+    ["Fiberlogy Matte PET-G 1.75 мм Пастельно-блакитний 850 г", "PETG"],
+  ])("material: %s → %s", (name, material) => {
+    expect(prestashopMaterial(name)).toBe(material);
+  });
+
+  test("weight: name, slug fallback, multi-spool packs", () => {
+    expect(prestashopWeight("Fiberlogy Easy PLA 1.75 мм Рожевий 850 г")).toBe(0.85);
+    expect(prestashopWeight("PA12 (Нейлон) 1.75 натуральний  Пластик для 3D-принтерів 330", "pa12-nylon-175-filament-330g-natural")).toBe(0.33);
+    expect(prestashopWeight("Fiberlogy FiberWORKS PLA 1.75 мм Чорний RAL 9005, 2 × 1 кг")).toBe(2);
+    expect(prestashopWeight("PLA 1.75 хакі Non-Retail 1 кг", "pla-175-filament-8x1kg-khaki-non-retail")).toBe(8);
+  });
+
+  test("brand drops the store's packaging suffix", () => {
+    expect(prestashopBrand("Devil Design NR")).toBe("Devil Design");
+    expect(prestashopBrand("Fiberlogy")).toBe("Fiberlogy");
+    expect(prestashopBrand("")).toBeNull();
+  });
+
+  test("listing item → imported record with the real brand", () => {
+    const p = parseListingItem(
+      {
+        url: "https://3d4u.com.ua/uk/petg-175-filament-1kg-light-green/p105",
+        canonical_url: "https://3d4u.com.ua/uk/petg-175-filament-1kg-light-green/p105",
+        name: "PETG 1.75 Зелений Пластик для 3D-принтерів 1 кг",
+        manufacturer_name: "Devil Design",
+        price_amount: 900,
+        reference: "DD-PETG-175-LIGHT-GREEN",
+        link_rewrite: "petg-175-filament-1kg-light-green",
+        cover: { bySize: { home_default: { url: "https://static3.3d4u.com.ua/2780-home_default/x.jpg" } } },
+      },
+      store,
+    );
+    expect(p).toMatchObject({
+      store: "3d4u",
+      storeType: "shop",
+      brand: "Devil Design",
+      material: "PETG",
+      color: "зелений",
+      weightKg: 1,
+      diameterMm: 1.75,
+      pricePerSpool: 900,
+      pricePerKg: 900,
+      sku: "DD-PETG-175-LIGHT-GREEN",
+      image: "https://static3.3d4u.com.ua/2780-home_default/x.jpg",
+      origin: "imported",
+      brandCountry: "PL",
+    });
+  });
+
+  test("sets of several spools are skipped", () => {
+    const item = { name: "Набір PETG 1.75 чорний Non-Retail Пластик для 3D-принтерів 8 по 1 кг", manufacturer_name: "Devil Design NR", price_amount: 4800, url: "x" };
+    expect(parseListingItem(item, store)).toBeNull();
+    expect(parseListingItem({ name: "Набір філаментів Fiberlogy Easy PLA CMYK 1.75 мм (4×500 г)", url: "x" }, store)).toBeNull();
+  });
+
+  test("availability from product page microdata", () => {
+    expect(prestashopAvailability('<link itemprop="availability" href="https://schema.org/InStock"/>')).toBe(true);
+    expect(prestashopAvailability('<link itemprop="availability" href="https://schema.org/OutOfStock"/>')).toBe(false);
+    expect(prestashopAvailability("<html></html>")).toBeNull();
   });
 });

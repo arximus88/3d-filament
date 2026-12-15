@@ -270,7 +270,12 @@ const round2 = (n) => Math.round(n * 100) / 100;
  * @param {{ id: string, type: string, brand: string }} store
  * @param {object} raw  { name, url, price, currency?, sku?, image?, inStock?,
  *                        brand?, material?, color?, weightKg?, diameterMm?,
- *                        lengthM?, minOrderKg? }
+ *                        lengthM?, minOrderKg?, origin?, brandCountry? }
+ *
+ * `origin` is "ua" (Ukrainian brand, the default) or "imported" (a foreign
+ * brand sold by a Ukrainian shop). Only imported records carry the field,
+ * so every Ukrainian record stays exactly as it was; readers treat a
+ * missing value as "ua".
  */
 export function buildProduct(store, raw) {
   const specs = parseSpecs(raw.name);
@@ -295,5 +300,7 @@ export function buildProduct(store, raw) {
     name: raw.name,
     // Only stores that sell in bulk set it, so other records stay as they were.
     ...(raw.minOrderKg ? { minOrderKg: raw.minOrderKg } : {}),
+    ...(raw.origin === "imported" ? { origin: "imported" } : {}),
+    ...(raw.origin === "imported" && raw.brandCountry ? { brandCountry: raw.brandCountry } : {}),
   };
 }

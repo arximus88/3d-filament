@@ -11,6 +11,7 @@ import { scrapeHoroshop } from "./adapters/horoshop.mjs";
 import { scrapeMonofilament } from "./adapters/monofilament.mjs";
 import { scrapeJsonLd } from "./adapters/jsonld.mjs";
 import { scrapeArmyprint } from "./adapters/armyprint.mjs";
+import { scrapePrestashop } from "./adapters/prestashop.mjs";
 
 export const STORES = [
   // ---- Horoshop ----------------------------------------------------------
@@ -111,5 +112,20 @@ export const STORES = [
       { url: "/ua/products/inzhinernye-plastiki/thermoplastic-polyurethane/", material: "TPU" },
       { url: "/ua/products/inzhinernye-plastiki/kompozitsionnye-materialy-dlja-3d-printera/", material: "Composite" },
     ],
+  },
+
+  // ---- Imported brands (origin: "imported") ------------------------------
+  // Shops reselling foreign filament. Their products are kept out of every
+  // price summary and SEO page (see uaProducts in src/utils/catalog.ts) and
+  // show on the home page only behind the «Показати імпортні бренди» toggle.
+  {
+    // PrestaShop. Distributor of Devil Design and Fiberlogy (both Poland);
+    // the brand comes from each product's manufacturer field.
+    id: "3d4u",
+    adapter: scrapePrestashop,
+    brand: "3D4U",
+    origin: "imported",
+    base: "https://3d4u.com.ua",
+    categories: ["/uk/3d-materials/c6"],
   },
 ];
