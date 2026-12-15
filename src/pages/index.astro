@@ -7,6 +7,7 @@ import { resizedImg } from '../utils/imgProxy';
 import { colorHex, solidColorHex } from '../utils/colorHex';
 import {
   materialSummaries,
+  uah,
   imageAlt,
   minOrderNote,
   productSchema,
@@ -92,6 +93,13 @@ const SITE = Astro.site!.origin;
 // with prices/availability in search results. Only emit entries we can
 // fully back with confirmed in-stock + price — otherwise Google will
 // flag stale prices and we don't want to mislead crawlers.
+// Quick material filters over the grid: the most popular materials. The rest
+// are in the sidebar select. Each one knows its overview page and the lowest
+// price per kg, for the link under the filters (the SEO pages stay reachable).
+const quickMaterials = materialSummaries.slice(0, 8);
+const materialOverviews = Object.fromEntries(
+  materialSummaries.map(m => [m.material, { href: `/material/${m.slug}/`, from: m.stats ? uah(m.stats.min) : null }]),
+);
 const seoProducts = products.filter(p => p.inStock === true && p.pricePerSpool).slice(0, 100);
 
 const itemList = {
@@ -134,13 +142,13 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   <script type="application/ld+json" set:html={JSON.stringify(itemList)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbs)} />
   <script type="application/ld+json" set:html={JSON.stringify(webSite)} />
-  <header class="catalog-header">
+  <header class="page-header" id="catalogHeader">
     <h1>Каталог філаменту</h1>
-    <p class="subtitle">{products.length} товарів від {storeCount} {storeCount === 1 ? 'продавця' : 'продавців'}{importedCount > 0 && <span id="importedSubtitle" hidden> + {importedCount} імпортних</span>} • {relativeTime(lastChecked)}</p>
-    <nav class="material-links" aria-label="Ціни за матеріалами">
-      {materialSummaries.slice(0, 8).map(m => <a href={`/material/${m.slug}/`}>{m.material}</a>)}
-      <a href="/prices/">усі ціни →</a>
-    </nav>
+    <p class="page-meta">{products.length} товарів від {storeCount} {storeCount === 1 ? 'продавця' : 'продавців'}{importedCount > 0 && <span id="importedSubtitle" hidden> + {importedCount} імпортних</span>} • {relativeTime(lastChecked)}</p>
+    <div class="material-pills" role="group" aria-label="Фільтр за матеріалом">
+      <button type="button" class="material-pill" data-material="all" aria-pressed="true">Усі</button>
+      {quickMaterials.map(m => <button type="button" class="material-pill" data-material={m.material} aria-pressed="false">{m.material}</button>)}
+    </div>
   </header>
 
   <div class="catalog-layout" id="catalogLayout">
@@ -258,7 +266,10 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     <div class="catalog-main">
 
   <div class="results-bar">
-    <div class="results-summary" id="resultsSummary" role="status"></div>
+    <div class="results-info">
+      <span class="results-summary" id="resultsSummary" role="status"></span>
+      <a class="results-overview" id="materialOverview" href="/prices/">Ціни за матеріалами →</a>
+    </div>
     <div class="view-toggle" role="group" aria-label="Режим перегляду">
       <button type="button" class="view-btn active" data-view="grid" aria-pressed="true">
         <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><rect x="0" y="0" width="7" height="7" rx="1"/><rect x="9" y="0" width="7" height="7" rx="1"/><rect x="0" y="9" width="7" height="7" rx="1"/><rect x="9" y="9" width="7" height="7" rx="1"/></svg>
@@ -403,25 +414,47 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   </button>
 
   <script id="store-names-data" type="application/json" set:html={JSON.stringify(STORE_NAMES)}></script>
+  <script id="material-overviews-data" type="application/json" set:html={JSON.stringify(materialOverviews)}></script>
 </Layout>
 
 <style>
-  .catalog-header {
-    margin-bottom: 24px;
-  }
-  .catalog-header h1 {
-    font-size: clamp(1.6rem, 4vw, 2.1rem);
-    letter-spacing: -0.02em;
-    line-height: 1.2;
-    margin: 0 0 6px;
+  /* Quick material filters: the same state as #materialFilter in the sidebar.
+     On a phone they scroll sideways in one row instead of wrapping. */
+  .material-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .material-pill {
+    padding: 4px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 999px;
+    background: var(--color-bg-secondary);
     color: var(--color-text-primary);
+    font: inherit;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: border-color 0.15s, color 0.15s, background 0.15s;
   }
-  .catalog-header .subtitle {
-    margin: 0;
-    color: var(--color-text-secondary);
-    font-size: 0.95rem;
+  .material-pill:hover:not(:disabled, [aria-pressed="true"]) { border-color: var(--color-accent); color: var(--color-accent-text); }
+  .material-pill[aria-pressed="true"] {
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 600;
   }
-  .material-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+  .material-pill:disabled { opacity: 0.45; cursor: default; }
+  .material-pill:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  @media (max-width: 640px) {
+    .material-pills {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      /* Room for the focus ring, which overflow would clip. */
+      padding: 3px;
+      margin: 9px -3px 0;
+    }
+    .material-pills::-webkit-scrollbar { display: none; }
+    .material-pill { flex: none; }
+  }
   .store-pill {
     display: inline-flex;
     align-items: center;
@@ -583,10 +616,17 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     gap: 12px;
     flex-wrap: wrap;
   }
-  .results-summary {
-    color: var(--color-text-secondary);
+  .results-info {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 16px;
     font-size: 0.9rem;
   }
+  .results-summary { color: var(--color-text-secondary); }
+  /* The way to the SEO page of the chosen material: quiet, under the filter. */
+  .results-overview { color: var(--color-text-secondary); text-decoration: none; }
+  .results-overview:hover { color: var(--color-accent-text); text-decoration: underline; text-underline-offset: 3px; }
   .view-toggle {
     display: inline-flex;
     border: 1px solid var(--color-border);
@@ -1049,6 +1089,11 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   let currentView: 'grid' | 'table' = (localStorage.getItem('catalogView') as 'grid' | 'table') || 'grid';
   let currentStore: string = 'all';
   const storeDisplayNames: Record<string, string> = JSON.parse(document.getElementById('store-names-data')?.textContent ?? '{}');
+  // Material pills above the grid and the overview link under them.
+  const materialPills = document.querySelectorAll<HTMLButtonElement>('.material-pill');
+  const materialOverview = document.getElementById('materialOverview') as HTMLAnchorElement;
+  const materialOverviews: Record<string, { href: string; from: string | null }> =
+    JSON.parse(document.getElementById('material-overviews-data')?.textContent ?? '{}');
 
   // The sort the cards are currently in; the server renders them in the
   // default one, so nothing moves until the user picks another.
@@ -1084,6 +1129,33 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     currentStore = params.get('store')!;
     syncStorePill();
   }
+
+  // The pills are another view of #materialFilter: the select stays the
+  // single source of truth, the pills and the link only mirror it.
+  function syncMaterialPills(counts: Map<string, number>) {
+    const mat = materialF.value;
+    materialPills.forEach(pill => {
+      const value = pill.dataset.material!;
+      const pressed = value === mat;
+      pill.setAttribute('aria-pressed', String(pressed));
+      // Like the select options: a material that would give nothing is greyed out.
+      pill.disabled = value !== 'all' && !pressed && !counts.get(value);
+    });
+    const overview = mat === 'all' ? null : materialOverviews[mat];
+    if (overview) {
+      materialOverview.href = overview.href;
+      materialOverview.textContent = `Огляд цін на ${mat}${overview.from ? ` — від ${overview.from}/кг` : ''} →`;
+    } else {
+      materialOverview.href = '/prices/';
+      materialOverview.textContent = 'Ціни за матеріалами →';
+    }
+  }
+  materialPills.forEach(pill => pill.addEventListener('click', () => {
+    const value = pill.dataset.material!;
+    // Pressing the active pill again clears the filter.
+    materialF.value = value === materialF.value ? 'all' : value;
+    apply();
+  }));
 
   function syncStorePill() {
     if (currentStore === 'all') {
@@ -1323,6 +1395,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
       }
     }
     setCounts(materialF, byMaterial, materialTotal);
+    syncMaterialPills(byMaterial);
     setCounts(brandF, byBrand, brandTotal);
   }
 
@@ -1395,7 +1468,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   const drawerMode = window.matchMedia('(max-width: 1023px)');
   const behindDrawer = [
     document.querySelector<HTMLElement>('.site-header'),
-    document.querySelector<HTMLElement>('.catalog-header'),
+    document.getElementById('catalogHeader'),
     document.querySelector<HTMLElement>('.catalog-main'),
     document.querySelector<HTMLElement>('footer'),
     fab,
