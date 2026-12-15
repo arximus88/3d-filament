@@ -64,28 +64,6 @@
     "description": "Український виробник філаменту з Вишгорода: PLA, PETG та ABS."
   },
   {
-    "id": "petg-3dbro",
-    "name": "PETG.com.ua — 3D Bro",
-    "type": "manufacturer",
-    "city": "Київ",
-    "url": "https://petg.com.ua",
-    "materials": ["PETG"],
-    "phone": "+38 098 488-82-00",
-    "socials": { "telegram": "https://telegram.me/petg3dbro", "instagram": "https://www.instagram.com/3dbro.com.ua/" },
-    "description": "Спеціалізація на PETG філаменті. Виробничий сайт компанії 3D Bro."
-  },
-  {
-    "id": "3d-bro",
-    "name": "3D Bro",
-    "type": "shop",
-    "city": "Київ",
-    "url": "https://www.3d-bro.com.ua/",
-    "materials": ["PETG"],
-    "phone": "+38 098 488-82-00",
-    "socials": { "telegram": "https://telegram.me/petg3dbro", "instagram": "https://www.instagram.com/3dbro.com.ua/" },
-    "description": "Магазин компанії 3D Bro. Філамент PETG з власного виробництва. Роблять 3D друк доступним для всіх!"
-  },
-  {
     "id": "pochatok-filament",
     "name": "Pochatok Filament",
     "type": "manufacturer",
@@ -94,7 +72,7 @@
     "materials": ["PLA", "PETG"],
     "phone": "+380 50 164-43-58, +380 98 908-35-83",
     "socials": { "telegram": "https://t.me/pochatokfilament" },
-    "description": "64 кольори PLA пластику. Виробництво з 2019 року."
+    "description": "70+ кольорів PLA пластику. Виробництво з 2019 року."
   },
   {
     "id": "fainyi-3d",
@@ -114,7 +92,7 @@
     "url": "https://all3dp.ua/filament",
     "materials": ["PLA", "PETG", "ABS", "TPU", "Nylon", "Carbon"],
     "phone": "+380 67 621-39-99",
-    "description": "50+ кольорів, виробництво в Харкові."
+    "description": "Магазин 3D-друку в Харкові: філамент і принтери Creality, Anycubic."
   },
   {
     "id": "polydream",
@@ -133,10 +111,10 @@
     "type": "manufacturer",
     "city": "Київ",
     "url": "https://filament.kiev.ua/products/edge-filaments",
-    "materials": ["PLA", "PETG", "ABS", "TPU"],
+    "materials": ["PETG"],
     "phone": "+38 099 263-62-23",
     "socials": { "telegram": "https://t.me/edge_filaments_Lesia", "instagram": "https://instagram.com/edgefilaments" },
-    "description": "B2B поставки по Україні."
+    "description": "Виробник PETG філаменту. B2B поставки по Україні."
   },
   {
     "id": "3d4u",
