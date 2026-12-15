@@ -15,6 +15,10 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
 
 <Layout title="Сторінку не знайдено — 3D Філамент UA" description="Такої сторінки в каталозі філаменту немає." noindex>
   <article class="nf">
+    <header class="page-header">
+      <h1>Сторінка відклеїлась від столу</h1>
+      <p id="materialHint" class="page-lead" hidden></p>
+    </header>
     <figure class="nf-stage" aria-hidden="true">
       <div class="nf-hud">
         <span class="nf-status">
@@ -130,13 +134,8 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
       </svg>
     </figure>
 
-    <div class="nf-copy">
-      <h1>Сторінка відклеїлась від столу</h1>
-      <p id="materialHint" class="nf-hint" hidden></p>
-
-      <div class="nf-actions">
-        <a class="nf-btn nf-btn-primary" href="/">До каталогу філаменту →</a>
-      </div>
+    <div class="nf-actions">
+      <a class="nf-btn nf-btn-primary" href="/">До каталогу філаменту →</a>
     </div>
   </article>
 </Layout>
@@ -158,7 +157,7 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
 <style>
   .nf {
     max-width: 760px;
-    margin: 4px auto 48px;
+    margin-bottom: 48px;
   }
 
   .nf-stage {
@@ -206,27 +205,8 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
     height: auto;
   }
 
-  .nf-copy {
-    margin-bottom: 32px;
-    text-align: center;
-  }
-
-  .nf-copy h1 {
-    font-size: clamp(1.65rem, 4.2vw, 2.25rem);
-    letter-spacing: -0.02em;
-    line-height: 1.18;
-    margin-bottom: 20px;
-    color: var(--color-text-primary);
-  }
-
-  .nf-hint {
-    margin: -8px 0 20px;
-    color: var(--color-text-secondary);
-    font-size: 0.95rem;
-  }
-
   /* The link is created by the script, so it has no scope attribute. */
-  .nf-hint :global(a) {
+  #materialHint :global(a) {
     color: var(--color-info);
     font-weight: 600;
     text-decoration: underline;
@@ -238,7 +218,6 @@ const materialNames = Object.fromEntries(materialSummaries.map(m => [m.slug, m.m
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: center;
     gap: 12px;
   }
 

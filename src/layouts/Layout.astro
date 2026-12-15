@@ -79,7 +79,7 @@ const { title, description, canonicalURL, noindex } = Astro.props;
         border-bottom: 1px solid var(--color-border);
       }
       .site-header-inner {
-        max-width: 1400px;
+        max-width: var(--page-wide);
         margin: 0 auto;
         height: 100%;
         display: flex;
@@ -212,19 +212,17 @@ const { title, description, canonicalURL, noindex } = Astro.props;
       .footer-nav a:hover, .footer-nav button:hover { color: var(--color-accent-text); }
       .footer-nav button { padding: 0; border: 0; background: none; font: inherit; cursor: pointer; }
 
-      /* Inner pages share one system.
-         Widths: --page-read for pages of text and tables (materials,
-         colours, comparisons, prices, a seller, about), --page-narrow for
-         the form, --page-wide (the whole container) for grids of cards
-         (catalog, shops). */
+      /* One frame for every page: the content's left edge is the logo's
+         (.site-header-inner and .container share --page-wide and padding).
+         Nothing is centred inside it. Running text stops at --measure;
+         tables and stat tiles fill the frame, like the catalog grid. */
       :root {
-        --page-narrow: 560px;
-        --page-read: 920px;
         --page-wide: 1400px;
+        --measure: 72ch;
       }
-      .page-narrow { max-width: var(--page-narrow); margin: 0 auto; }
 
-      /* Page header: breadcrumbs, H1, a meta line or a lead (PageHeader.astro). */
+      /* Page header: breadcrumbs, H1, a meta line or a lead (PageHeader.astro;
+         the catalog uses the same classes without breadcrumbs). */
       .page-header { margin-bottom: 24px; }
       .page-header h1 {
         font-size: clamp(1.6rem, 4vw, 2.1rem);
@@ -235,15 +233,20 @@ const { title, description, canonicalURL, noindex } = Astro.props;
       }
       .crumbs { font-size: 0.85rem; color: var(--color-text-secondary); margin-bottom: 10px; }
       .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; }
+      /* Not .prose li: breadcrumbs sit at the same height on every page. */
+      .page-header .crumbs li { margin: 0; }
       .crumbs li + li::before { content: "/"; padding: 0 0.4em; }
-      .crumbs a {
-        color: var(--color-info);
+      /* Breadcrumbs read like the site navigation: underlined on hover only. */
+      .page-header .crumbs a { color: var(--color-text-secondary); text-decoration: none; }
+      .page-header .crumbs a:hover {
+        color: var(--color-text-primary);
         text-decoration: underline;
         text-decoration-thickness: 1px;
         text-underline-offset: 3px;
       }
+      .crumbs [aria-current="page"] { color: var(--color-text-primary); }
       .page-meta { color: var(--color-text-secondary); font-size: 0.9rem; }
-      .page-lead { color: var(--color-text-secondary); max-width: 720px; }
+      .page-lead { color: var(--color-text-secondary); max-width: var(--measure); }
       .page-lead a { color: var(--color-accent-text); }
       .page-header > p + p { margin-top: 6px; }
 
@@ -287,8 +290,8 @@ const { title, description, canonicalURL, noindex } = Astro.props;
       .table-wrap .offer { display: flex; align-items: center; gap: 12px; min-width: 240px; }
       .table-wrap .offer img { flex: none; border-radius: var(--radius-sm); background: #fff; object-fit: cover; }
 
-      /* Running text of the read-width pages. */
-      .prose { max-width: var(--page-read); margin: 0 auto; }
+      /* Pages of text and tables: left-aligned, text lines kept readable. */
+      .prose :is(p, ul, ol, h2, h3, .faq-item) { max-width: var(--measure); }
       .prose h2 { font-size: 1.3rem; letter-spacing: -0.01em; margin: 36px 0 12px; }
       .prose h3 { font-size: 1.02rem; margin-bottom: 4px; }
       .prose p, .prose ul { margin-bottom: 14px; }
@@ -297,13 +300,13 @@ const { title, description, canonicalURL, noindex } = Astro.props;
       .prose a { color: var(--color-info); text-decoration: none; }
       .prose a:hover { text-decoration: underline; }
       /* A link inside running text must not rely on colour alone. */
-      .prose :is(p, li, th, dd) a:not(.cta, .chips a, .btn) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+      .prose :is(p, li, th, dd) a:not(.cta, .chips a, .btn, .crumbs a) { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
       .prose .muted { color: var(--color-text-secondary); font-size: 0.9rem; }
       .prose .cta { font-weight: 600; color: var(--color-accent-text); }
       .prose .faq-item { margin-bottom: 18px; }
       .prose .chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
       .prose .chips li { margin: 0; }
-      .prose .chips a, .material-links a {
+      .prose .chips a {
         display: inline-block;
         padding: 4px 12px;
         border: 1px solid var(--color-border);
@@ -313,7 +316,7 @@ const { title, description, canonicalURL, noindex } = Astro.props;
         font-size: 0.88rem;
         text-decoration: none;
       }
-      .prose .chips a:hover, .material-links a:hover { border-color: var(--color-accent); color: var(--color-accent-text); text-decoration: none; }
+      .prose .chips a:hover { border-color: var(--color-accent); color: var(--color-accent-text); text-decoration: none; }
       @media (max-width: 640px) {
         .brand-name { display: none; }
         .primary-nav a { padding: 6px 10px; font-size: 0.9rem; }
