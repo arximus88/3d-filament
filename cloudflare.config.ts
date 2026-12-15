@@ -1,6 +1,7 @@
 // The site is one Cloudflare Worker: the prerendered pages are its static
 // assets, and the few on-demand routes (/api/report) run in the Worker.
-// Build and deploy: `bun run build && bunx cf deploy`.
+// Deploy: Workers Builds runs `bun run build` and `bunx cf deploy --prebuilt`
+// on every push to main (by hand: `bun run deploy`).
 //
 // Secrets are not in this file (the repo is public). Set them once with
 // `bunx cf deploy --secrets-file <file>`; for `astro dev`, put them in
@@ -27,6 +28,9 @@ export default defineConfig({
       TURNSTILE_SECRET: bindings.secret(),
       REPORT_TO: bindings.secret(),
     },
+    domains: ['filaments.borys.app'],
+    // One public address only: no duplicate copy of the site on workers.dev.
+    workersDev: false,
     observability: { enabled: true },
   },
 });
