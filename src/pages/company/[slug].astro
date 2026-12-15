@@ -39,7 +39,8 @@ type StockStatus = 'in' | 'out' | 'unknown';
 type CompanyStock = Partial<Record<string, StockStatus>> & { checkedAt?: string | null; _error?: string };
 const stockByCompany = (stockData.companies ?? {}) as Record<string, CompanyStock>;
 const stock = stockByCompany[company.id];
-const checkedAt = stock?.checkedAt ?? stockData.lastChecked ?? null;
+// Only shops we actually track get a check date; others have none to show.
+const checkedAt = stock && !stock._error ? stock.checkedAt ?? null : null;
 const materials = materialsOf(company, stock);
 
 // LocalBusiness structured data — only real data from companies.json, no hallucinations
