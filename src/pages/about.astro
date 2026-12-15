@@ -1,11 +1,12 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
-import { products, dataDate, lastChecked, trackedCompanies, companies, plural } from '../utils/catalog';
+import { uaProducts, allProducts, isImported, dataDate, lastChecked, allTrackedCompanies, companies, plural } from '../utils/catalog';
 
-const untracked = companies.length - trackedCompanies.length;
+const untracked = companies.length - allTrackedCompanies.length;
+const importedCount = allProducts.filter(isImported).length;
 const title = 'Про каталог: звідки дані про ціни на філамент';
-const description = `Як працює каталог філаменту: ціни й наявність щодня збираються з сайтів ${trackedCompanies.length} українських виробників і магазинів. Методика, джерела та обмеження.`;
+const description = `Як працює каталог філаменту: ціни й наявність щодня збираються з сайтів ${allTrackedCompanies.length} українських виробників і магазинів. Методика, джерела та обмеження.`;
 ---
 
 <Layout title={title} description={description}>
@@ -16,15 +17,20 @@ const description = `Як працює каталог філаменту: цін
       Він нічого не продає: кожен товар веде на сайт продавця. Мета — дати змогу за хвилину порівняти ціни
       й побачити, що справді є в наявності.
     </p>
+    <p>
+      Основа каталогу — філамент українських виробників: саме він показується на головній за замовчуванням
+      і бере участь у зведених цінах. За бажанням у фільтрах можна увімкнути закордонні бренди, які продаються
+      в українських магазинах, щоб порівняти їхню ціну й наявність із локальними.
+    </p>
 
     <section>
       <h2>Звідки дані</h2>
       <p>
         Ціни та наявність автоматично збираються з публічних сторінок інтернет-магазинів раз на добу.
-        Останнє оновлення — <time datetime={lastChecked}>{dataDate}</time>; зараз у каталозі {plural(products.length, 'товар', 'товари', 'товарів')}.
+        Останнє оновлення — <time datetime={lastChecked}>{dataDate}</time>; зараз у каталозі {plural(uaProducts.length, 'товар', 'товари', 'товарів')} українських брендів{importedCount > 0 && <> і ще {importedCount} імпортних</>}.
       </p>
       <ul>
-        {trackedCompanies.map(c => (
+        {allTrackedCompanies.map(c => (
           <li><a href={`/company/${c.id}/`}>{c.name}</a> — {c.city}, <a href={c.url} target="_blank" rel="noopener noreferrer">{new URL(c.url).hostname}</a></li>
         ))}
       </ul>

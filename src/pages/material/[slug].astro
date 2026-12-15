@@ -4,7 +4,7 @@ import OfferTable from '../../components/OfferTable.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import { MATERIAL_INFO } from '../../utils/materials';
 import {
-  products,
+  uaProducts,
   dataDate,
   lastChecked,
   materialSummaries,
@@ -26,7 +26,7 @@ interface Props {
 const { summary } = Astro.props;
 const { material, stats } = summary;
 const info = MATERIAL_INFO[material];
-const items = products.filter(p => p.material === material);
+const items = uaProducts.filter(p => p.material === material);
 
 const cheapest = stats?.offers.slice(0, 15) ?? [];
 const best = cheapest[0];

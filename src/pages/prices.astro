@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import {
-  products,
+  uaProducts,
   dataDate,
   lastChecked,
   materialSummaries,
@@ -11,14 +11,14 @@ import {
   plural,
   uah, comparisons, colorLandings } from '../utils/catalog';
 
-const inStockTotal = products.filter(p => p.inStock === true).length;
+const inStockTotal = uaProducts.filter(p => p.inStock === true).length;
 const priced = materialSummaries.filter(m => m.stats);
 
 // Per seller: catalog size and what PLA and PETG — the two materials nearly
 // everyone carries — cost there.
 const sellers = trackedCompanies
   .map(c => {
-    const items = products.filter(p => p.store === c.id);
+    const items = uaProducts.filter(p => p.store === c.id);
     return {
       ...c,
       total: items.length,
@@ -33,7 +33,7 @@ const pla = materialSummaries.find(m => m.material === 'PLA')?.stats;
 const petg = materialSummaries.find(m => m.material === 'PETG')?.stats;
 
 const title = 'Ціни на філамент для 3D-друку в Україні — зведення за матеріалами';
-const description = `Скільки коштує пластик для 3D-принтера: PLA${pla ? ` від ${uah(pla.min)}/кг` : ''}, PETG${petg ? ` від ${uah(petg.min)}/кг` : ''} та інші. ${products.length} товарів від ${trackedCompanies.length} українських продавців, оновлено ${dataDate}.`;
+const description = `Скільки коштує пластик для 3D-принтера: PLA${pla ? ` від ${uah(pla.min)}/кг` : ''}, PETG${petg ? ` від ${uah(petg.min)}/кг` : ''} та інші. ${uaProducts.length} товарів від ${trackedCompanies.length} українських продавців, оновлено ${dataDate}.`;
 ---
 
 <Layout title={title} description={description}>
@@ -43,7 +43,7 @@ const description = `Скільки коштує пластик для 3D-при
     </PageHeader>
 
     <p>
-      У каталозі {plural(products.length, 'товар', 'товари', 'товарів')} від {plural(trackedCompanies.length, 'українського продавця', 'українських продавців', 'українських продавців')},
+      У каталозі {plural(uaProducts.length, 'товар', 'товари', 'товарів')} від {plural(trackedCompanies.length, 'українського продавця', 'українських продавців', 'українських продавців')},
       з них {inStockTotal} зараз у наявності.
       {pla && <>PLA коштує від {uah(pla.min)} за кілограм (медіана {uah(pla.median)}/кг)</>}{pla && petg && ', '}
       {petg && <>PETG — від {uah(petg.min)} (медіана {uah(petg.median)}/кг)</>}.
