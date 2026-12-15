@@ -1,5 +1,6 @@
 ---
 import { materialsOf } from '../utils/catalog';
+import { operatorIcon, splitPhones } from '../utils/phone';
 
 interface Company {
   id: string;
@@ -60,18 +61,7 @@ const stockLabel: Record<StockStatus, string> = {
   unknown: '—',
 };
 
-function getOperatorIcon(phone: string): string {
-  const clean = phone.replace(/\D/g, '');
-  if (clean.length >= 10) {
-    const code = clean.slice(-10, -7);
-    if (['067','068','096','097','098'].includes(code)) return '#icon-kyivstar';
-    if (['050','066','095','099'].includes(code)) return '#icon-vodafone';
-    if (['063','073','093'].includes(code)) return '#icon-lifecell';
-  }
-  return '#icon-phone';
-}
-
-const phones = company.phone ? company.phone.split(',').map(p => p.trim()).filter(Boolean) : [];
+const phones = splitPhones(company.phone);
 ---
 
 <div class="card" data-type={company.type} data-city={company.city} data-materials={materials.join(',').toLowerCase()} data-stock={cardStock} data-products={productCount}>
@@ -99,7 +89,7 @@ const phones = company.phone ? company.phone.split(',').map(p => p.trim()).filte
       <div class="phones-container">
         {phones.map(phone => (
           <a href={`tel:${phone.replace(/\s/g, '')}`} class="phone-item" aria-label={`Телефон ${phone}`}>
-            <svg class="info-icon" aria-hidden="true"><use href={getOperatorIcon(phone)}></use></svg>
+            <svg class="info-icon" aria-hidden="true"><use href={operatorIcon(phone)}></use></svg>
             <span>{phone}</span>
           </a>
         ))}

@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import OfferTable from '../../components/OfferTable.astro';
+import PageHeader from '../../components/PageHeader.astro';
 import { MATERIAL_INFO } from '../../utils/materials';
 import {
   products,
@@ -41,7 +42,6 @@ const byBrand = stats
 const colors = colorLandings.filter(c => c.material === material);
 const versus = comparisons.filter(c => c.a === material || c.b === material);
 const catalogUrl = `/?material=${encodeURIComponent(material)}`;
-const pageUrl = new URL(`/material/${summary.slug}/`, Astro.site).href;
 
 // Question → answer pairs: shown on the page and mirrored as FAQPage data.
 // Every number comes from the current catalog snapshot.
@@ -75,15 +75,6 @@ const description = stats
   : `${material} пластик для 3D-друку: ${plural(summary.total, 'товар', 'товари', 'товарів')} від українських продавців. Наявність перевірено ${dataDate}.`;
 
 const jsonLd = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Каталог філаменту', item: Astro.site!.href },
-      { '@type': 'ListItem', position: 2, name: 'Ціни', item: new URL('/prices/', Astro.site).href },
-      { '@type': 'ListItem', position: 3, name: material, item: pageUrl },
-    ],
-  },
   ...(cheapest.length
     ? [{
         '@context': 'https://schema.org',
@@ -110,11 +101,12 @@ const jsonLd = [
   {jsonLd.map(data => <script type="application/ld+json" set:html={JSON.stringify(data)} />)}
 
   <article class="prose">
-    <nav class="crumbs" aria-label="Навігаційний ланцюжок">
-      <a href="/">Каталог</a> / <a href="/prices/">Ціни</a> / <span>{material}</span>
-    </nav>
-    <h1>{material} філамент: ціни та наявність в Україні</h1>
-    <p class="updated">Дані зібрано з сайтів продавців <time datetime={lastChecked}>{dataDate}</time>.</p>
+    <PageHeader
+      title={`${material} філамент: ціни та наявність в Україні`}
+      crumbs={[{ label: 'Ціни', href: '/prices/' }, { label: material, href: `/material/${summary.slug}/` }]}
+    >
+      <p class="page-meta">Дані зібрано з сайтів продавців <time datetime={lastChecked}>{dataDate}</time>.</p>
+    </PageHeader>
 
     {stats && (
       <dl class="stat-row">
@@ -142,7 +134,7 @@ const jsonLd = [
         <div class="table-wrap" tabindex="0" role="region" aria-label={`Ціни на ${material} за продавцями`}>
           <table>
             <thead>
-              <tr><th scope="col">Продавець</th><th scope="col" class="num">Пропозицій у наявності</th><th scope="col" class="num">Ціна від</th></tr>
+              <tr><th scope="col" class="grow">Продавець</th><th scope="col" class="num">Пропозицій у наявності</th><th scope="col" class="num">Ціна від</th></tr>
             </thead>
             <tbody>
               {byBrand.map(b => (
