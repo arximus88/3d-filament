@@ -1,6 +1,7 @@
 {
   "name": "3d-filament",
   "version": "1.0.0",
+  "type": "module",
   "private": true,
   "scripts": {
     "dev": "astro dev",
@@ -8,10 +9,15 @@
     "preview": "astro preview",
     "sync": "astro sync",
     "scrape": "bun scripts/scrape.mjs",
-    "test": "bun test"
+    "test": "bun test",
+    "deploy": "astro build && cf deploy --prebuilt"
   },
   "dependencies": {
+    "@astrojs/cloudflare": "15.0.0",
     "@astrojs/sitemap": "^3.7.5",
     "astro": "^7.4.12"
+  },
+  "devDependencies": {
+    "cf": "1.1.0"
   }
 }

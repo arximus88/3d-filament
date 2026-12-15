@@ -12,3 +12,8 @@ node_modules/
 dist/
 .astro/
 node_modules/
+
+# Cloudflare build output and local state
+.cloudflare/
+.dev.vars
+.secrets*
