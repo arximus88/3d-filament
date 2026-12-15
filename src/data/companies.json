@@ -6,7 +6,7 @@
     "city": "Київ",
     "url": "https://lbl-corp.com",
     "materials": ["PLA", "PETG"],
-    "phone": "+380 67 855-12-65, +380 50 123-45-67",
+    "phone": "+380 67 855-12-65, +380 95 211-04-53",
     "socials": { "telegram": "https://t.me/+70IUay2h4jNjYjcy", "instagram": "https://instagram.com/lbl___filament/" },
     "description": "Український виробник філаменту з 2016 року. Висока якість, опт та роздріб."
   },
@@ -25,7 +25,7 @@
     "id": "u3df",
     "name": "U3DF",
     "type": "manufacturer",
-    "city": "Київ",
+    "city": "Кропивницький",
     "url": "https://u3df.com.ua/ua/",
     "materials": ["PLA", "PETG", "ABS", "TPU"],
     "phone": "+38 063 710-09-28, +38 067 585-67-59",
@@ -38,7 +38,7 @@
     "city": "Харків",
     "url": "https://shop.plexiwire.com.ua",
     "materials": ["PLA", "PETG", "ABS", "TPU"],
-    "phone": "+380 99 232-65-60, +380 63 111-22-33",
+    "phone": "+380 67 458-98-03, +380 95 167-26-16",
     "socials": { "telegram": "https://t.me/plexiwire", "instagram": "https://instagram.com/plexiwire_ua" },
     "description": "Виробництво матеріалів для 3D друку в Харкові."
   },
@@ -49,7 +49,7 @@
     "city": "Київ",
     "url": "https://3dfilament.com.ua",
     "materials": ["PLA", "ABS", "PETG"],
-    "phone": "+38 073 050-32-09",
+    "phone": "+38 073 050-32-09, +38 096 055-32-09",
     "description": "Український виробник філаменту."
   },
   {
@@ -57,11 +57,11 @@
     "name": "3DPlast",
     "type": "manufacturer",
     "city": "Вишгород",
-    "url": "https://3dplast.biz",
-    "materials": ["ABS", "HIPS"],
-    "phone": "+380 67 936-68-99",
-    "socials": { "telegram": "https://t.me/the3dplast" },
-    "description": "Спеціалізація на технічних пластиках ABS та HIPS."
+    "url": "https://3dplast.ua",
+    "materials": ["PLA", "PETG", "ABS"],
+    "phone": "+380 67 936-68-99, +380 99 438-89-96",
+    "socials": { "telegram": "https://t.me/the3dplast", "instagram": "https://www.instagram.com/3dplastua/" },
+    "description": "Український виробник філаменту з Вишгорода: PLA, PETG та ABS."
   },
   {
     "id": "petg-3dbro",
@@ -93,6 +93,7 @@
     "url": "https://pochatok-filament.com/ua/",
     "materials": ["PLA", "PETG"],
     "phone": "+380 50 164-43-58, +380 98 908-35-83",
+    "socials": { "telegram": "https://t.me/pochatokfilament" },
     "description": "64 кольори PLA пластику. Виробництво з 2019 року."
   },
   {
@@ -112,17 +113,17 @@
     "city": "Харків",
     "url": "https://all3dp.ua/filament",
     "materials": ["PLA", "PETG", "ABS", "TPU", "Nylon", "Carbon"],
-    "phone": "+38 073 542-64-14",
-    "description": "50+ кольорів, виробництво в Харкові. Також на pla.in.ua"
+    "phone": "+380 67 621-39-99",
+    "description": "50+ кольорів, виробництво в Харкові."
   },
   {
     "id": "polydream",
     "name": "Polydream Filaments",
     "type": "manufacturer",
     "city": "Івано-Франківськ",
-    "url": "https://polydream.com.ua",
+    "url": "https://polydreamshop.co.ua",
     "materials": ["ABS", "PLA", "PETG"],
-    "phone": "+38 95 479 11 44",
+    "phone": "+380 95 479-11-44, +380 75 236-16-67",
     "socials": { "telegram": "https://t.me/polydream_filament", "instagram": "https://www.instagram.com/polydream.filament" },
     "description": "Оптові знижки, доставка від виробника."
   },
@@ -134,7 +135,7 @@
     "url": "https://filament.kiev.ua/products/edge-filaments",
     "materials": ["PLA", "PETG", "ABS", "TPU"],
     "phone": "+38 099 263-62-23",
-    "socials": { "telegram": "https://t.me/edge_filaments_Lesia" },
+    "socials": { "telegram": "https://t.me/edge_filaments_Lesia", "instagram": "https://instagram.com/edgefilaments" },
     "description": "B2B поставки по Україні."
   },
   {
@@ -167,7 +168,7 @@
     "url": "https://3ddevice.com.ua",
     "materials": ["PETG", "PLA", "ABS"],
     "phone": "+380 50 372-12-21",
-    "socials": { "telegram": "https://t.me/ThreeDDevice" },
+    "socials": { "telegram": "https://t.me/ThreeDDevice", "instagram": "https://www.instagram.com/3ddevice/" },
     "description": "Продаж філаменту та 3D принтерів."
   },
   {
@@ -188,7 +189,7 @@
     "city": "Київ",
     "url": "https://techfil.com.ua",
     "materials": ["PLA", "PETG", "ABS"],
-    "phone": "+380 93 456-78-90",
+    "phone": "+380 75 595-60-19",
     "socials": { "telegram": "https://telegram.me/+380981514059" },
     "description": "FDM-орієнтований ресурс з продажем і оглядами."
   },
@@ -196,7 +197,7 @@
     "id": "ua3d",
     "name": "UA3D",
     "type": "shop",
-    "city": "Київ",
+    "city": "Дніпро",
     "url": "https://ua3d.com.ua/",
     "materials": ["PLA", "PETG", "ABS"],
     "phone": "+380 50 648-37-17",
