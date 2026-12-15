@@ -23,7 +23,7 @@ const reasons = [
 >
   <script slot="head" src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
-  <div class="page-narrow">
+  <div class="report">
     <PageHeader title="Виправити дані" crumbs={[{ label: 'Виправити дані', href: '/report/' }]}>
       <p class="page-lead">Помітили неточність або хочете додати свій магазин? Напишіть, я перевірю й виправлю.</p>
     </PageHeader>
@@ -63,6 +63,8 @@ const reasons = [
 </Layout>
 
 <style>
+  /* A form reads best narrow; it starts at the frame's left edge like every page. */
+  .report { max-width: 560px; }
   form { display: flex; flex-direction: column; }
   label { font-size: 0.9rem; font-weight: 600; margin: 16px 0 6px; }
   label:first-child { margin-top: 0; }
