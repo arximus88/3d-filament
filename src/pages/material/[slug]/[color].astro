@@ -8,44 +8,68 @@ import {
   plural,
   uah,
   productSchema,
-  colorLandings,
+  colorPages,
   colorHeading,
-  type ColorLanding,
+  colorPath,
+  otherColors,
+  sameColorElsewhere,
+  storeName,
+  type ColorPage,
 } from '../../../utils/catalog';
 
+// Сторінки, що пройшли поріг, плюс ті, що колись були опубліковані
+// (src/data/landings.json) і досі мають хоч один товар.
 export function getStaticPaths() {
-  return colorLandings.map(landing => ({
+  return colorPages.map(landing => ({
     params: { slug: landing.materialSlug, color: landing.slug },
     props: { landing },
   }));
 }
 
 interface Props {
-  landing: ColorLanding;
+  landing: ColorPage;
 }
 const { landing } = Astro.props;
-const { material, color, stats } = landing;
+const { material, color, stats, belowThreshold } = landing;
 const heading = colorHeading(material, color);
-const best = stats.offers[0];
+const best = stats?.offers[0];
 // The heading mid-sentence: lower-case, but the material keeps its capitals.
 const inline = heading.toLowerCase().replace(material.toLowerCase(), material);
 const kg = (n: number) => `${String(n).replace('.', ',')} кг`;
-const offersWord = plural(stats.offers.length, 'пропозиція', 'пропозиції', 'пропозицій');
-const sellersWord = plural(stats.brands.length, 'продавця', 'продавців', 'продавців');
+const offers = stats?.offers ?? [];
+const offersWord = plural(offers.length, 'пропозиція', 'пропозиції', 'пропозицій');
+const sellersWord = plural(stats?.brands.length ?? 0, 'продавця', 'продавців', 'продавців');
+// Усі, хто має цей колір у каталозі, навіть без наявності.
+const allBrands = [...new Set(landing.products.map(p => p.brand))].sort((a, b) => a.localeCompare(b, 'uk'));
 
-const byBrand = [...Map.groupBy(stats.offers, o => o.brand)]
+const byBrand = [...Map.groupBy(offers, o => o.brand)]
   .map(([brand, offers]) => ({ brand, count: offers.length, from: offers[0].pricePerKg }))
   .sort((a, b) => a.from - b.from);
-const siblings = colorLandings.filter(c => c.material === material && c.color !== color);
-const sameColor = colorLandings.filter(c => c.color === color && c.material !== material);
+// Блок А: інші кольори цього матеріалу; блок Б: цей колір в інших матеріалах.
+const siblings = otherColors(landing);
+const sameColor = sameColorElsewhere(landing);
+const capitalized = `${color[0].toUpperCase()}${color.slice(1)}`;
 
 const materialUrl = `/material/${landing.materialSlug}/`;
-const catalogUrl = `/?material=${encodeURIComponent(material)}&color=${encodeURIComponent(color)}`;
+const catalogUrl = `/?material=${encodeURIComponent(material)}&color=${encodeURIComponent(color)}${stats ? '' : '&instock=0'}`;
 
-const title = `${heading}: ціни від ${uah(stats.min)}/кг в Україні`;
-const description = `${heading} 1,75 мм: ${offersWord} в наявності від ${sellersWord}, ${uah(stats.min)}–${uah(stats.max)} за кг. Ціни оновлено ${dataDate}.`;
+// Товари без наявності (або дрібні котушки) — лише на сторінках нижче порогу.
+const offerUrls = new Set(offers.map(o => o.url));
+const unavailable = belowThreshold ? landing.products.filter(p => !offerUrls.has(p.url)) : [];
+// Що порадити, коли наявності мало: те, що зараз є, з блоків А і Б.
+const alternatives = [
+  ...siblings.filter(c => c.stats).slice(0, 4).map(c => ({ href: colorPath(c.materialSlug, c.slug), label: `${material} · ${c.color}` })),
+  ...sameColor.filter(c => c.inStock > 0).slice(0, 4).map(c => ({ href: c.href, label: `${c.material} · ${color}` })),
+];
 
-const faq = [
+const title = stats
+  ? `${heading}: ціни від ${uah(stats.min)}/кг в Україні`
+  : `${heading}: наявність і ціни в Україні`;
+const description = stats
+  ? `${heading} 1,75 мм: ${offersWord} в наявності від ${sellersWord}, ${uah(stats.min)}–${uah(stats.max)} за кг. Ціни оновлено ${dataDate}.`
+  : `${heading} 1,75 мм: зараз немає в наявності в українських продавців. У каталозі — ${plural(landing.products.length, 'товар', 'товари', 'товарів')} від ${plural(allBrands.length, 'продавця', 'продавців', 'продавців')}. Наявність перевірено ${dataDate}.`;
+
+const faq = stats && best ? [
   {
     q: `Скільки коштує ${inline}?`,
     a: `Станом на ${dataDate} — від ${uah(stats.min)} до ${uah(stats.max)} за кілограм, медіанна ціна ${uah(stats.median)}/кг. Це ${offersWord} котушок від 0,5 кг у ${sellersWord}.`,
@@ -58,16 +82,28 @@ const faq = [
     q: `Хто продає ${inline}?`,
     a: `У наявності він є у ${sellersWord}: ${stats.brands.join(', ')}.`,
   },
+] : [
+  {
+    q: `Чи є ${inline} в наявності?`,
+    a: `Станом на ${dataDate} котушок від 0,5 кг у наявності немає, тому актуальної ціни за кілограм теж немає. Ми перевіряємо наявність щодня; щойно товар з’явиться, він буде на цій сторінці.`,
+  },
+  {
+    q: `Хто продає ${inline}?`,
+    a: `У каталозі він є у ${plural(allBrands.length, 'продавця', 'продавців', 'продавців')}: ${allBrands.join(', ')}.`,
+  },
 ];
 
+// Структуровані дані — лише про те, що видно на сторінці: без пропозицій, яких немає.
 const jsonLd = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'ItemList',
-    name: heading,
-    numberOfItems: stats.offers.length,
-    itemListElement: stats.offers.map((o, i) => ({ '@type': 'ListItem', position: i + 1, item: productSchema(o) })),
-  },
+  ...(stats
+    ? [{
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: heading,
+        numberOfItems: stats.offers.length,
+        itemListElement: stats.offers.map((o, i) => ({ '@type': 'ListItem', position: i + 1, item: productSchema(o) })),
+      }]
+    : []),
   {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -92,24 +128,77 @@ const jsonLd = [
       <p class="page-meta">Дані зібрано з сайтів продавців <time datetime={lastChecked}>{dataDate}</time>.</p>
     </PageHeader>
 
-    <dl class="stat-row">
-      <div><dt>Найнижча ціна</dt><dd>{uah(stats.min)}/кг</dd></div>
-      <div><dt>Медіанна ціна</dt><dd>{uah(stats.median)}/кг</dd></div>
-      <div><dt>У наявності</dt><dd>{stats.offers.length}</dd></div>
-      <div><dt>Продавців</dt><dd>{stats.brands.length}</dd></div>
-    </dl>
+    {stats ? (
+      <dl class="stat-row">
+        <div><dt>Найнижча ціна</dt><dd>{uah(stats.min)}/кг</dd></div>
+        <div><dt>Медіанна ціна</dt><dd>{uah(stats.median)}/кг</dd></div>
+        <div><dt>У наявності</dt><dd>{stats.offers.length}</dd></div>
+        <div><dt>Продавців</dt><dd>{stats.brands.length}</dd></div>
+      </dl>
+    ) : (
+      <dl class="stat-row">
+        <div><dt>Найнижча ціна</dt><dd>—</dd></div>
+        <div><dt>Медіанна ціна</dt><dd>—</dd></div>
+        <div><dt>У наявності</dt><dd>немає</dd></div>
+        <div><dt>Продавців у каталозі</dt><dd>{allBrands.length}</dd></div>
+      </dl>
+    )}
 
-    <p>
-      Усі котушки {material} кольору «{color}» від 0,5 кг, які зараз є в наявності в українських продавців,
-      відсортовані за ціною за кілограм. Діаметр нитки — 1,75 мм, якщо в назві не вказано інше.
-    </p>
+    {belowThreshold && (
+      <section class="stock-note" aria-labelledby="stock-note">
+        <h2 id="stock-note">{stats ? 'Зараз у наявності мало' : 'Зараз немає в наявності'}</h2>
+        <p>
+          {stats
+            ? `Зараз у наявності лише ${offersWord} від ${sellersWord}, тому ціни нижче — з цієї невеликої вибірки.${unavailable.length ? ' Товари без наявності — окремою таблицею.' : ''}`
+            : `Жодної котушки ${material} кольору «${color}» від 0,5 кг зараз немає в наявності в українських продавців. Нижче — товари з каталогу, які варто перевірити пізніше.`}
+          {alternatives.length > 0 ? ' Схожі варіанти, які є зараз:' : ''}
+        </p>
+        <ul class="chips">
+          {alternatives.map(a => <li><a href={a.href}>{a.label}</a></li>)}
+          <li><a href={materialUrl}>усі ціни на {material}</a></li>
+        </ul>
+      </section>
+    )}
+
+    {stats && (
+      <p>
+        Усі котушки {material} кольору «{color}» від 0,5 кг, які зараз є в наявності в українських продавців,
+        відсортовані за ціною за кілограм. Діаметр нитки — 1,75 мм, якщо в назві не вказано інше.
+      </p>
+    )}
     <p><a class="cta" href={catalogUrl}>Відкрити в каталозі з фільтрами →</a></p>
 
-    <section>
-      <h2>Пропозиції в наявності</h2>
-      <OfferTable offers={stats.offers} label={`${heading}: пропозиції в наявності`} />
-    </section>
+    {stats && (
+      <section>
+        <h2>Пропозиції в наявності</h2>
+        <OfferTable offers={stats.offers} label={`${heading}: пропозиції в наявності`} />
+      </section>
+    )}
 
+    {unavailable.length > 0 && (
+      <section>
+        <h2>Немає в наявності</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-label={`${heading}: немає в наявності`}>
+          <table>
+            <thead>
+              <tr><th scope="col" class="grow">Товар</th><th scope="col">Продавець</th><th scope="col" class="num">Котушка</th><th scope="col">Статус</th></tr>
+            </thead>
+            <tbody>
+              {unavailable.map(p => (
+                <tr>
+                  <td><a href={p.url} target="_blank" rel="noopener noreferrer">{p.name ?? `${p.material} ${p.color ?? ''}`}</a></td>
+                  <td>{storeName(p.store)}</td>
+                  <td class="num">{p.weightKg ? kg(p.weightKg) : '—'}</td>
+                  <td>{p.inStock === true ? 'є, але котушка менша за 0,5 кг' : 'немає в наявності'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    {byBrand.length > 0 && (
     <section>
       <h2>Ціни за продавцями</h2>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Ціни за продавцями">
@@ -129,6 +218,7 @@ const jsonLd = [
         </table>
       </div>
     </section>
+    )}
 
     <section>
       <h2>Часті запитання</h2>
@@ -140,21 +230,19 @@ const jsonLd = [
       ))}
     </section>
 
-    {siblings.length > 0 && (
-      <section>
-        <h2>Інші кольори {material}</h2>
-        <ul class="chips">
-          {siblings.map(c => <li><a href={`/material/${c.materialSlug}/${c.slug}/`}>{c.color}</a></li>)}
-          <li><a href={materialUrl}>усі ціни на {material}</a></li>
-        </ul>
-      </section>
-    )}
+    <section>
+      <h2>Інші кольори {material}</h2>
+      <ul class="chips">
+        {siblings.map(c => <li><a href={colorPath(c.materialSlug, c.slug)}>{c.color}</a></li>)}
+        <li><a href={materialUrl}>усі ціни на {material}</a></li>
+      </ul>
+    </section>
 
     {sameColor.length > 0 && (
       <section>
-        <h2>Цей колір в інших матеріалах</h2>
+        <h2>{capitalized} в інших матеріалах</h2>
         <ul class="chips">
-          {sameColor.map(c => <li><a href={`/material/${c.materialSlug}/${c.slug}/`}>{c.material} · {c.color}</a></li>)}
+          {sameColor.map(c => <li><a href={c.href}>{c.material}</a></li>)}
         </ul>
       </section>
     )}

@@ -3,14 +3,15 @@ import Layout from '../../layouts/Layout.astro';
 import OfferTable from '../../components/OfferTable.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import { MATERIAL_INFO } from '../../utils/materials';
-import { dataDate, lastChecked, plural, uah, comparisons } from '../../utils/catalog';
+import { dataDate, lastChecked, plural, uah, comparisonPages, type ComparisonPage } from '../../utils/catalog';
 
+// Порівняння, обидва матеріали якого мають сторінку (зокрема збережену з реєстру).
 export function getStaticPaths() {
-  return comparisons.map(comparison => ({ params: { pair: comparison.slug }, props: { comparison } }));
+  return comparisonPages.map(comparison => ({ params: { pair: comparison.slug }, props: { comparison } }));
 }
 
 interface Props {
-  comparison: (typeof comparisons)[number];
+  comparison: ComparisonPage;
 }
 const { comparison } = Astro.props;
 const { a, b, verdict, left, right } = comparison;
@@ -131,7 +132,7 @@ const jsonLd = [
     <section>
       <h2>Інші порівняння</h2>
       <ul class="chips">
-        {comparisons.filter(c => c.slug !== comparison.slug).map(c => (
+        {comparisonPages.filter(c => c.slug !== comparison.slug).map(c => (
           <li><a href={`/compare/${c.slug}/`}>{c.a} чи {c.b}</a></li>
         ))}
       </ul>

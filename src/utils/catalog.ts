@@ -10,6 +10,7 @@
 
 import productsData from '../data/products.json';
 import companiesData from '../data/companies.json';
+import landingsData from '../data/landings.json';
 
 export interface Product {
   store: string;
@@ -161,18 +162,28 @@ export interface MaterialSummary {
 // Materials with too few products don't get a page of their own.
 const MIN_PRODUCTS_FOR_PAGE = 5;
 
-/** Every material that gets its own page, most products first. */
-export const materialSummaries: MaterialSummary[] = [...Map.groupBy(uaProducts, p => p.material)]
-  .filter(([, items]) => items.length >= MIN_PRODUCTS_FOR_PAGE)
-  .map(([material, items]) => ({
+/** Зведення по матеріалу з усіх його товарів. */
+function summarize(material: string, items: Product[]): MaterialSummary {
+  return {
     material,
     slug: materialSlug(material),
     total: items.length,
     inStock: items.filter(p => p.inStock === true).length,
     brands: [...new Set(items.map(p => p.brand))].sort((a, b) => a.localeCompare(b, 'uk')),
     stats: priceStats(items),
-  }))
-  .sort((a, b) => b.total - a.total);
+  };
+}
+
+/** Матеріали, що проходять поріг для власної сторінки; найбільше товарів — першими. */
+function qualifyingMaterials(products: Product[]): MaterialSummary[] {
+  return [...Map.groupBy(products, p => p.material)]
+    .filter(([, items]) => items.length >= MIN_PRODUCTS_FOR_PAGE)
+    .map(([material, items]) => summarize(material, items))
+    .sort((a, b) => b.total - a.total);
+}
+
+/** Every material that gets its own page, most products first. */
+export const materialSummaries: MaterialSummary[] = qualifyingMaterials(uaProducts);
 
 /** What a product photo shows, in words: brand, material, colour, spool size. */
 export function imageAlt(p: { brand: string; material: string; color: string | null; weightKg: number | null }) {
@@ -237,16 +248,21 @@ export interface ColorLanding {
   stats: PriceStats;
 }
 
-export const colorLandings: ColorLanding[] = materialSummaries.flatMap(m =>
-  [...Map.groupBy(m.stats?.offers ?? [], o => o.color)]
-    .flatMap(([color, offers]) => {
-      const stats = color ? priceStats(offers) : null;
-      return stats && stats.offers.length >= MIN_COLOR_OFFERS && stats.brands.length >= MIN_COLOR_SELLERS
-        ? [{ material: m.material, materialSlug: m.slug, color: color!, slug: colorSlug(color!), stats }]
-        : [];
-    })
-    .sort((a, b) => b.stats.offers.length - a.stats.offers.length),
-);
+/** Кольори, що проходять поріг (MIN_COLOR_OFFERS котушок від MIN_COLOR_SELLERS продавців). */
+function qualifyingColors(summaries: MaterialSummary[]): ColorLanding[] {
+  return summaries.flatMap(m =>
+    [...Map.groupBy(m.stats?.offers ?? [], o => o.color)]
+      .flatMap(([color, offers]) => {
+        const stats = color ? priceStats(offers) : null;
+        return stats && stats.offers.length >= MIN_COLOR_OFFERS && stats.brands.length >= MIN_COLOR_SELLERS
+          ? [{ material: m.material, materialSlug: m.slug, color: color!, slug: colorSlug(color!), stats }]
+          : [];
+      })
+      .sort((a, b) => b.stats.offers.length - a.stats.offers.length),
+  );
+}
+
+export const colorLandings: ColorLanding[] = qualifyingColors(materialSummaries);
 
 // ── Material comparisons ────────────────────────────────────────────────
 /** Pairs people actually weigh against each other; each gets /compare/a-vs-b/. */
@@ -271,9 +287,222 @@ export const COMPARISONS: Array<{ a: string; b: string; verdict: string }> = [
   },
 ];
 export const comparisonSlug = (a: string, b: string) => `${materialSlug(a)}-vs-${materialSlug(b)}`;
+export interface Comparison {
+  a: string;
+  b: string;
+  verdict: string;
+  slug: string;
+  left: MaterialSummary;
+  right: MaterialSummary;
+}
+
+/** Порівняння, обидва матеріали яких є серед `pages`, тож кожне посилання веде на живу сторінку. */
+function comparisonsOf(pages: MaterialSummary[]): Comparison[] {
+  return COMPARISONS.flatMap(c => {
+    const a = pages.find(m => m.material === c.a);
+    const b = pages.find(m => m.material === c.b);
+    return a && b ? [{ ...c, slug: comparisonSlug(c.a, c.b), left: a, right: b }] : [];
+  });
+}
+
 /** Comparisons where both materials have a page, so every link resolves. */
-export const comparisons = COMPARISONS.flatMap(c => {
-  const a = materialSummaries.find(m => m.material === c.a);
-  const b = materialSummaries.find(m => m.material === c.b);
-  return a && b ? [{ ...c, slug: comparisonSlug(c.a, c.b), left: a, right: b }] : [];
-});
+export const comparisons = comparisonsOf(materialSummaries);
+
+// ── Опубліковані сторінки не зникають ───────────────────────────────────
+// Пороги вище вирішують, коли сторінка з'являється. Щойно вона з'явилась,
+// її шлях потрапляє в src/data/landings.json (scripts/update-landings.ts,
+// його запускає щоденний скрейп), і відтоді сторінка будується на кожному
+// деплої, навіть коли наявність падає нижче порогу: Google бачить чесне
+// «зараз немає в наявності» замість 404. Лише коли матеріал чи колір зник
+// у всіх продавців, шлях стає постійним редиректом (колір → сторінка
+// матеріалу, матеріал → /prices/).
+
+export const materialPath = (slug: string) => `/material/${slug}/`;
+export const colorPath = (material: string, color: string) => `/material/${material}/${color}/`;
+export const comparePath = (slug: string) => `/compare/${slug}/`;
+/** Куди веде зниклий матеріал. */
+const PRICES_PATH = '/prices/';
+
+/** Шляхи, що проходять поріг на цих даних: ними поповнюється реєстр. */
+export function qualifyingPaths(products: Product[]): string[] {
+  const materials = qualifyingMaterials(products);
+  return [
+    ...materials.map(m => materialPath(m.slug)),
+    ...qualifyingColors(materials).map(c => colorPath(c.materialSlug, c.slug)),
+    ...comparisonsOf(materials).map(c => comparePath(c.slug)),
+  ];
+}
+
+export type MaterialPage = MaterialSummary & {
+  /** Збережена лише тому, що колись була опублікована: зараз нижче порогу. */
+  belowThreshold: boolean;
+};
+
+export interface ColorPage {
+  material: string;
+  materialSlug: string;
+  color: string;
+  slug: string;
+  /** Котушки від 0,5 кг у наявності; null, коли їх немає. */
+  stats: PriceStats | null;
+  /** Усі товари українських брендів цього матеріалу й кольору, з наявністю чи без. */
+  products: Product[];
+  belowThreshold: boolean;
+}
+
+export type ComparisonPage = Comparison & { belowThreshold: boolean };
+
+export interface Redirect {
+  from: string;
+  to: string;
+}
+
+export interface Landings {
+  materials: MaterialPage[];
+  colors: ColorPage[];
+  comparisons: ComparisonPage[];
+  redirects: Redirect[];
+}
+
+/** Найчастіше значення (наприклад «чорний», а не «Чорний» для одного slug). */
+function mostCommon(values: string[]): string {
+  const counts = Map.groupBy(values, v => v);
+  return [...counts].sort((a, b) => b[1].length - a[1].length)[0][0];
+}
+
+const inStockCount = (page: { stats: PriceStats | null }) => page.stats?.offers.length ?? 0;
+/** Спочатку те, що в наявності (більше пропозицій — вище); стабільне сортування зберігає порядок рівних. */
+const byStock = <T extends { stats: PriceStats | null }>(pages: T[]) =>
+  [...pages].sort((a, b) => inStockCount(b) - inStockCount(a));
+
+/**
+ * Усі SEO-сторінки для збірки: ті, що проходять поріг сьогодні, плюс кожен
+ * шлях із `registry`, за яким є хоч один товар; і редиректи для шляхів
+ * реєстру, яких немає вже в жодного продавця.
+ */
+export function buildLandings(products: Product[], registry: string[]): Landings {
+  const qualifying = qualifyingMaterials(products);
+  const qualifyingColorList = qualifyingColors(qualifying);
+  const redirects: Redirect[] = [];
+
+  const registered = registry.map(path => path.split('/').filter(Boolean));
+  const registeredMaterials = registered.filter(p => p[0] === 'material' && p.length === 2).map(p => p[1]);
+  const registeredColors = registered.filter(p => p[0] === 'material' && p.length === 3).map(p => [p[1], p[2]]);
+  const registeredComparisons = registered.filter(p => p[0] === 'compare' && p.length === 2).map(p => p[1]);
+
+  // Матеріали: спершу ті, що проходять поріг (порядок як був), потім із реєстру.
+  const materials: MaterialPage[] = qualifying.map(m => ({ ...m, belowThreshold: false }));
+  const keepMaterial = (slug: string) => {
+    if (materials.some(m => m.slug === slug)) return true;
+    const items = products.filter(p => materialSlug(p.material) === slug);
+    if (items.length === 0) return false;
+    const name = mostCommon(items.map(p => p.material));
+    materials.push({ ...summarize(name, items.filter(p => p.material === name)), belowThreshold: true });
+    return true;
+  };
+  for (const slug of registeredMaterials) {
+    if (!keepMaterial(slug)) redirects.push({ from: materialPath(slug), to: PRICES_PATH });
+  }
+
+  // Кольори: спершу ті, що проходять поріг, потім із реєстру, якщо товари ще є.
+  const colors: ColorPage[] = qualifyingColorList.map(c => ({
+    ...c,
+    products: products.filter(p => p.material === c.material && p.color === c.color),
+    belowThreshold: false,
+  }));
+  for (const [mSlug, cSlug] of registeredColors) {
+    if (colors.some(c => c.materialSlug === mSlug && c.slug === cSlug)) continue;
+    const items = products.filter(p => materialSlug(p.material) === mSlug && p.color && colorSlug(p.color) === cSlug);
+    if (items.length === 0) {
+      // Сторінка матеріалу з товарами лишається, навіть якщо реєстр її пропустив.
+      const to = keepMaterial(mSlug) ? materialPath(mSlug) : PRICES_PATH;
+      redirects.push({ from: colorPath(mSlug, cSlug), to });
+      continue;
+    }
+    keepMaterial(mSlug);
+    const material = mostCommon(items.map(p => p.material));
+    const color = mostCommon(items.map(p => p.color!));
+    const own = items.filter(p => p.material === material && p.color === color);
+    colors.push({ material, materialSlug: mSlug, color, slug: cSlug, stats: priceStats(own), products: own, belowThreshold: true });
+  }
+
+  // Порівняння: кожне, де обидва матеріали мають сторінку; порівняння з
+  // реєстру, що втратило один бік, веде на сторінку того, що лишився.
+  const comparisonPages: ComparisonPage[] = comparisonsOf(materials).map(c => ({
+    ...c,
+    belowThreshold: !bothQualify(qualifying, c),
+  }));
+  for (const slug of registeredComparisons) {
+    if (comparisonPages.some(c => c.slug === slug)) continue;
+    const def = COMPARISONS.find(c => comparisonSlug(c.a, c.b) === slug);
+    const side = def && materials.find(m => m.material === def.a || m.material === def.b);
+    redirects.push({ from: comparePath(slug), to: side ? materialPath(side.slug) : PRICES_PATH });
+  }
+
+  return { materials, colors, comparisons: comparisonPages, redirects };
+}
+
+function bothQualify(qualifying: MaterialSummary[], c: Comparison) {
+  return qualifying.some(m => m.material === c.a) && qualifying.some(m => m.material === c.b);
+}
+
+/** Шляхи, які будь-коли публікувались (src/data/landings.json). */
+export const publishedPaths: string[] = landingsData.paths;
+
+export const landings = buildLandings(uaProducts, publishedPaths);
+/** Усі сторінки матеріалів: ті, що проходять поріг, потім збережені з реєстру. */
+export const materialPages = landings.materials;
+/** Усі сторінки кольорів: ті, що проходять поріг, потім збережені з реєстру. */
+export const colorPages = landings.colors;
+export const comparisonPages = landings.comparisons;
+/** Шляхи реєстру, яких немає в жодного продавця: 301 на найближчу сторінку. */
+export const landingRedirects = landings.redirects;
+
+/** Блок А: інші сторінки кольорів того самого матеріалу, спочатку в наявності. */
+export function otherColors(page: { material: string; slug: string }, pages: ColorPage[] = colorPages): ColorPage[] {
+  return byStock(pages.filter(c => c.material === page.material && c.slug !== page.slug));
+}
+
+/** Сторінки кольорів одного матеріалу, спочатку в наявності (блок кольорів на сторінці матеріалу). */
+export function colorsOf(material: string, pages: ColorPage[] = colorPages): ColorPage[] {
+  return byStock(pages.filter(c => c.material === material));
+}
+
+const SAME_COLOR_LIMIT = 8;
+
+export interface SameColorLink {
+  material: string;
+  href: string;
+  /** Котушок від 0,5 кг цього кольору в тому матеріалі в наявності. */
+  inStock: number;
+}
+
+/**
+ * Блок Б: той самий колір в інших матеріалах. Посилання на сторінку кольору,
+ * де вона є, інакше на каталог із фільтром матеріалу й кольору (з показом
+ * відсутніх, коли нічого немає в наявності). Спочатку те, що в наявності.
+ */
+export function sameColorElsewhere(
+  page: { material: string; color: string },
+  products: Product[] = uaProducts,
+  pages: ColorPage[] = colorPages,
+): SameColorLink[] {
+  const slug = colorSlug(page.color);
+  const byMaterial = Map.groupBy(
+    products.filter(p => p.material !== page.material && p.color && colorSlug(p.color) === slug),
+    p => p.material,
+  );
+  return [...byMaterial]
+    .map(([material, items]) => {
+      const inStock = offersOf(items).length;
+      const own = pages.find(c => c.material === material && c.slug === slug);
+      const href = own
+        ? colorPath(own.materialSlug, own.slug)
+        : `/?material=${encodeURIComponent(material)}&color=${encodeURIComponent(mostCommon(items.map(p => p.color!)))}${inStock ? '' : '&instock=0'}`;
+      return { material, href, inStock, total: items.length };
+    })
+    .sort((a, b) => b.inStock - a.inStock || b.total - a.total)
+    // Компактно: до SAME_COLOR_LIMIT посилань, але сторінку кольору не відкидаємо ніколи.
+    .filter((link, i) => i < SAME_COLOR_LIMIT || !link.href.startsWith('/?'))
+    .map(({ material, href, inStock }) => ({ material, href, inStock }));
+}

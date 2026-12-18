@@ -11,17 +11,21 @@ import {
   plural,
   uah,
   productSchema,
-  colorLandings,
-  comparisons,
-  type MaterialSummary,
+  materialPages,
+  comparisonPages,
+  colorsOf,
+  colorPath,
+  type MaterialPage,
 } from '../../utils/catalog';
 
+// Сторінки, що пройшли поріг, плюс ті, що колись були опубліковані
+// (src/data/landings.json) і досі мають хоч один товар.
 export function getStaticPaths() {
-  return materialSummaries.map(summary => ({ params: { slug: summary.slug }, props: { summary } }));
+  return materialPages.map(summary => ({ params: { slug: summary.slug }, props: { summary } }));
 }
 
 interface Props {
-  summary: MaterialSummary;
+  summary: MaterialPage;
 }
 const { summary } = Astro.props;
 const { material, stats } = summary;
@@ -39,8 +43,16 @@ const byBrand = stats
       .sort((a, b) => a.from - b.from)
   : [];
 
-const colors = colorLandings.filter(c => c.material === material);
-const versus = comparisons.filter(c => c.a === material || c.b === material);
+// Сторінки кольорів цього матеріалу, спочатку ті, що є в наявності.
+const colors = colorsOf(material);
+const versus = comparisonPages.filter(c => c.a === material || c.b === material);
+// Коли наявності мало: кольори й інші матеріали, які є зараз.
+const alternatives = summary.belowThreshold
+  ? [
+      ...colors.filter(c => c.stats).slice(0, 4).map(c => ({ href: colorPath(c.materialSlug, c.slug), label: `${material} · ${c.color}` })),
+      ...materialSummaries.filter(m => m.stats && m.material !== material).slice(0, 4).map(m => ({ href: `/material/${m.slug}/`, label: m.material })),
+    ]
+  : [];
 const catalogUrl = `/?material=${encodeURIComponent(material)}`;
 
 // Question → answer pairs: shown on the page and mirrored as FAQPage data.
@@ -117,6 +129,22 @@ const jsonLd = [
       </dl>
     )}
 
+    {summary.belowThreshold && (
+      <section class="stock-note" aria-labelledby="stock-note">
+        <h2 id="stock-note">{stats ? 'Зараз у наявності мало' : 'Зараз немає в наявності'}</h2>
+        <p>
+          {stats
+            ? `Зараз у наявності лише ${plural(stats.offers.length, 'котушка', 'котушки', 'котушок')} ${material} від 0,5 кг у ${plural(stats.brands.length, 'продавця', 'продавців', 'продавців')}.`
+            : `Котушок ${material} від 0,5 кг зараз немає в наявності в українських продавців. У каталозі — ${plural(summary.total, 'товар', 'товари', 'товарів')}, які варто перевірити пізніше.`}
+          {' '}Що є зараз:
+        </p>
+        <ul class="chips">
+          {alternatives.map(a => <li><a href={a.href}>{a.label}</a></li>)}
+          <li><a href="/prices/">усі ціни на філамент</a></li>
+        </ul>
+      </section>
+    )}
+
     {info && <p>{info.summary}</p>}
     <p><a class="cta" href={catalogUrl}>Дивитися {material} у каталозі ({items.length}) →</a></p>
 
@@ -169,7 +197,7 @@ const jsonLd = [
         <h2>{material} за кольором</h2>
         <ul class="chips">
           {colors.map(c => (
-            <li><a href={`/material/${c.materialSlug}/${c.slug}/`}>{c.color} · від {uah(c.stats.min)}/кг</a></li>
+            <li><a href={colorPath(c.materialSlug, c.slug)}>{c.color} · {c.stats ? `від ${uah(c.stats.min)}/кг` : 'немає в наявності'}</a></li>
           ))}
         </ul>
       </section>
@@ -197,7 +225,7 @@ const jsonLd = [
     <section>
       <h2>Інші матеріали</h2>
       <ul class="chips">
-        {materialSummaries.filter(m => m.material !== material).map(m => (
+        {materialPages.filter(m => m.material !== material).map(m => (
           <li><a href={`/material/${m.slug}/`}>{m.material}</a></li>
         ))}
       </ul>

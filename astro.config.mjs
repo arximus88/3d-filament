@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import cloudflare from '@astrojs/cloudflare';
@@ -6,6 +7,12 @@ import cloudflare from '@astrojs/cloudflare';
 // (canonical, sitemap, robots.txt, llms.txt, structured data) derives it
 // from here, so moving to another domain is this one line.
 const SITE = 'https://filaments.borys.app';
+
+// Дата останнього скрейпу: products.json.lastChecked.
+const DATA_DATE = JSON.parse(readFileSync(new URL('./src/data/products.json', import.meta.url), 'utf8')).lastChecked;
+// Сторінки з цінами: головна, /prices/, магазини, компанії, матеріали,
+// кольори й порівняння.
+const PRICE_PAGES = [/^\/$/, /^\/prices\/$/, /^\/shops\/$/, /^\/company\//, /^\/material\//, /^\/compare\//];
 
 export default defineConfig({
   site: SITE,
@@ -23,10 +30,17 @@ export default defineConfig({
   build: { inlineStylesheets: 'always' },
   integrations: [
     sitemap({
-      // Every page is rebuilt from fresh data on each deploy.
-      lastmod: new Date(),
       // The report form is noindex, so it stays out of the sitemap too.
       filter: (page) => !page.endsWith('/report/'),
+      // lastmod — дата зібраних цін, і лише для сторінок, які з них
+      // будуються. Статичні сторінки (/about/) lastmod не отримують: дата
+      // деплою нічого не каже про їхній зміст.
+      serialize(item) {
+        const { pathname } = new URL(item.url);
+        if (PRICE_PAGES.some((re) => re.test(pathname))) item.lastmod = DATA_DATE;
+        else delete item.lastmod;
+        return item;
+      },
     }),
   ],
 });
