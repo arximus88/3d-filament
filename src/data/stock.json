@@ -81,10 +81,10 @@
       "Nylon": "in",
       "PP": "in",
       "CPE": "in",
-      "PC": "out",
+      "PC": "in",
       "FLEX": "in",
       "HIPS": "out",
-      "checkedAt": "2026-12-15T13:25:10.857Z"
+      "checkedAt": "2026-12-18T17:38:38.419Z"
     },
     "techfil": {
       "PLA": "unknown",
