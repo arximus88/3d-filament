@@ -70,7 +70,12 @@ async function main() {
       try {
         if (!company) throw new Error(`"${entry.id}" is missing from companies.json`);
         const r = await scrapeStore(entry, company);
-        if (r.products.length === 0) throw new Error("no products found — markup changed?");
+        if (r.products.length === 0) {
+          // An adapter that caught its own request errors returns nothing;
+          // name the first one, or a blocked request reads as changed markup.
+          const cause = r.errors[0] ? `: ${r.errors[0].error} (${r.errors[0].url})` : " — markup changed?";
+          throw new Error(`no products found${cause}`);
+        }
         log(`✓ ${entry.id}: ${r.products.length} products, ${r.errors.length} errors, ${r.requests} requests, ${r.seconds}s`);
         return { id: entry.id, ...r };
       } catch (err) {
