@@ -121,6 +121,9 @@ async function main() {
   await writeJson(productsPath, { lastChecked: checkedAt, stats, products, errors });
   await writeJson(stockPath, { lastChecked: checkedAt, companies: deriveStock(companies, products) });
   log(`wrote ${path.relative(root, productsPath)}, ${path.relative(root, stockPath)}`);
+  // Реєстр опублікованих SEO-сторінок поповнюється з щойно записаних даних
+  // (імпорт саме тут: catalog.ts читає products.json під час завантаження).
+  await import("./update-landings.ts");
 
   // Exit non-zero only when nothing at all worked, so a scheduled run with
   // one flaky store still publishes the rest.
