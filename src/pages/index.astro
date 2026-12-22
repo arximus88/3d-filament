@@ -408,6 +408,17 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     </div><!-- /.catalog-main -->
   </div><!-- /.catalog-layout -->
 
+  <!-- Plain links to the material pages: the pills above only filter. -->
+  <section class="prose material-prices" aria-labelledby="material-prices">
+    <h2 id="material-prices">Ціни за матеріалами</h2>
+    <ul class="chips">
+      {materialSummaries.filter(m => m.stats).map(m => (
+        <li><a href={`/material/${m.slug}/`}>{m.material} філамент · від {uah(m.stats!.min)}/кг</a></li>
+      ))}
+      <li><a href="/prices/">усі ціни на філамент</a></li>
+    </ul>
+  </section>
+
   <button type="button" class="filter-fab" id="filterFab" aria-label="Відкрити фільтри">
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3z"/></svg>
     <span>Фільтри</span>
@@ -455,6 +466,8 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     .material-pills::-webkit-scrollbar { display: none; }
     .material-pill { flex: none; }
   }
+  .material-prices { margin-top: 32px; }
+  .prose.material-prices .chips { max-width: none; }
   .store-pill {
     display: inline-flex;
     align-items: center;

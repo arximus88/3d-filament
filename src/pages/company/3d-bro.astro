@@ -1,0 +1,73 @@
+---
+// 3D Bro прибрано з каталогу 2026-12-15: їхні сайти віддають 403
+// (docs/audits/shops-2026-12.md). Сторінку шукають, тому адреса лишається:
+// каже, що сталося, і веде до продавців, у яких PETG є зараз.
+// Коли сайт запрацює — повернути запис у companies.json і видалити цей файл.
+import Layout from '../../layouts/Layout.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { uaProducts, trackedCompanies, priceStats, dataDate, uah } from '../../utils/catalog';
+
+const LAST_CHECKED = '22 грудня 2026';
+
+const sellers = trackedCompanies
+  .flatMap(c => {
+    const stats = priceStats(uaProducts.filter(p => p.store === c.id && p.material === 'PETG'));
+    return stats ? [{ id: c.id, name: c.name, city: c.city, count: stats.offers.length, from: stats.min }] : [];
+  })
+  .sort((a, b) => a.from - b.from);
+
+const title = '3D Bro: сайт не відкривається — контакти й де купити PETG';
+const description = `Сайт магазину 3D Bro (3d-bro.com.ua, petg.com.ua) не відкривається, перевірено ${LAST_CHECKED}. Останні відомі контакти й ціни на PETG в інших українських продавців.`;
+---
+
+<Layout title={title} description={description}>
+  <article class="prose">
+    <PageHeader
+      title="3D Bro"
+      crumbs={[{ label: 'Магазини', href: '/shops/' }, { label: '3D Bro', href: '/company/3d-bro/' }]}
+    >
+      <p class="page-meta">Магазин · Київ · зараз не в каталозі</p>
+    </PageHeader>
+
+    <section>
+      <h2>Сайт магазину не відкривається</h2>
+      <p>
+        Сайти 3d-bro.com.ua і petg.com.ua показують помилку 403 замість магазину. Остання перевірка — {LAST_CHECKED}.
+        Чи працює сам магазин, ми не знаємо, тому його цін і наявності в каталозі немає.
+      </p>
+      <p>3D Bro продавав PETG філамент власного виробництва.</p>
+      <h3>Останні відомі контакти</h3>
+      <ul>
+        <li>Телефон: <a href="tel:+380984888200">+38 098 488-82-00</a></li>
+        <li><a href="https://telegram.me/petg3dbro" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+        <li><a href="https://www.instagram.com/3dbro.com.ua/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+    </section>
+
+    {sellers.length > 0 && (
+      <section>
+        <h2>Де купити PETG зараз</h2>
+        <p>Станом на {dataDate}. Ціна «від» — найнижча за кілограм серед котушок від 0,5 кг у наявності.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Продавці PETG">
+          <table>
+            <thead>
+              <tr><th scope="col" class="grow">Продавець</th><th scope="col">Місто</th><th scope="col" class="num">Пропозицій у наявності</th><th scope="col" class="num">Ціна від</th></tr>
+            </thead>
+            <tbody>
+              {sellers.map(s => (
+                <tr>
+                  <td><a href={`/company/${s.id}/`}>{s.name}</a></td>
+                  <td>{s.city}</td>
+                  <td class="num">{s.count}</td>
+                  <td class="num">{uah(s.from)}/кг</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+    <p><a class="cta" href="/material/petg/">Усі ціни на PETG →</a></p>
+    <p class="muted">Знаєте, що магазин знову працює? <a href="/report/?reason=shop&page=/company/3d-bro/" rel="nofollow">Повідомте</a>.</p>
+  </article>
+</Layout>

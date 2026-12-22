@@ -16,6 +16,9 @@ const STATIC_RULES = [
   '# Після заміни головної на каталог старі посилання /catalog ведуть на головну.',
   '/catalog          /  301',
   '/catalog/*        /:splat  301',
+  '# Другий запис того самого магазину; лишилася одна сторінка.',
+  '/company/petg-3dbro/  /company/3d-bro/  301',
+  '/company/petg-3dbro   /company/3d-bro/  301',
 ];
 
 export const GET: APIRoute = () => {

@@ -79,8 +79,12 @@ if (info?.nozzle && info.bed) {
   });
 }
 
+// PLA шукають і як «пластик» (Search Console, грудень 2026). Поки лише тут:
+// якщо позиції зростуть, поширити на решту матеріалів.
 const title = stats
-  ? `${material} філамент: ціни від ${uah(stats.min)}/кг, де купити в Україні`
+  ? material === 'PLA'
+    ? `PLA філамент (пластик): ціни від ${uah(stats.min)}/кг, де купити`
+    : `${material} філамент: ціни від ${uah(stats.min)}/кг, де купити в Україні`
   : `${material} філамент в Україні: де купити, наявність`;
 const description = stats
   ? `${material} пластик для 3D-друку: ${plural(stats.offers.length, 'пропозиція', 'пропозиції', 'пропозицій')} в наявності від ${stats.brands.length} українських продавців, ${uah(stats.min)}–${uah(stats.max)} за кг. Ціни оновлено ${dataDate}.`
