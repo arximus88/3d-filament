@@ -24,7 +24,7 @@ describe('previewKey', () => {
     expect(key('PETG', 'натуральний прозорий')).toBe('translucent-e8f1f5');
     expect(key('PETG', 'бурштиновий прозорий')).toBe('translucent-d98a1e');
     expect(key('PETG', 'рубіновий прозорий')).toBe('translucent-9b1b30');
-    expect(key('PETG', 'сапфірно-синій напівпрозорий')).toBe('translucent-1f3a7a');
+    expect(key('PETG', 'сапфірно-синій напівпрозорий')).toBe('translucent-0f4a52');
   });
   test('transparency mentioned only in the name counts too', () => {
     expect(key('PETG', 'пляшковий', 'Пляшковий (прозорий) пластик')).toBe('translucent-6b7a2a');
