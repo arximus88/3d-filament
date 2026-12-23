@@ -1,5 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import PreviewPanel from '../components/PreviewPanel.astro';
+import { previewOf } from '../utils/preview';
 import productsData from '../data/products.json';
 import companies from '../data/companies.json';
 import { relativeTime } from '../utils/relativeTime';
@@ -307,7 +309,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
       <td><span class="row-color"><span class="spool" aria-hidden="true"></span><span data-cell="color"></span></span></td>
       <td><span class="tag tag-material" data-cell="material"></span></td>
       <td data-cell="brand"></td>
-      <td><a class="row-link" data-cell="name" target="_blank" rel="noopener noreferrer"></a></td>
+      <td><a class="row-link" data-cell="name" target="_blank" rel="noopener noreferrer" aria-haspopup="dialog"></a></td>
       <td class="num" data-cell="weight"></td>
       <td class="num" data-cell="diameter"></td>
       <td class="num" data-cell="pps"></td>
@@ -341,8 +343,9 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
         data-search={`${p.name ?? ''} ${p.sku ?? ''} ${p.color ?? ''} ${p.brand}${seller ? ` ${seller}` : ''}`.toLowerCase()}
         data-origin={imported ? 'imported' : undefined}
         data-seller={seller ?? undefined}
+        data-preview={previewOf(p)}
       >
-        <a class="product-card-link" href={p.url} target="_blank" rel="noopener noreferrer">
+        <a class="product-card-link" href={p.url} target="_blank" rel="noopener noreferrer" aria-haspopup="dialog">
           <div class="product-image" style={`color:${solidColorHex(p.color)}`}>
             <div class="product-image-fallback" aria-hidden="true">
               <svg viewBox="0 0 162 209"><use href="#icon-filament"></use></svg>
@@ -423,6 +426,8 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3z"/></svg>
     <span>Фільтри</span>
   </button>
+
+  <PreviewPanel />
 
   <script id="store-names-data" type="application/json" set:html={JSON.stringify(STORE_NAMES)}></script>
   <script id="material-overviews-data" type="application/json" set:html={JSON.stringify(materialOverviews)}></script>
@@ -830,6 +835,26 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     content-visibility: auto;
     contain-intrinsic-size: auto 340px;
   }
+  .product-card { position: relative; }
+  .product-card.is-previewed { border-color: var(--color-accent); box-shadow: 0 0 0 1px var(--color-accent); }
+  /* Created in the browser, so without Astro's scope attribute. */
+  .product-card > :global(.card-shop) {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: color-mix(in srgb, var(--color-bg-secondary) 88%, transparent);
+    color: var(--color-text-primary);
+    transition: border-color 0.15s, color 0.15s;
+  }
+  .product-card > :global(.card-shop:hover) { border-color: var(--color-accent); color: var(--color-accent-text); }
+  .product-card > :global(.card-shop:focus-visible) { outline: 2px solid var(--color-accent); outline-offset: 1px; }
   .product-card:hover {
     transform: translateY(-2px);
     border-color: var(--color-accent);
@@ -1064,6 +1089,8 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
 </style>
 
 <script>
+  import { openPreview } from '../scripts/previewPanel';
+
   // All cards, kept in the current sort order (which is also their DOM order).
   const cards = Array.from(document.querySelectorAll<HTMLElement>('.product-card'));
   const grid = document.getElementById('productGrid')!;
@@ -1121,6 +1148,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   const showMoreBtn = document.getElementById('showMoreBtn') as HTMLButtonElement;
   const showMoreNote = document.getElementById('showMoreNote')!;
   const rowCache = new Map<HTMLElement, HTMLTableRowElement>();
+  const cardOfRow = new WeakMap<HTMLElement, HTMLElement>();
 
   // Restore from URL
   const params = new URLSearchParams(window.location.search);
@@ -1183,6 +1211,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   // page's scoped-style attributes) and filled from the card's data.
   function buildRow(card: HTMLElement): HTMLTableRowElement {
     const row = rowTemplate.content.firstElementChild!.cloneNode(true) as HTMLTableRowElement;
+    cardOfRow.set(row, card);
     const cell = (name: string) => row.querySelector<HTMLElement>(`[data-cell="${name}"]`)!;
     const d = card.dataset;
     const orDash = (value: string | undefined, unit = '') => (Number(value) ? `${value}${unit}` : '—');
@@ -1416,6 +1445,7 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
   function showPage() {
     const shown = new Set(visible.slice(0, limit));
     for (const card of cards) card.style.display = shown.has(card) ? '' : 'none';
+    shown.forEach(addShopArrow);
     const rest = visible.length - shown.size;
     showMore.hidden = rest <= 0;
     if (rest > 0) {
@@ -1425,6 +1455,35 @@ const seoDescription = `Агрегатор пластиків для 3D-друк
     }
     applyView();
   }
+  // The ↗ on a card goes straight to the shop; the card itself opens the
+  // preview panel. Added here, not in the HTML: without JS the card is
+  // already a plain link to the shop.
+  function addShopArrow(card: HTMLElement) {
+    if (card.querySelector('.card-shop')) return;
+    const arrow = document.createElement('a');
+    arrow.className = 'card-shop';
+    arrow.href = card.querySelector<HTMLAnchorElement>('.product-card-link')!.href;
+    arrow.target = '_blank';
+    arrow.rel = 'noopener noreferrer';
+    arrow.title = 'Відкрити в магазині';
+    arrow.setAttribute('aria-label', `Відкрити в магазині: ${card.querySelector('.product-name')?.textContent ?? ''}`);
+    arrow.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#icon-shop-arrow"></use></svg>';
+    card.append(arrow);
+  }
+
+  // A plain click on a card or a table name opens the panel; Ctrl, Shift or
+  // the middle button keep their usual meaning and open the shop.
+  document.querySelector('.catalog-main')!.addEventListener('click', event => {
+    const e = event as MouseEvent;
+    if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    const link = (e.target as Element).closest<HTMLAnchorElement>('.product-card-link, .row-link');
+    if (!link) return;
+    const card = link.closest<HTMLElement>('.product-card') ?? cardOfRow.get(link.closest<HTMLElement>('tr')!);
+    if (!card) return;
+    e.preventDefault();
+    openPreview(card, link);
+  });
+
   showMoreBtn.addEventListener('click', () => {
     limit += PAGE;
     showPage();

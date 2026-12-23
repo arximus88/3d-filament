@@ -82,9 +82,12 @@ function mix(hex: string, target: number, amount: number): string {
 /** CSS `background` value for a colour label; grey when unknown. */
 export function colorHex(name: string | null | undefined): string {
   if (!name) return UNKNOWN_COLOR;
-  const label = name.toLowerCase();
+  // "пастельний синій", "пастельно-синій" → a lighter shade, like "світло-".
+  const label = name.toLowerCase().replace(/пастельний\s+|пастельно-/u, 'світло-');
   if (MULTICOLOR.test(label)) return MULTI;
-  for (const word of label.split(/\s+/)) {
+  // "прозорий червоний" is red: "прозорий" is the colour only on its own.
+  const words = label.split(/\s+/).sort((a, b) => Number(a === 'прозорий') - Number(b === 'прозорий'));
+  for (const word of words) {
     const parts = word.split('-');
     const hex = BASE[word] ?? BASE[parts[parts.length - 1]];
     if (!hex) continue;

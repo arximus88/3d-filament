@@ -1,0 +1,205 @@
+---
+// The product panel of the catalog: a rendered sample, the shop's photo, the
+// price and short facts about the plastic. Filled in the browser from the
+// clicked card (scripts/previewPanel.ts).
+import { MATERIAL_INFO } from '../utils/materials';
+import { materialSummaries } from '../utils/catalog';
+
+const pages = new Map(materialSummaries.map(m => [m.material, `/material/${m.slug}/`]));
+const facts = Object.fromEntries(
+  [...new Set([...Object.keys(MATERIAL_INFO), ...pages.keys()])].map(m => {
+    const info = MATERIAL_INFO[m];
+    return [m, { href: pages.get(m), nozzle: info?.nozzle, bed: info?.bed, notes: info?.notes.slice(0, 3) }];
+  }),
+);
+---
+
+<div class="preview-backdrop" id="previewBackdrop" hidden></div>
+<aside class="preview" id="preview" role="dialog" aria-labelledby="previewName" tabindex="-1" hidden>
+  <div class="preview-bar">
+    <a class="preview-icon" data-p="arrow" target="_blank" rel="noopener noreferrer" aria-label="Відкрити в магазині" title="Відкрити в магазині">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#icon-shop-arrow"></use></svg>
+    </a>
+    <button type="button" class="preview-icon" id="previewClose" aria-label="Закрити" title="Закрити (Esc)">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="preview-body">
+    <figure class="preview-figure">
+      <div class="preview-stage"><img data-p="image" width="640" height="640" alt="" /></div>
+      <figcaption data-p="caption"></figcaption>
+    </figure>
+    <div class="preview-thumbs" data-p="thumbs" role="group" aria-label="Що показати">
+      <button type="button" data-show="render"><img width="56" height="56" alt="" /><span>Зразок друку</span></button>
+      <button type="button" data-show="photo"><img width="56" height="56" alt="" /><span>Фото магазину</span></button>
+    </div>
+
+    <p class="preview-top"><span class="preview-material" data-p="material"></span><span data-p="brand"></span></p>
+    <h2 id="previewName" data-p="name"></h2>
+    <p class="preview-meta" data-p="meta"></p>
+    <p class="preview-price"><strong data-p="price"></strong><span data-p="perkg"></span></p>
+    <p class="preview-min" data-p="min"></p>
+    <a class="preview-cta" data-p="cta" target="_blank" rel="noopener noreferrer"></a>
+
+    <section data-p="facts">
+      <h3 data-p="factsTitle"></h3>
+      <dl data-p="temps">
+        <div><dt>Сопло</dt><dd data-p="nozzle"></dd></div>
+        <div><dt>Стіл</dt><dd data-p="bed"></dd></div>
+      </dl>
+      <ul data-p="notes"></ul>
+      <p class="preview-min" data-p="tempsNote">Типові значення, точні дивіться на етикетці котушки.</p>
+      <a class="preview-more" data-p="more"></a>
+    </section>
+  </div>
+</aside>
+<script id="preview-facts" type="application/json" set:html={JSON.stringify(facts)}></script>
+
+<style>
+  .preview {
+    position: fixed;
+    right: 0;
+    top: var(--header-height);
+    bottom: 0;
+    z-index: 45;
+    /* As wide as the empty margin beside the catalog, within reason. */
+    width: clamp(380px, calc((100vw - 1400px) / 2), 480px);
+    display: flex;
+    flex-direction: column;
+    background: var(--color-bg-secondary);
+    border-left: 1px solid var(--color-border);
+    box-shadow: -12px 0 32px light-dark(rgba(30, 40, 60, 0.12), rgba(0, 0, 0, 0.32));
+    outline: none;
+  }
+  .preview[hidden], .preview-backdrop[hidden], .preview [hidden] { display: none; }
+  /* Wide enough to stand beside the header without covering its menu. */
+  @media (min-width: 2180px) {
+    .preview { top: 0; z-index: 60; }
+  }
+  .preview-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 14px;
+    flex: none;
+  }
+  .preview-icon {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-card);
+    color: var(--color-text-primary);
+    cursor: pointer;
+  }
+  .preview-icon:hover { border-color: var(--color-accent); color: var(--color-accent-text); }
+  .preview :is(a, button):focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  .preview-body { overflow-y: auto; overscroll-behavior: contain; padding: 2px 20px 28px; }
+  .preview-figure { margin: 0; }
+  .preview-stage {
+    aspect-ratio: 1 / 1;
+    max-height: 46vh;
+    width: 100%;
+    /* The renders' own studio grey, so the picture has no visible edge. */
+    background: #efefef;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+  }
+  .preview-stage img { height: 100%; width: 100%; object-fit: contain; }
+  .preview-figure figcaption { margin-top: 6px; font-size: 0.78rem; color: var(--color-text-secondary); }
+  .preview-thumbs { display: flex; gap: 8px; margin-top: 10px; }
+  .preview-thumbs button {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 4px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-bg-card);
+    color: var(--color-text-secondary);
+    font: inherit;
+    font-size: 0.82rem;
+    line-height: 1.3;
+    text-align: left;
+    cursor: pointer;
+  }
+  .preview-thumbs button:hover { color: var(--color-text-primary); }
+  .preview-thumbs button[aria-pressed="true"] { border-color: var(--color-accent); color: var(--color-text-primary); }
+  .preview-thumbs img { width: 48px; height: 48px; flex: none; object-fit: contain; border-radius: var(--radius-sm); background: #efefef; }
+  .preview-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 18px;
+    font-size: 0.85rem;
+    color: var(--color-text-secondary);
+  }
+  .preview-material {
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--color-info-bg);
+    color: var(--color-info);
+    font-weight: 600;
+  }
+  .preview h2 { margin: 8px 0 6px; font-size: 1.1rem; line-height: 1.35; }
+  .preview-meta { font-size: 0.88rem; color: var(--color-text-secondary); }
+  .preview-price { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-top: 12px; }
+  .preview-price strong { font-size: 1.5rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .preview-price span { color: var(--color-success); font-weight: 600; font-size: 0.9rem; }
+  .preview-min { font-size: 0.8rem; color: var(--color-text-secondary); }
+  .preview-cta {
+    display: block;
+    margin-top: 14px;
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+  }
+  .preview-cta:hover { background: var(--color-accent-hover); }
+  .preview section { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--color-border); }
+  .preview h3 { font-size: 0.95rem; margin-bottom: 10px; }
+  .preview dl { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .preview dl > div { padding: 8px 12px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg-card); }
+  .preview dt { font-size: 0.78rem; color: var(--color-text-secondary); }
+  .preview dd { font-size: 0.92rem; font-weight: 600; line-height: 1.35; }
+  .preview ul { margin: 12px 0 8px; padding-left: 18px; font-size: 0.88rem; line-height: 1.5; }
+  .preview ul > :global(li + li) { margin-top: 4px; }
+  .preview-more { display: inline-block; margin-top: 10px; color: var(--color-accent-text); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+  .preview-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  /* No room beside the catalog: a sheet from the bottom, over a dimmed page. */
+  .preview-backdrop { display: none; }
+  @media (max-width: 1023px) {
+    .preview {
+      left: 0;
+      top: auto;
+      width: auto;
+      max-width: 640px;
+      margin: 0 auto;
+      max-height: 90svh;
+      z-index: 80;
+      border: 1px solid var(--color-border);
+      border-bottom: 0;
+      border-radius: 16px 16px 0 0;
+    }
+    .preview-backdrop { display: block; position: fixed; inset: 0; z-index: 75; background: rgba(0, 0, 0, 0.5); }
+    .preview-stage { max-height: 34svh; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .preview:not([hidden]) { animation: preview-in 0.18s ease-out; }
+    @keyframes preview-in { from { opacity: 0; translate: 24px 0; } }
+    @media (max-width: 1023px) {
+      .preview:not([hidden]) { animation-name: preview-up; }
+      @keyframes preview-up { from { translate: 0 40%; } }
+    }
+  }
+</style>

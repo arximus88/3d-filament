@@ -9,6 +9,7 @@
     "preview": "astro preview",
     "sync": "astro sync",
     "scrape": "bun scripts/scrape.mjs",
+    "previews": "bun scripts/render-previews.ts",
     "test": "bun test",
     "deploy": "astro build && cf deploy --prebuilt"
   },
