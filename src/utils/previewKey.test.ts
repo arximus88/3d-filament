@@ -21,6 +21,15 @@ describe('previewKey', () => {
   test('a transparent colour keeps its hue', () => {
     expect(key('PETG', 'прозорий червоний')).toBe('translucent-d92020');
     expect(key('PETG', 'прозорий')).toBe('translucent-e8f1f5');
+    expect(key('PETG', 'натуральний прозорий')).toBe('translucent-e8f1f5');
+    expect(key('PETG', 'бурштиновий прозорий')).toBe('translucent-d98a1e');
+    expect(key('PETG', 'рубіновий прозорий')).toBe('translucent-9b1b30');
+    expect(key('PETG', 'сапфірно-синій напівпрозорий')).toBe('translucent-1f3a7a');
+  });
+  test('transparency mentioned only in the name counts too', () => {
+    expect(key('PETG', 'пляшковий', 'Пляшковий (прозорий) пластик')).toBe('translucent-6b7a2a');
+    expect(key('PETG', 'пляшково-зелений', 'пляшково-зелений (прозорий)')).toBe('translucent-1f6b32');
+    expect(key('PETG', 'бордовий', 'бордовий (прозорий)')).toBe('translucent-7a0f25');
   });
   test('no render when it would be a guess', () => {
     for (const c of ['перехідний колір', 'дуоколір чорний-жовтий', 'рожевий неоновий', 'мультикам', 'чорне золото', null]) {

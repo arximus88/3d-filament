@@ -4,6 +4,7 @@
 //
 //   bun run previews          only the samples that are missing
 //   bun run previews --all    everything again, after the renderer changed
+//   bun run previews --only translucent   one preset again, the rest untouched
 //
 // SLICENV_DIR — the Slicenv checkout (default ~/Projects/custom/slicenv).
 import { mkdirSync, mkdtempSync, readdirSync, rmSync } from 'node:fs';
@@ -21,7 +22,12 @@ mkdirSync(out, { recursive: true });
 
 const wanted = new Set(allProducts.filter(p => !isImported(p)).map(previewKey).filter(k => k !== null));
 const have = new Set(readdirSync(out).map(f => f.replace(/\.webp$/, '')));
-const todo = [...wanted].filter(k => process.argv.includes('--all') || !have.has(k));
+const onlyAt = process.argv.indexOf('--only');
+const only = onlyAt < 0 ? null : process.argv[onlyAt + 1];
+if (only !== null && ![...wanted].some(k => k.startsWith(`${only}-`))) {
+  throw new Error(`--only ${only}: no product uses this preset`);
+}
+const todo = [...wanted].filter(k => only !== null ? k.startsWith(`${only}-`) : process.argv.includes('--all') || !have.has(k));
 console.log(`${wanted.size} samples needed, ${todo.length} to render`);
 
 if (todo.length > 0) {

@@ -23,11 +23,13 @@ const BASE: Record<string, string> = {
   'золото': '#d4af37',
   'золотий': '#d4af37',
   'жовтогарячий': '#ff9d1c',
+  'бурштиновий': '#d98a1e',
   'помаранчевий': '#ff7a00',
   'кораловий': '#ff6f61',
   'червоний': '#d92020',
   'малиновий': '#c2185b',
   'вишневий': '#8e1b2e',
+  'рубіновий': '#9b1b30',
   'бордовий': '#7a0f25',
   'теракотовий': '#b4532a',
   'рожевий': '#ff7fb5',
@@ -37,11 +39,14 @@ const BASE: Record<string, string> = {
   'пурпуровий': '#8e24aa',
   'індиго': '#33308f',
   'синій': '#1f4fbf',
+  'сапфірно-синій': '#1f3a7a',
   'блакитний': '#5cb6e6',
   'бірюзовий': '#1abc9c',
   "м'ятний": '#9be3c6',
   'смарагдовий': '#0f8f5f',
   'зелений': '#2e9b4f',
+  'пляшково-зелений': '#1f6b32',
+  'пляшковий': '#6b7a2a',
   "трав'яний": '#5fae2e',
   'салатовий': '#a4e04f',
   'оливковий': '#7a7f35',
@@ -85,6 +90,8 @@ export function colorHex(name: string | null | undefined): string {
   // "пастельний синій", "пастельно-синій" → a lighter shade, like "світло-".
   const label = name.toLowerCase().replace(/пастельний\s+|пастельно-/u, 'світло-');
   if (MULTICOLOR.test(label)) return MULTI;
+  // "натуральний прозорий" is undyed clear plastic, not the usual beige.
+  if (/натуральний прозорий|прозорий натуральний/u.test(label)) return BASE['прозорий'];
   // "прозорий червоний" is red: "прозорий" is the colour only on its own.
   const words = label.split(/\s+/).sort((a, b) => Number(a === 'прозорий') - Number(b === 'прозорий'));
   for (const word of words) {
