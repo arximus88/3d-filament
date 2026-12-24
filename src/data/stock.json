@@ -1,10 +1,10 @@
 {
-  "lastChecked": "2026-12-23T12:11:52.118Z",
+  "lastChecked": "2026-12-24T12:23:06.490Z",
   "companies": {
     "lbl-corp": {
       "PLA": "in",
       "PETG": "in",
-      "checkedAt": "2026-12-23T12:11:52.118Z"
+      "checkedAt": "2026-12-24T12:23:06.490Z"
     },
     "monofilament": {
       "PLA": "in",
@@ -21,7 +21,7 @@
       "PP": "out",
       "HIPS": "out",
       "Composite": "out",
-      "checkedAt": "2026-12-23T12:11:52.118Z"
+      "checkedAt": "2026-12-24T12:23:06.490Z"
     },
     "u3df": {
       "PLA": "in",
@@ -32,7 +32,7 @@
       "PCTG": "out",
       "Nylon": "out",
       "PC": "out",
-      "checkedAt": "2026-12-23T12:11:52.118Z"
+      "checkedAt": "2026-12-24T12:23:06.490Z"
     },
     "plexiwire": {
       "PLA": "in",
@@ -41,25 +41,25 @@
       "TPU": "in",
       "ASA": "in",
       "Nylon": "in",
-      "checkedAt": "2026-12-23T12:11:52.118Z"
+      "checkedAt": "2026-12-24T12:23:06.490Z"
     },
     "3dfilament": {
       "PLA": "in",
       "ABS": "out",
       "PETG": "in",
-      "checkedAt": "2026-12-23T12:11:52.118Z"
+      "checkedAt": "2026-12-24T12:23:06.490Z"
     },
     "pochatok-filament": {
       "PLA": "in",
       "PETG": "in",
       "PVA": "out",
-      "checkedAt": "2026-12-23T12:11:52.118Z"
+      "checkedAt": "2026-12-24T12:23:06.490Z"
     },
     "fainyi-3d": {
       "PLA": "in",
       "PETG": "in",
       "ABS": "unknown",
-      "checkedAt": "2026-12-23T12:11:52.118Z"
+      "checkedAt": "2026-12-24T12:23:06.490Z"
     },
     "polydream": {
       "ABS": "out",
@@ -69,7 +69,7 @@
       "TPU": "in",
       "Nylon": "in",
       "mABS": "in",
-      "checkedAt": "2026-12-23T12:11:52.118Z"
+      "checkedAt": "2026-12-24T12:23:06.490Z"
     },
     "3d4u": {
       "PLA": "in",
@@ -91,12 +91,12 @@
       "PETG": "in",
       "ABS": "in",
       "ASA": "in",
-      "checkedAt": "2026-12-23T12:11:52.118Z"
+      "checkedAt": "2026-12-24T12:23:06.490Z"
     },
     "armyprint": {
       "PETG": "in",
       "PETG-ESD": "in",
-      "checkedAt": "2026-12-22T12:33:24.468Z"
+      "checkedAt": "2026-12-24T12:23:06.490Z"
     }
   }
 }
