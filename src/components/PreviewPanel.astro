@@ -109,6 +109,13 @@ const facts = Object.fromEntries(
     justify-content: center;
   }
   .preview-stage img { height: 100%; width: 100%; object-fit: contain; }
+  /* The sample's shadow runs out of the frame: on a low screen, where the stage
+     is wider than the picture, its sides melt into the grey instead of a cut. */
+  .preview-stage img[src^="/previews/"] {
+    width: auto;
+    aspect-ratio: 1 / 1;
+    mask-image: linear-gradient(to right, transparent, #000 9%, #000 91%, transparent);
+  }
   .preview-figure figcaption { margin-top: 6px; font-size: 0.78rem; color: var(--color-text-secondary); }
   .preview-thumbs { display: flex; gap: 8px; margin-top: 10px; }
   .preview-thumbs button {
