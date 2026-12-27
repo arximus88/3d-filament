@@ -6,7 +6,7 @@
 //   bun run previews --all    everything again, after the renderer changed
 //   bun run previews --only translucent   one preset again, the rest untouched
 //
-// SLICENV_DIR — the Slicenv checkout (default ~/Projects/custom/slicenv).
+// SLICENV_DIR — the Slicenv checkout (default ~/Projects/personal-projects/slicenv).
 import { mkdirSync, mkdtempSync, readdirSync, rmSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -14,7 +14,7 @@ import { $ } from 'bun';
 import { isImported, allProducts } from '../src/utils/catalog';
 import { previewKey } from '../src/utils/previewKey';
 
-const slicenv = process.env.SLICENV_DIR ?? join(homedir(), 'Projects/custom/slicenv');
+const slicenv = process.env.SLICENV_DIR ?? join(homedir(), 'Projects/personal-projects/slicenv');
 // Its own target dir, so a build here never locks or grows Slicenv's.
 const target = join(tmpdir(), 'slicenv-shots');
 const out = join(import.meta.dir, '../public/previews');
