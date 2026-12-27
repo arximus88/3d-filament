@@ -123,8 +123,9 @@ const reasons = [
   const status = document.getElementById('status')!;
   const submitBtn = document.getElementById('submitBtn') as HTMLButtonElement;
 
-  // Links elsewhere on the site pass ?reason=…&page=/path/ to prefill.
-  const params = new URLSearchParams(location.search);
+  // Links elsewhere on the site pass #reason=…&page=/path/ to prefill: after
+  // "#", so search engines see one address. Old links have it after "?".
+  const params = new URLSearchParams(location.hash.slice(1) || location.search);
   const presetReason = params.get('reason');
   if (presetReason && [...reason.options].some(o => o.value === presetReason)) reason.value = presetReason;
   const presetPage = params.get('page');
