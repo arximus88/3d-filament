@@ -1,0 +1,793 @@
+{
+ "brand": "LBL",
+ "storeId": "lbl-corp",
+ "site": "https://lbl-corp.com",
+ "country": "UA",
+ "checkedAt": "2026-12-30",
+ "lines": [
+  {
+   "id": "lbl-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [220, 260],
+    "bedTemp": [60, 70],
+    "density": 1.29,
+    "tensile": 53,
+    "elongation": 40,
+    "shore": "78D",
+    "vicat": 78
+   },
+   "specSource": "https://lbl-corp.com/copet-petg-filament-1.0-kh-chornyi-plastyk-dlia-3d-pryntera-330-m-1.75-mm/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f1f1f1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/petg-ws-1-kh-bilyi/",
+       "sku": "lbl_pet_1kg_White"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-petg-filament-3.0-kh-bilyi-plastyk-dlia-3d-pryntera-960-m-1.75-mm/",
+       "sku": "lbl_pet_3kg_White"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/28/1305x1205l80mc0/petg-3-kh-bilyi-12746352985380.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#f8dd09"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-petg-filament-3.0-kh-zhovtyi-plastyk-dlia-3d-pryntera-960-m-1.75-mm/",
+       "sku": "lbl_pet_3kg_Yellow"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/1/1305x1205l80mc0/copet-plastyk-zhovtyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-88714517014901.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#077330"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/petg-ws-1-kh-zelenyi/",
+       "sku": "lbl_pet_1kg_Green"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-petg-filament-3.0-kh-zelenyi-plastyk-dlia-3d-pryntera-960-m-1.75-mm/",
+       "sku": "lbl_pet_3kg_Green"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/18/1305x1205l80mc0/copet-plastyk-zelenyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-96080102608946.webp"
+    },
+    {
+     "name": "койот",
+     "hex": ["#7a6b51"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/petg-ws-1-kh-koiot/",
+       "sku": "lbl_pet_1kg_Kayot"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-petg-filament-3.0-kh-koiot-plastyk-dlia-3d-pryntera-960-m-1.75-mm/",
+       "sku": "lbl_pet_3kg_Kayot"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/45/1306x1205l80mc0/copet-plastyk-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-kaiot-59790985986996.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#633a2b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/petg-ws-1-kh-korychnevyi/",
+       "sku": "lbl_pet_1kg_Brown"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-petg-filament-3.0-kh-korychnevyi-plastyk-dlia-3d-pryntera-960-m-1.75-mm/",
+       "sku": "lbl_pet_3kg_Brown"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/37/1254x1254l80mc0/petg-ws-1-kh-korychnevyi-71508200002079.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#f55c0c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/petg-ws-1-kh-pomaranchevyi/",
+       "sku": "lbl_pet_1kg_Orange"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-petg-filament-3.0-kh-pomaranchevyi-plastyk-dlia-3d-pryntera-960-m-1.75-mm/",
+       "sku": "lbl_pet_3kg_Orange"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/27/1306x1205l80mc0/copet-plastyk-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-pomaranchevyi-45002088662903.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#0a61e8"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/petg-ws-1-kh-synii/",
+       "sku": "lbl_pet_1kg_Blue"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-petg-filament-3.0-kh-synii-plastyk-dlia-3d-pryntera-960-m-1.75-mm/",
+       "sku": "lbl_pet_3kg_Blue"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/2/1306x1205l80mc0/copet-plastyk-synii-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-17316803776675.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#55606c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/petg-ws-1-kh-siryi/",
+       "sku": "lbl_pet_1kg_Gray"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-plastyk-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-siryi/",
+       "sku": "lbl_pet_3kg_Gray"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/26/1306x1205l80mc0/copet-plastyk-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-siryi-87223486556392.webp"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#7e29b1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/copet-petg-filament-fioletovyi-plastyk-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm/",
+       "sku": "lbl_pet_1kg_Purple"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/28/1254x1254l80mc0/copet-petg-filament-fioletovyi-plastyk-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm-77447168498666.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#46483c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/petg-1-kh-khaki/",
+       "sku": "lbl_pet_1kg_Hacks"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-plastyk-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-khaki/",
+       "sku": "lbl_pet_3kg_Нак"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/25/1306x1205l80mc0/copet-plastyk-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-khaki-50955604721020.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#d71311"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/petg-ws-1-kh-chervonyi/",
+       "sku": "lbl_pet_1kg_Red"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-petg-filament-3.0-kh-chervonyi-plastyk-dlia-3d-pryntera-960-m-1.75-mm/",
+       "sku": "lbl_pet_3kg_Red"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/47/1305x1205l80mc0/petg-3-kh-chervonyi-16779800279311.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#2e2e2e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/copet-petg-filament-1.0-kh-chornyi-plastyk-dlia-3d-pryntera-330-m-1.75-mm/",
+       "sku": "lbl_pet_1kg_Black"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-petg-filament-3.0-kh-chornyi-plastyk-dlia-3d-pryntera-960-m-1.75-mm/",
+       "sku": "lbl_pet_3kg_Black"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/31/1254x1254l80mc0/copet-petg-filament-1.0-kh-chornyi-plastyk-dlia-3d-pryntera-330-m-1.75-mm-96131198755507.webp"
+    },
+    {
+     "name": "яскраво-рожевий",
+     "hex": ["#f70a7e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/copet-petg-filament-yaskravo-rozhevyi-plastyk-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm/",
+       "sku": "lbl_pet_1kg_Bright Pink"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/27/1254x1254l80mc0/copy_copet-petg-filament-yaskravo-rozhevyi-plastyk-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm-57512249563892.webp"
+    }
+   ]
+  },
+  {
+   "id": "lbl-petg-clear",
+   "name": "PETG Clear",
+   "material": "PETG",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [220, 260],
+    "bedTemp": [60, 70],
+    "density": 1.29,
+    "tensile": 53,
+    "elongation": 40,
+    "shore": "78D",
+    "vicat": 78
+   },
+   "specSource": "https://lbl-corp.com/copet-petg-filament-3.0-kh-pliashkovyi-prozoryi-plastyk-dlia-3d-pryntera-960-m-1.75-mm/",
+   "colors": [
+    {
+     "name": "пляшковий",
+     "hex": ["#696b23"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/petg-ws-1-kh-prozoryi-zelenyi/",
+       "sku": "lbl_pet_1kg_Bottle"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-petg-filament-3.0-kh-pliashkovyi-prozoryi-plastyk-dlia-3d-pryntera-960-m-1.75-mm/",
+       "sku": "lbl_pet_3kg_Bottle"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/8/1305x1205l80mc0/petg-3-kh-pliashkovyi-52392210911755.webp"
+    },
+    {
+     "name": "прозорий",
+     "hex": ["#edebec"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/petg-ws-1-kh-prozoryi/",
+       "sku": "lbl_pet_1kg_Prozoriy"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-petg-filament-3.0-kh-prozoryi-plastyk-dlia-3d-pryntera-960-m-1.75-mm/",
+       "sku": "lbl_pet_3kg_Prozoriy"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/5/1305x1205l80mc0/copet-plastyk-synii-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm704-29354222748220.webp"
+    },
+    {
+     "name": "прозорий жовтий",
+     "hex": ["#efbc1c"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/copet-petg-filament-prozoryi-zhovtyi-plastyk-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm/",
+       "sku": "lbl_pet_1kg_Transparent Yellow"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/29/1254x1254l80mc0/copet-petg-filament-prozoryi-zhovtyi-plastyk-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm-62088899833031.webp"
+    },
+    {
+     "name": "прозорий синій",
+     "hex": ["#084ac6"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/copet-petg-filament-prozoryi-synii-plastyk-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm/",
+       "sku": "lbl_pet_1kg_Transparent Blue"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/30/1254x1254l80mc0/copet-petg-filament-prozoryi-synii-plastyk-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm-90398744255324.webp"
+    },
+    {
+     "name": "прозорий червоний",
+     "hex": ["#c21216"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/copet-petg-filament-prozoryi-chervonyi-plastyk-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm/",
+       "sku": "lbl_pet_1kg_Transparent Red"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/31/1254x1254l80mc0/copet-petg-filament-prozoryi-chervonyi-plastyk-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm-46914904307162.webp"
+    }
+   ]
+  },
+  {
+   "id": "lbl-petg-transition",
+   "name": "PETG Transition",
+   "material": "PETG",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [220, 260],
+    "bedTemp": [60, 70],
+    "density": 1.29,
+    "tensile": 53,
+    "elongation": 40,
+    "shore": "78D",
+    "vicat": 78
+   },
+   "specSource": "https://lbl-corp.com/copet-plastyk-perekhidnyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm/",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/copet-plastyk-zelenyi-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm/",
+       "sku": "lbl_pet_1kg_Perehidniy"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copet-plastyk-perekhidnyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm/",
+       "sku": "lbl_pet_3kg_Perehidniy"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/4/1280x1280l80mc0/copet-plastyk-perekhidnyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-18781538372485.webp"
+    }
+   ]
+  },
+  {
+   "id": "lbl-pla",
+   "name": "PLA",
+   "material": "PLA",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [190, 230],
+    "bedTemp": [40, 60],
+    "density": 1.24,
+    "tensile": 51,
+    "elongation": 30,
+    "shore": "78D",
+    "vicat": 65
+   },
+   "specSource": "https://lbl-corp.com/pla-1-kh-chervonyi/",
+   "colors": [
+    {
+     "name": "бежевий",
+     "hex": ["#fba578"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-pla-plastyk-bezhevyi-dlia-3d-pryntera-1.0-kh-335-m-1.75-mm/",
+       "sku": "lbl_pla_1kg_Beige"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/5/1341x1173l80mc0/pla-pla-plastyk-bezhevyi-dlia-3d-pryntera-1.0-kh-335-m-1.75-mm-68818807512043.webp"
+    },
+    {
+     "name": "білий",
+     "hex": ["#f1f1f1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/pla-plastyk-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-bilyi/",
+       "sku": "lbl_pla_3kg_White"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/34/1254x1254l80mc0/pla-plastyk-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-bilyi-77008372438190.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#f7d903"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-1-kh-zhovtyi/",
+       "sku": "lbl_pla_1kg_Yellow"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/pla-plastyk-zhovtyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm/",
+       "sku": "lbl_pla_3kg_Yellow"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/25/1351x1164l80mc0/pla-1-kh-zhovtyi-31416249200877.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#16b24f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-1-kh-zelenyi/",
+       "sku": "lbl_pla_1kg_Green"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/pla-plastyk-zelenyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm/",
+       "sku": "lbl_pla_3kg_Grin"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/21/1351x1164l80mc0/pla-1-kh-zelenyi-31748575675861.webp"
+    },
+    {
+     "name": "койот",
+     "hex": ["#666331"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-1-kh-kaiot/",
+       "sku": "lbl_pla_1kg_Kayot"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/pla-plastyk-kaiot-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm/",
+       "sku": "lbl_pla_3kg_Kayot"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/30/1345x1169l80mc0/pla-1-kh-kaiot-42772347640261.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#703f28"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-1-kh-korychnevyi/",
+       "sku": "lbl_pla_1kg_Brown"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/pla-plastyk-korychnevyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm/",
+       "sku": "lbl_pla_3kg_Brown"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/22/1254x1254l80mc0/pla-1-kh-korychnevyi-85924309783981.webp"
+    },
+    {
+     "name": "м'ятний",
+     "hex": ["#0eddc7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-pla-plastyk-miatnyi-dlia-3d-pryntera-1.0-kh-335-m-1.75-mm/",
+       "sku": "lbl_pla_1kg_Mint"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/3/1390x1132l80mc0/pla-pla-plastyk-miatnyi-dlia-3d-pryntera-1.0-kh-335-m-1.75-mm-89575099453142.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#fb7708"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-1-kh-pomaranchevyi/",
+       "sku": "lbl_pla_1kg_Orange"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/pla-plastyk-pomaranchevyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm/",
+       "sku": "lbl_pla_3kg_Orange"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/28/1254x1254l80mc0/pla-1-kh-pomaranchevyi-90656437729985.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#1279fc"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/pla-3-kh-synii/",
+       "sku": "lbl_pla_3kg_Blue"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/37/1254x1254l80mc0/pla-3-kh-synii-87178369820145.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#5b5a5f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-1-kh-siryi/",
+       "sku": "lbl_pla_1kg_Gray"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/pla-3-kh-siryi/",
+       "sku": "lbl_pla_3kg_Gray"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/20/1351x1164l80mc0/pla-1-kh-siryi-73788755173464.webp"
+    },
+    {
+     "name": "срібло",
+     "hex": ["#bfcbc0"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-pla-plastyk-sribnyi-dlia-3d-pryntera-1.0-kh-335-m-1.75-mm/",
+       "sku": "lbl_pla_1kg_Silver0"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/2/1360x1157l80mc0/pla-pla-plastyk-sribnyi-dlia-3d-pryntera-1.0-kh-335-m-1.75-mm-59135819769624.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#3c473f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-1-kh-khaki/",
+       "sku": "lbl_pla_1kg_Hacks"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/pla-3-kh-khaki/",
+       "sku": "lbl_pla_3kg_Hacks"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/19/1254x1254l80mc0/pla-1-kh-khaki-78894183207443.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#d70b08"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-1-kh-chervonyi/",
+       "sku": "lbl_pla_1kg_Red"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/pla-plastyk-chervonyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm/",
+       "sku": "lbl_pla_3kg_Red"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/27/1326x1187l80mc0/pla-1-kh-chervonyi-33931927684708.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#323234"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-1-kh-chornyi/",
+       "sku": "lbl_pla_1kg_Black"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/pla-3-kh-chornyi/",
+       "sku": "lbl_pla_3kg_Black"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/23/1351x1164l80mc0/pla-1-kh-chornyi-62128635462097.webp"
+    }
+   ]
+  },
+  {
+   "id": "lbl-pla-flock",
+   "name": "PLA Flock",
+   "material": "PLA",
+   "series": "Flock",
+   "specs": {
+    "nozzleTemp": [190, 230],
+    "bedTemp": [40, 60],
+    "density": 1.24,
+    "tensile": 51,
+    "elongation": 30,
+    "shore": "78D",
+    "vicat": 65
+   },
+   "specSource": "https://lbl-corp.com/pla-1-kh-bilyi-flok/",
+   "colors": [
+    {
+     "name": "білий флок",
+     "hex": ["#f3f1ef"],
+     "hexSource": "photo",
+     "finish": "matte",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-1-kh-bilyi-flok/",
+       "sku": "lbl_pla_1kg_FlokWhite"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/17/1254x1254l80mc0/pla-1-kh-bilyi-flok-63158795738893.webp"
+    }
+   ]
+  },
+  {
+   "id": "lbl-pla-metallic",
+   "name": "PLA Metallic",
+   "material": "PLA",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [190, 230],
+    "bedTemp": [40, 60],
+    "density": 1.24,
+    "tensile": 51,
+    "elongation": 30,
+    "shore": "78D",
+    "vicat": 65
+   },
+   "specSource": "https://lbl-corp.com/copy_pla-plastyk-sribnyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm/",
+   "colors": [
+    {
+     "name": "червона перлина",
+     "hex": ["#bb092e"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copy_pla-plastyk-sribnyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm/",
+       "sku": "lbl_pla_3kg_RedPearl"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/30/1254x1254l80mc0/copy_pla-plastyk-sribnyi-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-67857267680697.webp"
+    }
+   ]
+  },
+  {
+   "id": "lbl-pla-neon",
+   "name": "PLA Neon",
+   "material": "PLA",
+   "series": "Neon",
+   "specs": {
+    "nozzleTemp": [190, 230],
+    "bedTemp": [40, 60],
+    "density": 1.24,
+    "tensile": 51,
+    "elongation": 30,
+    "shore": "78D",
+    "vicat": 65
+   },
+   "specSource": "https://lbl-corp.com/copy_pla-plastyk-salatovyi-neo-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm/",
+   "colors": [
+    {
+     "name": "рожевий neon",
+     "hex": ["#fa1171"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-pla-plastyk-rozhevyi-neon-dlia-3d-pryntera-1.0-kh-335-m-1.75-mm/",
+       "sku": "lbl_pla_1kg_PinkNeo"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/7/1341x1173l80mc0/pla-pla-plastyk-rozhevyi-neon-dlia-3d-pryntera-1.0-kh-335-m-1.75-mm-80496409961774.webp"
+    },
+    {
+     "name": "салатовий neon",
+     "hex": ["#30c203"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-pla-plastyk-salatovyi-neon-dlia-3d-pryntera-1.0-kh-335-m-1.75-mm/",
+       "sku": "lbl_pla_1kg_SalatNeo"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/8/1380x1140l80mc0/pla-pla-plastyk-salatovyi-neon-dlia-3d-pryntera-1.0-kh-335-m-1.75-mm-32244227546446.webp"
+    },
+    {
+     "name": "фіолетовий neon",
+     "hex": ["#7634a1"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://lbl-corp.com/copy_pla-plastyk-salatovyi-neo-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm/",
+       "sku": "lbl_pla_3kg_FioletNeo"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/pla-pla-plastyk-fioletovyi-neon-dlia-3d-pryntera-1.0-kh-335-m-1.75-mm/",
+       "sku": "lbl_pla_1kg_FioletNeo"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/32/1254x1254l80mc0/copy_pla-plastyk-salatovyi-neo-dlia-3d-pryntera-3.0-kh-960-m-1.75-mm-89256962845130.webp"
+    }
+   ]
+  },
+  {
+   "id": "lbl-pla-transition",
+   "name": "PLA Transition",
+   "material": "PLA",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [190, 230],
+    "bedTemp": [40, 60],
+    "density": 1.24,
+    "tensile": 51,
+    "elongation": 30,
+    "shore": "78D",
+    "vicat": 65
+   },
+   "specSource": "https://lbl-corp.com/copet-plastyk-perekhidnyi-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm/",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://lbl-corp.com/copet-plastyk-perekhidnyi-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm/",
+       "sku": "lbl_pla_1kg_Perehidniy"
+      }
+     ],
+     "photo": "https://lbl-corp.com/content/images/48/1254x1254l80mc0/copet-plastyk-perekhidnyi-dlia-3d-pryntera-1.0-kh-330-m-1.75-mm-68063552613367.webp"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1011 @@
+{
+ "brand": "3DFilament",
+ "storeId": "3dfilament",
+ "site": "https://3dfilament.com.ua",
+ "country": "UA",
+ "checkedAt": "2026-12-30",
+ "lines": [
+  {
+   "id": "3dfilament-abs",
+   "name": "ABS",
+   "material": "ABS",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#b3afa9"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p2315156978-plastik-abs-abs.html",
+       "sku": "abs"
+      }
+     ],
+     "photo": "https://images.prom.ua/6196427850_w500_h500_plastik-abs-abs.jpg"
+    }
+   ]
+  },
+  {
+   "id": "3dfilament-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [230, 240],
+    "density": 1.26,
+    "glassTransition": 85
+   },
+   "specSource": "https://3dfilament.com.ua/ua/p1297771273-plastik-petg-copet.html",
+   "colors": [
+    {
+     "name": "бежевий",
+     "hex": ["#a4855b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1299988848-plastik-petg-copet.html",
+       "sku": "copetbeige"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679577912_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "білий",
+     "hex": ["#f2f1ef"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1297771273-plastik-petg-copet.html",
+       "sku": "copetwhite"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://3dfilament.com.ua/ua/p1554250644-plastik-petg-copet.html",
+       "sku": "copetwhite3"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679573061_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "бірюзовий",
+     "hex": ["#068094"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1444905532-plastik-petg-copet.html",
+       "sku": "copetturuoise"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679643308_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "блакитний",
+     "hex": ["#1079d0"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1397560745-plastik-petg-copet.html",
+       "sku": "copetskyblue"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679596065_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "бордовий",
+     "hex": ["#86556b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1464377462-petg-copet-plastik.html",
+       "sku": "copetburgundy"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679637157_w500_h500_petg-copet-plastik.jpg"
+    },
+    {
+     "name": "бронза",
+     "hex": ["#866136"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1397392534-plastik-petg-copet.html",
+       "sku": "copetbronze"
+      }
+     ],
+     "photo": "https://images.prom.ua/3472083316_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#f0c702"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1299989006-plastik-petg-copet.html",
+       "sku": "copetyellow"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679594139_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#086d21"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1397550274-plastik-petg-copet.html",
+       "sku": "copetgreen"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679559703_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "золото",
+     "hex": ["#a28148"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1522023378-plastik-petg-copet.html",
+       "sku": "copetgold"
+      }
+     ],
+     "photo": "https://images.prom.ua/3472069016_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#49352d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1428074367-petg-copet-korichnevij.html",
+       "sku": "copetbrown"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679644723_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#db5c01"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://3dfilament.com.ua/ua/p1349846075-plastik-petg-copet.html",
+       "sku": "copetorange"
+      }
+     ],
+     "photo": "https://images.prom.ua/2906182218_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#d84687"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1428073766-plastik-petg-copet.html",
+       "sku": "copetpink"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679646769_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "салатовий",
+     "hex": ["#3d9704"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://3dfilament.com.ua/ua/p1349847440-plastik-petg-copet.html",
+       "sku": "copetlime"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679560326_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "синій",
+     "hex": ["#061e81"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1319630109-plastik-petg-copet.html",
+       "sku": "copetblue"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679583455_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#797c7c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1297795045-plastik-petg-copet.html",
+       "sku": "copetgray"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://3dfilament.com.ua/ua/p2113443013-plastik-petg-copet.html",
+       "sku": "copetgrey3"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679586623_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "сірий WS",
+     "hex": ["#919289"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://3dfilament.com.ua/ua/p3296266611-plastik-petg-copet.html",
+       "sku": "copetgrey3"
+      }
+     ],
+     "photo": "https://images.prom.ua/5462324038_w500_h500_plastik-petg-ws.jpg"
+    },
+    {
+     "name": "темно-синій",
+     "hex": ["#1e1a49"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1364789309-plastik-petg-copet.html",
+       "sku": "copetindigo"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679583457_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "темно-сірий",
+     "hex": ["#535659"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1364790140-plastik-petg-copet.html"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://3dfilament.com.ua/ua/p2046189066-plastik-petg-copet.html",
+       "sku": "copetdarkgry3"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679609850_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "теракотовий",
+     "hex": ["#9a4b25"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p2322462054-plastik-petg-copet.html",
+       "sku": "copetterracotta"
+      }
+     ],
+     "photo": "https://images.prom.ua/6223840662_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#a34bb9"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1411632649-plastik-petg-copet.html",
+       "sku": "copetviolet"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679650720_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#40473b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1907825883-plastik-petg-copet.html",
+       "sku": "copetkhaki"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://3dfilament.com.ua/ua/p2186448914-plastik-petg-copet.html",
+       "sku": "copetkhaki3"
+      }
+     ],
+     "photo": "https://images.prom.ua/4735851192_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#d80815"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1378706066-plastik-petg-copet.html",
+       "sku": "copetred"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679633365_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1f1e1e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1297779840-petg-copet-plastik.html",
+       "sku": "copetblack"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://3dfilament.com.ua/ua/p1554252920-plastik-petg-copet.html",
+       "sku": "copetblack3"
+      }
+     ],
+     "photo": "https://images.prom.ua/3386687882_w500_h500_plastik-petg-copet.jpg"
+    }
+   ]
+  },
+  {
+   "id": "3dfilament-petg-clear",
+   "name": "PETG Clear",
+   "material": "PETG",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [230, 240],
+    "density": 1.26,
+    "glassTransition": 85
+   },
+   "specSource": "https://3dfilament.com.ua/ua/p1297640242-petg-copet-plastik.html",
+   "colors": [
+    {
+     "name": "напівпрозорий блакитний",
+     "hex": ["#4a8ab0"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1568909675-plastik-petg-copet.html",
+       "sku": "copet_skyblue"
+      }
+     ],
+     "photo": "https://images.prom.ua/3624179779_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "напівпрозорий зелений",
+     "hex": ["#0dd403"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1558001538-plastik-petg-copet.html",
+       "sku": "copet_green"
+      }
+     ],
+     "photo": "https://images.prom.ua/3589194203_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "напівпрозорий помаранчевий",
+     "hex": ["#c45915"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p2687374616-plastik-petg-copet.html",
+       "sku": "copet_orange"
+      }
+     ],
+     "photo": "https://images.prom.ua/2906182331_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "прозорий",
+     "hex": ["#ecedeb"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1297640242-petg-copet-plastik.html",
+       "sku": "copettransparent"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679574528_w500_h500_petg-copet-plastik.jpg"
+    }
+   ]
+  },
+  {
+   "id": "3dfilament-petg-metallic",
+   "name": "PETG Metallic",
+   "material": "PETG",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [230, 240],
+    "density": 1.26,
+    "glassTransition": 85
+   },
+   "specSource": "https://3dfilament.com.ua/ua/p1364788795-plastik-petg-copet.html",
+   "colors": [
+    {
+     "name": "синій металік",
+     "hex": ["#1e3c51"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1397393023-plastik-petg-copet.html",
+       "sku": "copetbluebutterfly"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679580663_w500_h500_plastik-petg-copet.jpg"
+    },
+    {
+     "name": "сірий металік",
+     "hex": ["#7d8082"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1364788795-plastik-petg-copet.html",
+       "sku": "copetmetallic"
+      }
+     ],
+     "photo": "https://images.prom.ua/4679586619_w500_h500_plastik-petg-copet.jpg"
+    }
+   ]
+  },
+  {
+   "id": "3dfilament-petg-transition",
+   "name": "PETG Transition",
+   "material": "PETG",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [230, 240],
+    "density": 1.26,
+    "glassTransition": 85
+   },
+   "specSource": "https://3dfilament.com.ua/ua/p1864285146-plastik-petg-copet.html",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1864285146-plastik-petg-copet.html",
+       "sku": "copet_gradient"
+      }
+     ],
+     "photo": "https://images.prom.ua/4680355042_w500_h500_plastik-petg-copet.jpg"
+    }
+   ]
+  },
+  {
+   "id": "3dfilament-pla",
+   "name": "PLA",
+   "material": "PLA",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "speed": [30, 80],
+    "density": 1.24
+   },
+   "specSource": "https://3dfilament.com.ua/ua/p1255408541-pla-pla-plastik.html",
+   "colors": [
+    {
+     "name": "бежевий",
+     "hex": ["#a9895b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255408541-pla-pla-plastik.html",
+       "sku": "plabeige"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676969975_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "білий",
+     "hex": ["#f1f1f1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255535307-pla-pla-plastik.html",
+       "sku": "plawhite"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://3dfilament.com.ua/ua/p1495071710-pla-pla-plastik.html",
+       "sku": "plawhite3"
+      }
+     ],
+     "photo": "https://images.prom.ua/3252451663_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "білий (холодний тон)",
+     "hex": ["#f4f0ef"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1892723814-pla-pla-plastik.html",
+       "sku": "whitebluetone"
+      }
+     ],
+     "photo": "https://images.prom.ua/4684503513_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "бірюзовий",
+     "hex": ["#2aa8bd"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255538457-pla-pla-plastik.html",
+       "sku": "platurquoise"
+      }
+     ],
+     "photo": "https://images.prom.ua/2605288665_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "блакитний",
+     "hex": ["#1a8bd0"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255540523-pla-pla-plastik.html",
+       "sku": "plaskyblue"
+      }
+     ],
+     "photo": "https://images.prom.ua/2605291112_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "бордовий",
+     "hex": ["#5d2b37"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255542406-pla-pla-plastik.html",
+       "sku": "plaburgundy"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676976258_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "бронза",
+     "hex": ["#89663c"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255542439-pla-pla-plastik.html",
+       "sku": "plabronze"
+      }
+     ],
+     "photo": "https://images.prom.ua/2605296480_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#d5a404"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255546326-pla-pla-plastik.html",
+       "sku": "playellow"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676979527_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#068927"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255568603-pla-pla-plastik.html",
+       "sku": "plagreen"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676961891_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "золото",
+     "hex": ["#92753f"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1269259055-pla-pla-plastik.html",
+       "sku": "plagold"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676963325_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#604135"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255569129-pla-pla-plastik.html",
+       "sku": "plabrown"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676982904_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#df6101"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255570442-pla-pla-plastik.html",
+       "sku": "plaorange"
+      }
+     ],
+     "photo": "https://images.prom.ua/2605361223_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#da5188"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255571627-pla-pla-plastik.html",
+       "sku": "plapink"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676985145_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "салатовий",
+     "hex": ["#57b606"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255574829-pla-pla-plastik.html",
+       "sku": "plalime"
+      }
+     ],
+     "photo": "https://images.prom.ua/4677002108_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "світло-жовтий",
+     "hex": ["#e2cb04"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255546304-pla-pla-plastik.html",
+       "sku": "plaskyyellow"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676958497_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "синій",
+     "hex": ["#025dc2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255577098-pla-pla-plastik.html",
+       "sku": "plablue"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676973469_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#727574"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255532451-pla-pla-plastik.html",
+       "sku": "plagray"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://3dfilament.com.ua/ua/p2079121905-pla-pla-plastik.html",
+       "sku": "plawgray3"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676967687_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "темно-зелений",
+     "hex": ["#41764e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1269259377-pla-pla-plastik.html"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676961897_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "темно-синій",
+     "hex": ["#221e79"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1269287273-pla-pla-plastik.html",
+       "sku": "plaindigo"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676956030_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "темно-сірий",
+     "hex": ["#64686b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255578794-pla-pla-plastik.html"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://3dfilament.com.ua/ua/p2096264887-pla-pla-plastik.html",
+       "sku": "pladarkgray3"
+      }
+     ],
+     "photo": "https://images.prom.ua/4677005201_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "теракотовий",
+     "hex": ["#d07037"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1269288538-pla-pla-plastik.html",
+       "sku": "platerracotta"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676959941_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#9e4fca"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255582929-pla-pla-plastik.html",
+       "sku": "plaviolet"
+      }
+     ],
+     "photo": "https://images.prom.ua/4677006284_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#2d630c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1291846156-pla-pla-plastik.html",
+       "sku": "plakhaki"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://3dfilament.com.ua/ua/p2190796479-pla-pla-plastik.html",
+       "sku": "plakhaki3"
+      }
+     ],
+     "photo": "https://images.prom.ua/2720920308_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#c10b10"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255584135-pla-pla-plastik.html",
+       "sku": "plared"
+      }
+     ],
+     "photo": "https://images.prom.ua/4677007717_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#232627"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255585437-pla-pla-plastik.html",
+       "sku": "plablack"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://3dfilament.com.ua/ua/p1495059648-pla-pla-plastik.html",
+       "sku": "plablack3"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676936166_w500_h500_pla-pla-plastik.jpg"
+    }
+   ]
+  },
+  {
+   "id": "3dfilament-pla-clear",
+   "name": "PLA Clear",
+   "material": "PLA",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "speed": [30, 80],
+    "density": 1.24
+   },
+   "specSource": "https://3dfilament.com.ua/ua/p1255571858-pla-pla-plastik.html",
+   "colors": [
+    {
+     "name": "прозорий",
+     "hex": ["#f9f2da"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1255571858-pla-pla-plastik.html",
+       "sku": "platransparent"
+      }
+     ],
+     "photo": "https://images.prom.ua/2605365175_w500_h500_pla-pla-plastik.jpg"
+    }
+   ]
+  },
+  {
+   "id": "3dfilament-pla-metallic",
+   "name": "PLA Metallic",
+   "material": "PLA",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "speed": [30, 80],
+    "density": 1.24
+   },
+   "specSource": "https://3dfilament.com.ua/ua/p1378724094-pla-pla-plastik.html",
+   "colors": [
+    {
+     "name": "перламутр",
+     "hex": ["#e9dfc9"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1500338513-pla-pla-plastik.html",
+       "sku": "plabeige_pearl"
+      }
+     ],
+     "photo": "https://images.prom.ua/3402611996_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "рожевий перламутр",
+     "hex": ["#f9938b"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1497202791-pla-pla-plastik.html",
+       "sku": "plapinkpearl"
+      }
+     ],
+     "photo": "https://images.prom.ua/3393877842_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "синій металік",
+     "hex": ["#325169"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://3dfilament.com.ua/ua/p1378724094-pla-pla-plastik.html",
+       "sku": "plabluebutterfly"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676953696_w500_h500_pla-pla-plastik.jpg"
+    },
+    {
+     "name": "сірий металік",
+     "hex": ["#292b2c"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1444824169-pla-pla-plastik.html",
+       "sku": "plagraybutterfly"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://3dfilament.com.ua/ua/p2126134512-pla-pla-plastik.html",
+       "sku": "plagraym3"
+      }
+     ],
+     "photo": "https://images.prom.ua/4676948393_w500_h500_pla-pla-plastik.jpg"
+    }
+   ]
+  },
+  {
+   "id": "3dfilament-pla-transition",
+   "name": "PLA Transition",
+   "material": "PLA",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "speed": [30, 80],
+    "density": 1.24
+   },
+   "specSource": "https://3dfilament.com.ua/ua/p1864287850-pla-pla-plastik.html",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://3dfilament.com.ua/ua/p1864287850-pla-pla-plastik.html",
+       "sku": "pla_gradient"
+      }
+     ],
+     "photo": "https://images.prom.ua/4680355048_w500_h500_pla-pla-plastik.jpg"
+    }
+   ]
+  }
+ ]
+}

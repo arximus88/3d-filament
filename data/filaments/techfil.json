@@ -1,0 +1,471 @@
+{
+ "brand": "Techfil",
+ "storeId": "techfil",
+ "site": "https://techfil.com.ua",
+ "country": "UA",
+ "checkedAt": "2026-12-30",
+ "lines": [
+  {
+   "id": "techfil-abs",
+   "name": "ABS",
+   "material": "ABS",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [260, 280],
+    "bedTemp": [90, 110],
+    "speed": [40, 80],
+    "fan": [0, 30],
+    "enclosure": "required",
+    "density": 1.05,
+    "tensile": 49,
+    "flexuralStrength": 69,
+    "flexuralModulus": 2570,
+    "izodNotched": 235,
+    "hdt045": 95,
+    "hdt18": 80,
+    "vicat": 100,
+    "maxUseTemp": 85,
+    "maxFlow": 17,
+    "drying": {
+     "temp": [75, 75],
+     "hours": [4, 6]
+    },
+    "resin": "LG Chem ABS HP171",
+    "bambuProfile": "https://raw.githubusercontent.com/pliskovskyi/rozetka/main/profiles/Techfil%20ABS%20171.bbsflmt"
+   },
+   "specSource": "https://techfil.com.ua/abs171-1000-black/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f0f0f2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/abs171-1000-white/",
+       "sku": "ABS171-1000-WHITE"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/38/1364x1800l80mc0/73007148984375.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#81838e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/abs171-1000-grey/",
+       "sku": "ABS171-1000-GREY"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/44/1364x1800l80mc0/81916278371297.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1f212b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/abs171-1000-black/",
+       "sku": "ABS171-1000-BLACK"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/21/1364x1800l80mc0/88698108144366.webp"
+    }
+   ]
+  },
+  {
+   "id": "techfil-abs-transition",
+   "name": "ABS Transition",
+   "material": "ABS",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [260, 280],
+    "bedTemp": [90, 110],
+    "speed": [40, 80],
+    "fan": [0, 30],
+    "enclosure": "required",
+    "density": 1.05,
+    "tensile": 49,
+    "flexuralStrength": 69,
+    "flexuralModulus": 2570,
+    "izodNotched": 235,
+    "hdt045": 95,
+    "hdt18": 80,
+    "vicat": 100,
+    "maxUseTemp": 85,
+    "maxFlow": 17,
+    "drying": {
+     "temp": [75, 75],
+     "hours": [4, 6]
+    },
+    "resin": "LG Chem ABS HP171",
+    "bambuProfile": "https://raw.githubusercontent.com/pliskovskyi/rozetka/main/profiles/Techfil%20ABS%20171.bbsflmt"
+   },
+   "specSource": "https://techfil.com.ua/abs171-1000-transit/",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/abs171-1000-transit/",
+       "sku": "ABS171-1000-TRANSIT"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/45/1364x1800l80mc0/16423571897779.webp"
+    }
+   ]
+  },
+  {
+   "id": "techfil-asa",
+   "name": "ASA",
+   "material": "ASA",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [270, 285],
+    "bedTemp": [90, 110],
+    "speed": [40, 80],
+    "fan": [0, 30],
+    "enclosure": "required",
+    "density": 1.07,
+    "tensile": 49,
+    "flexuralStrength": 80,
+    "flexuralModulus": 2300,
+    "izodNotched": 180,
+    "hdt045": 96,
+    "hdt18": 86,
+    "vicat": 95,
+    "maxUseTemp": 85,
+    "maxFlow": 17,
+    "drying": {
+     "temp": [75, 75],
+     "hours": [4, 6]
+    },
+    "resin": "LG ASA LI912",
+    "bambuProfile": "https://raw.githubusercontent.com/pliskovskyi/rozetka/main/profiles/Techfil%20ASA%20912.bbsflmt"
+   },
+   "specSource": "https://techfil.com.ua/asa912-1000-black/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f5f2ec"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/asa912-1000-white/",
+       "sku": "ASA912-1000-WHITE"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/1/1364x1800l80mc0/asa912-1000-white-98897588624753.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#a7accb"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/asa912-1000-grey/",
+       "sku": "ASA912-1000-GREY"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/2/1364x1800l80mc0/37497275134735.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#2b2d3a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/asa912-1000-black/",
+       "sku": "ASA912-1000-BLACK"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/44/1364x1800l80mc0/28820677711140.webp"
+    }
+   ]
+  },
+  {
+   "id": "techfil-asa-transition",
+   "name": "ASA Transition",
+   "material": "ASA",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [270, 285],
+    "bedTemp": [90, 110],
+    "speed": [40, 80],
+    "fan": [0, 30],
+    "enclosure": "required",
+    "density": 1.07,
+    "tensile": 49,
+    "flexuralStrength": 80,
+    "flexuralModulus": 2300,
+    "izodNotched": 180,
+    "hdt045": 96,
+    "hdt18": 86,
+    "vicat": 95,
+    "maxUseTemp": 85,
+    "maxFlow": 17,
+    "drying": {
+     "temp": [75, 75],
+     "hours": [4, 6]
+    },
+    "resin": "LG ASA LI912",
+    "bambuProfile": "https://raw.githubusercontent.com/pliskovskyi/rozetka/main/profiles/Techfil%20ASA%20912.bbsflmt"
+   },
+   "specSource": "https://techfil.com.ua/asa912-1000-transit/",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/asa912-1000-transit/",
+       "sku": "ASA912-1000-TRANSIT"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/3/1364x1800l80mc0/19084209018882.webp"
+    }
+   ]
+  },
+  {
+   "id": "techfil-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [240, 270],
+    "bedTemp": [60, 80],
+    "speed": [40, 150],
+    "fan": [0, 90],
+    "enclosure": "no",
+    "density": 1.29,
+    "tensile": 52,
+    "youngModulus": 2100,
+    "elongation": 120,
+    "glassTransition": 80,
+    "hdt": 70,
+    "maxUseTemp": 65,
+    "maxFlow": 30,
+    "drying": {
+     "temp": [65, 65],
+     "hours": [4, 6]
+    },
+    "resin": "Selenis Bondz GG074",
+    "bambuProfile": "https://raw.githubusercontent.com/pliskovskyi/rozetka/main/profiles/Techfil%20PETG%20074.bbsflmt"
+   },
+   "specSource": "https://techfil.com.ua/petg074-1000-black/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#eff0f4"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/petg074-1000-white/",
+       "sku": "PETG074-1000-WHITE"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/33/1364x1800l80mc0/89537942805321.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#dbd026"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/petg074-1000-yellow/",
+       "sku": "PETG074-1000-YELLOW"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/41/1364x1800l80mc0/34949643084136.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#5b5f56"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/petg074-1000-green/",
+       "sku": "PETG074-1000-GREEN"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/43/1364x1800l80mc0/90018713202263.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#855041"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/petg074-1000-brown/",
+       "sku": "PETG074-1000-BROWN"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/42/1364x1800l80mc0/65592338497555.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#3c34aa"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/petg074-1000-blue/",
+       "sku": "PETG074-1000-BLUE"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/39/1364x1800l80mc0/58958291133250.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#8a8dac"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/petg074-1000-grey/",
+       "sku": "PETG074-1000-GREY"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/32/1364x1800l80mc0/71368710968868.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#f11c23"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/petg074-1000-red/",
+       "sku": "PETG074-1000-RED"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/35/1364x1800l80mc0/78803110955357.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#282a35"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/petg074-1000-black/",
+       "sku": "PETG074-1000-BLACK"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://techfil.com.ua/petg074-3000-black/",
+       "sku": "PETG074-3000-BLACK"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/14/1364x1800l80mc0/98639967177840.webp"
+    }
+   ]
+  },
+  {
+   "id": "techfil-petg-clear",
+   "name": "PETG Clear",
+   "material": "PETG",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [240, 270],
+    "bedTemp": [60, 80],
+    "speed": [40, 150],
+    "fan": [0, 90],
+    "enclosure": "no",
+    "density": 1.29,
+    "tensile": 52,
+    "youngModulus": 2100,
+    "elongation": 120,
+    "glassTransition": 80,
+    "hdt": 70,
+    "maxUseTemp": 65,
+    "maxFlow": 30,
+    "drying": {
+     "temp": [65, 65],
+     "hours": [4, 6]
+    },
+    "resin": "Selenis Bondz GG074",
+    "bambuProfile": "https://raw.githubusercontent.com/pliskovskyi/rozetka/main/profiles/Techfil%20PETG%20074.bbsflmt"
+   },
+   "specSource": "https://techfil.com.ua/petg074-1000-natural/",
+   "colors": [
+    {
+     "name": "натуральний прозорий",
+     "hex": ["#edf0e7"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/petg074-1000-natural/",
+       "sku": "PETG074-1000-NATURAL"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/34/1364x1800l80mc0/34800003152017.webp"
+    }
+   ]
+  },
+  {
+   "id": "techfil-petg-transition",
+   "name": "PETG Transition",
+   "material": "PETG",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [240, 270],
+    "bedTemp": [60, 80],
+    "speed": [40, 150],
+    "fan": [0, 90],
+    "enclosure": "no",
+    "density": 1.29,
+    "tensile": 52,
+    "youngModulus": 2100,
+    "elongation": 120,
+    "glassTransition": 80,
+    "hdt": 70,
+    "maxUseTemp": 65,
+    "maxFlow": 30,
+    "drying": {
+     "temp": [65, 65],
+     "hours": [4, 6]
+    },
+    "resin": "Selenis Bondz GG074",
+    "bambuProfile": "https://raw.githubusercontent.com/pliskovskyi/rozetka/main/profiles/Techfil%20PETG%20074.bbsflmt"
+   },
+   "specSource": "https://techfil.com.ua/petg074-1000-transit/",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://techfil.com.ua/petg074-1000-transit/",
+       "sku": "PETG074-1000-TRANSIT"
+      }
+     ],
+     "photo": "https://techfil.com.ua/content/images/37/1364x1800l80mc0/18456402924260.webp"
+    }
+   ]
+  }
+ ]
+}

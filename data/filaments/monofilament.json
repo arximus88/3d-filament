@@ -1,0 +1,4722 @@
+{
+ "brand": "Monofilament",
+ "storeId": "monofilament",
+ "site": "https://monofilament.com.ua",
+ "country": "UA",
+ "checkedAt": "2026-12-30",
+ "lines": [
+  {
+   "id": "monofilament-abs",
+   "name": "ABS",
+   "material": "ABS",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [230, 240],
+    "bedTemp": [100, 110],
+    "cooling": "off",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-bezhevij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "бежевий",
+     "hex": ["#fceeb1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-bezhevij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-beige-700-700-mf-300x300.webp"
+    },
+    {
+     "name": "білий",
+     "hex": ["#f2f2ef"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-bilij-o175mm-vaga075kg1"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-bilij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-white-700-700-mf-2022-300x300.webp"
+    },
+    {
+     "name": "бірюзовий",
+     "hex": ["#088da1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-biryuzovij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-green-blue700-700-mf-2022-300x300.webp"
+    },
+    {
+     "name": "блакитний",
+     "hex": ["#3ab9ee"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-golubij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-light-blue-mf-2022-300x300.webp"
+    },
+    {
+     "name": "вишневий",
+     "hex": ["#bc1722"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-vishnevij-o175mm-vaga075kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-cherry-700-700-mf-2022-300x300.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#ffea06"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-zhovtij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-yellow-700-700-mf-2022-300x300.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#06992f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-zelenij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-green-700-700-mf-2022-300x300.webp"
+    },
+    {
+     "name": "золото",
+     "hex": ["#e9aa40"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-zolotij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-gold-700-700-mf-2022-300x300.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#6d3c31"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-korichnevij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-brown-700-700-mf-2022-300x300.webp"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#f2efe2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-naturalnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-naturalnij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-naturalnij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-nature-700-700-mf-2022-300x300.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#fd6507"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-pomaranchevij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-orange-700-700-mf-2022-300x300.webp"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#fb619d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-rozhevij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-pink-700-700-mf-2022-300x300.webp"
+    },
+    {
+     "name": "салатовий",
+     "hex": ["#6eda10"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-salatovij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-light-green-700-700-mono-2022-300x300.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#2c5ab8"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-sinij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-blue-300x300.webp"
+    },
+    {
+     "name": "темно-зелений",
+     "hex": ["#2b4b3b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-temno-zelenij-o175mm-ves075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-dark-green-700-700-L-300x300.webp"
+    },
+    {
+     "name": "темно-сірий",
+     "hex": ["#666768"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-temno-sirij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-temno-sirij-o175mm-vaga25kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-dark-grey-700-700-2-300x300.webp"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#7543bd"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-fioletovij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-violet-700-700-mono-2022-300x300.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#ea0a07"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-chervonij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-red-700-700-mono-2022-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1c1e1c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-chornij-o175mm-vaga10kg-1302"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-chornij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-black-700-700-2-300x300.gif"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-abs-metallic",
+   "name": "ABS Metallic",
+   "material": "ABS",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [230, 240],
+    "bedTemp": [100, 110],
+    "cooling": "off",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-metalik-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "металік",
+     "hex": ["#7f8389"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-metalik-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-metalik-o175mm-vagas25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-metlic-700-700-mf-2022-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-abs-transition",
+   "name": "ABS Transition",
+   "material": "ABS",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [230, 240],
+    "bedTemp": [100, 110],
+    "cooling": "off",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-perehidnij-kolir-o175mm-vaga075kg1",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-perehidnij-kolir-o175mm-vaga075kg1"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs/abs-perehidnij-kolir-o175mm-vaga25kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Tsveta/PLA-perehid-colors-500-500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-abs-pro",
+   "name": "ABS-PRO",
+   "material": "ABS-PRO",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [200, 215],
+    "bedTemp": [80, 90],
+    "speed": [30, 80],
+    "density": 1.07,
+    "tensile": 33,
+    "elongation": 7,
+    "flexuralModulus": 1500,
+    "impactUnnotched": 196
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-haki-o175mm-vaga075kg",
+   "specNote": "На сторінках окремих кольорів інші температури сопла: 210–220 °C",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f1f2f0"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-bilij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-bilij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-bilij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-white-700-700-300x300.webp"
+    },
+    {
+     "name": "графіт",
+     "hex": ["#4d5054"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-grafitovij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-grafitovij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-grafitovij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-pro-graphite-700-700-300x300.webp"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#b1b1b2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-svitlo-sirij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-svitlo-sirij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-svitlo-sirij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABSpro-light-grey-300x300.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#706b3b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-haki-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-haki-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-haki-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS-jpg/ABS-haki-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1d1d1f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-chornij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-chornij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-black-700-700-2-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-abs-pro-cf",
+   "name": "ABS-PRO CF",
+   "material": "ABS-PRO",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#1d1d1f"],
+     "hexSource": "photo",
+     "finish": "cf",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/abs-pro-ccf-carbon-fiber-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/abs-pro-ccf-carbon-fiber-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/abs-pro-ccf-carbon-fiber-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-black-700-700-2-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-abs-pro-gf",
+   "name": "ABS-PRO GF",
+   "material": "ABS-PRO",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#2d2c34"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/abs-pro-cgf-glass-fiber-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/abs-pro-cgf-glass-fiber-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/ABS-pro-CGF-blacf-750gr-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-abs-pro-transition",
+   "name": "ABS-PRO Transition",
+   "material": "ABS-PRO",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [200, 215],
+    "bedTemp": [80, 90],
+    "speed": [30, 80],
+    "density": 1.07,
+    "tensile": 33,
+    "elongation": 7,
+    "flexuralModulus": 1500,
+    "impactUnnotched": 196
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-haki-o175mm-vaga075kg",
+   "specNote": "Режими звичайної лінійки ABS-PRO: окремих для цієї серії виробник не дає",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-perehidnij-kolir-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-perehidnij-kolir-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-pro/abs-pro-perehidnij-kolir-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/elastan-perehid-colors-500-500-500x500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-abs-plus",
+   "name": "ABS+",
+   "material": "ABS+",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [215, 230],
+    "bedTemp": [80, 95],
+    "cooling": "off",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-bezhevij-o175mm-vaga075kg1",
+   "colors": [
+    {
+     "name": "бежевий",
+     "hex": ["#faeeb3"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-bezhevij-o175mm-vaga075kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-beige-700-700-mf-300x300.webp"
+    },
+    {
+     "name": "білий",
+     "hex": ["#f1f2f0"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-bilij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-bilij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-bilij-o175mm-vaga25kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-white-700-700-300x300.webp"
+    },
+    {
+     "name": "блакитний",
+     "hex": ["#6bbbee"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-golubij-o175mm-vaga075kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-light-blue_LL-300x300.webp"
+    },
+    {
+     "name": "вишневий",
+     "hex": ["#a21d27"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-vishnevij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-cherry-700-700-LL-300x300.webp"
+    },
+    {
+     "name": "графіт",
+     "hex": ["#4d5054"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-grafitovij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-grafitovij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-grafitovij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-plus-graphite-300x300.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#fee909"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-zhovtij-o175mm-vaga075kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-yellow-700-700_LL-300x300.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#0a983b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-zelenij-o175mm-vaga075kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-green-700-700-L-300x300.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#59352c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-korichnevij-o175mm-vaga075kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-brown-700-700-2-300x300.webp"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#f4efe4"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-naturalnij-o175mm-vaga075kg1"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-naturalnij-o175mm-vaga10kg1"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-naturalnij-o175mm-vaga25kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-nature-700-700-mf-300x300.gif"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#f0630a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-pomaranchevij-o175mm-vaga075kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-orange-700-700-mf_LL-300x300.webp"
+    },
+    {
+     "name": "салатовий",
+     "hex": ["#96d918"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-salatovij-o175mm-vaga075kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-light-green-700-700-LLL-300x300.webp"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#b3b3b5"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-svitlo-sirij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-svitlo-sirij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-svitlo-sirij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-ligt-grey-700-700-LL-300x300.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#2c5ab8"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-sinij-o175mm-vaga075kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-blue-300x300.webp"
+    },
+    {
+     "name": "темно-зелений",
+     "hex": ["#2c503e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-temno-zelenij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-temno-zelenij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-dark-green-700-700-L-300x300.gif"
+    },
+    {
+     "name": "темно-сірий",
+     "hex": ["#666768"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-temno-sirij-o175mm-vaga075kg1"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-temno-sirij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-temno-sirij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-dark-grey-700-700-2-300x300.webp"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#6945b8"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-fioletovij-o175mm-vaga075kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-violet-700-700-LL-300x300.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#706b3b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-haki-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-haki-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-haki-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-haki-300x300.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#e3100d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-chervonij-o175mm-vaga075kg1"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1404"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-chervonij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-red-700-700-L-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1d1d1f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-chornij-o175mm-vaga075kg1"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-chornij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-chornij-o175mm-vaga25kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-black-700-700-2-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-abs-plus-glow",
+   "name": "ABS+ Glow",
+   "material": "ABS+",
+   "series": "Glow",
+   "specs": {
+    "nozzleTemp": [215, 230],
+    "bedTemp": [80, 95],
+    "cooling": "off",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-fosforescentnij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "фосфоресцентний",
+     "hex": ["#cfdfb1"],
+     "hexSource": "photo",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-fosforescentnij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-plus-lumenic-green700-700-d-n-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-abs-plus-metallic",
+   "name": "ABS+ Metallic",
+   "material": "ABS+",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [215, 230],
+    "bedTemp": [80, 95],
+    "cooling": "off",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-metalik-o175mm-vaga075kg1",
+   "colors": [
+    {
+     "name": "металік",
+     "hex": ["#808388"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-metalik-o175mm-vaga075kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/ABS/ABS-metlic-700-700-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-abs-plus-random",
+   "name": "ABS+ Random",
+   "material": "ABS+",
+   "series": "Random",
+   "specs": {
+    "nozzleTemp": [215, 230],
+    "bedTemp": [80, 95],
+    "cooling": "off",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-bezhevij-o175mm-vaga075kg1",
+   "specNote": "Режими звичайної лінійки ABS+: окремих для цієї серії виробник не дає",
+   "colors": [
+    {
+     "name": "випадковий колір",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "random",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-vipadkovij-kolir-o175mm-vaga075kg1"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-vipadkovij-kolir-o175mm-vaga25kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Tsveta/X-COLOR-ABSPLUS-2-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-abs-plus-transition",
+   "name": "ABS+ Transition",
+   "material": "ABS+",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [215, 230],
+    "bedTemp": [80, 95],
+    "cooling": "off",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-bezhevij-o175mm-vaga075kg1",
+   "specNote": "Режими звичайної лінійки ABS+: окремих для цієї серії виробник не дає",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-perehidnij-kolir-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-perehidnij-kolir-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/abs-plus/abs-perehidnij-kolir-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Tsveta/PLA-perehid-colors-500-500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-asa",
+   "name": "ASA",
+   "material": "ASA",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f1f2f0"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/asa/asa-bilij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/asa/asa-bilij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/ASA-white-700-700-300x300.jpg"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#ebe8da"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/asa/asa-naturalnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/asa/asa-naturalnij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/asa/asa-naturalnij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/ASA-natur-700-700-mf-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#171719"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/asa/asa-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/asa/asa-chornij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/asa/asa-chornij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/ASA-black-700-700-2-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-hips",
+   "name": "HIPS",
+   "material": "HIPS",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [230, 245],
+    "bedTemp": [100, 110],
+    "cooling": "off",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/hips/hips-naturalnij-o175mm-vaga05kg",
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#b9bbb5"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/hips/hips-naturalnij-o175mm-vaga05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/hips/hips-naturalnij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/white_reel-400x300-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-nylon",
+   "name": "Nylon",
+   "material": "Nylon",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [240, 270],
+    "bedTemp": [80, 85],
+    "cooling": "off",
+    "speed": [30, 60]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/nylon1/nylon-perehidnij-o175mm-vaga075kg",
+   "specNote": "Режими звичайної лінійки Nylon Transition: окремих для цієї серії виробник не дає",
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#e7e7e4"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/nylon1/nylon-naturalnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1402"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/Nylon-nature-750g-700-700-mf-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1d1d1f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&path=75_61_80&product_id=1403"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/nylon1/nylon-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1401"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/Nylo-black-750gr-700-700-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-nylon-cf",
+   "name": "Nylon CF",
+   "material": "Nylon",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#212028"],
+     "hexSource": "photo",
+     "finish": "cf",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/nylon-ccf-carbon-fiber-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/nylon-ccf-carbon-fiber-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/Nylon-CCF-black-500gr-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-nylon-gf",
+   "name": "Nylon GF",
+   "material": "Nylon",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [240, 270],
+    "bedTemp": [80, 85],
+    "maxFlow": 8,
+    "chamberTemp": [60, 60],
+    "adhesive": "Monocoat #1 для PEI платформи",
+    "density": 1.14,
+    "tensileXY": 65,
+    "impactUnnotched": 23
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/nylon-cgf-glass-fiber-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#2c2b33"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/nylon-cgf-glass-fiber-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/Nylon-CGF-blacf-750gr-700-700%20-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-nylon-transition",
+   "name": "Nylon Transition",
+   "material": "Nylon",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [240, 270],
+    "bedTemp": [80, 85],
+    "cooling": "off",
+    "speed": [30, 60]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/nylon1/nylon-perehidnij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/nylon1/nylon-perehidnij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/tpu-random-colors-500-500-500x500-500x500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pbt",
+   "name": "PBT",
+   "material": "PBT",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [240, 270],
+    "bedTemp": [80, 100],
+    "speed": [30, 80],
+    "adhesive": "Monocoat #2",
+    "density": 1.14,
+    "tensile": 55
+   },
+   "specSource": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1396",
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#dcddda"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/pbt1/pbt-naturalnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1397"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/Nylon-nature-500g-680-680-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#212028"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/pbt1/pbt-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1396"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/PBT-black-700-700-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pc",
+   "name": "PC",
+   "material": "PC",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [240, 260],
+    "bedTemp": [110, 120],
+    "adhesive": "Monocoat #2",
+    "tensile": 52
+   },
+   "specSource": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1394",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f0f1f2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/pc1/pc-bilij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1395"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/PC-white-700-700%20(1)-300x300.webp"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#ececec"],
+     "hexSource": "photo",
+     "clear": "full",
+     "finish": "translucent",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/pc1/pc-naturalnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1394"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/PC_natural-700-700-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#161616"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/pc1/pc-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1389"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/PC-black-700-700-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pctg",
+   "name": "PCTG",
+   "material": "PCTG",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f0f0f2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pctg1/pctg-bilij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pctg1/pctg-bilij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Standart%20materials/PCTGt-white-700-700-300x300.jpg"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#ececec"],
+     "hexSource": "photo",
+     "clear": "full",
+     "finish": "translucent",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pctg1/pctg-naturalnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pctg1/pctg-naturalnij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Standart%20materials/PCTG_natural-700-700-300x300.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#6f6b3b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pctg1/pctg-haki-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-haki-300x300.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#161616"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pctg1/pctg-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pctg1/pctg-chornij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pctg1/pctg-chornij-o175mm-vaga30kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Standart%20materials/PCTG-black-700-700-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pctg-transition",
+   "name": "PCTG Transition",
+   "material": "PCTG",
+   "series": "Transition",
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pctg1/pctg-perehidnij-kolir-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/asa-perehid-colors-500-500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pet",
+   "name": "PET",
+   "material": "PET",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [255, 270],
+    "bedTemp": [60, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/pet-naturalnij-o175mm-vaga10kg",
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#ececec"],
+     "hexSource": "photo",
+     "clear": "full",
+     "finish": "translucent",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/pet-naturalnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/pet-naturalnij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/PET_natural-700-700-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#161616"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/pet-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/pet-chornij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/PET-black-700-700-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [240, 260],
+    "bedTemp": [70, 80],
+    "cooling": "small-parts",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-bilij-o175mm-vaga075kg",
+   "specNote": "На сторінках окремих кольорів інші температури сопла: 245–260 °C, 235–250 °C",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f0f0f2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-bilij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-bilij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-bilij-o175mm-vaga30kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-white-700-700-300x300.webp"
+    },
+    {
+     "name": "бірюзовий",
+     "hex": ["#088da1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-biryuzovij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-green-blue700-700-mf-300x300.webp"
+    },
+    {
+     "name": "бронза",
+     "hex": ["#a48d58"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-bronza-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-bronza-700-700-300x300.webp"
+    },
+    {
+     "name": "графіт",
+     "hex": ["#525151"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/copet-cg-grafitovij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1400"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1399"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-graphite-2022-500x500-300x300.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#fcef07"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-zhovtij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-zhovtij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-yellow-700-700.-2gif-300x300.gif"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#107736"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-zelenij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-zelenij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET=green-700-700-300x300.webp"
+    },
+    {
+     "name": "койот",
+     "hex": ["#a47e4d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-kojot-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-kojot-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-kojot-o175mm-vaga30kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-coyote-2022-500x500-300x300.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#53281d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-korichnevij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-korichnevij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-brown-700-700-300x300.webp"
+    },
+    {
+     "name": "мідь",
+     "hex": ["#b06c53"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-mid-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-mid-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-copper-700-700-300x300.webp"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#ececec"],
+     "hexSource": "photo",
+     "clear": "full",
+     "finish": "translucent",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-naturalnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-naturalnij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-naturalnij-o175mm-vaga30kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/t_natural-700-700-300x300.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#ff7420"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-pomaranchevij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-pomaranchevij-o175mm-vaga30kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-orange-700-700-mf-2-300x300.webp"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#df4798"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-rozhevij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-pink-700-700.-2gif-300x300.webp"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#b1b1b2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-svitlo-sirij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-svitlo-sirij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-svitlo-sirij-o175mm-vaga30kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/oPET-light-grey-300x300.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#4456c2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-sinij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-sinij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-blue-1-700-700-300x300.gif"
+    },
+    {
+     "name": "темно-сірий",
+     "hex": ["#7e7d84"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-temno-sirij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-temno-sirij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-temno-sirij-o175mm-vaga30kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/oPET-dark-grey-700-700-300x300.webp"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#7e3394"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-fioletovij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-fioletovij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-violet-700-700-300x300.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#706b3b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-haki-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-haki-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-haki-o175mm-vaga30kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-haki-300x300.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#e31b14"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-chervonij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-chervonij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-red-700-700-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#161615"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-chornij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-chornij-o175mm-vaga30kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-black-700-700-300x300.webp"
+    },
+    {
+     "name": "ultra violet",
+     "hex": ["#503092"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-ultra-violet-kolir-2018-napivprozorij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-violet-trasparent-700-700-1-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-petg-clear",
+   "name": "PETG Clear",
+   "material": "PETG",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [220, 250],
+    "bedTemp": [60, 70],
+    "cooling": "small-parts",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-chervonij-napivprozorij-o175mm-vaga075kg",
+   "specNote": "На сторінках окремих кольорів інші температури сопла: 240–260 °C",
+   "colors": [
+    {
+     "name": "жовтий напівпрозорий",
+     "hex": ["#d7e617"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-zhovtij-napivprozorij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-yellow-transparent-700-700-300x300.webp"
+    },
+    {
+     "name": "зелений напівпрозорий",
+     "hex": ["#038203"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-zelenij-napivprozorij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-green-transparen-680-680-300x300.webp"
+    },
+    {
+     "name": "коричневий напівпрозорий",
+     "hex": ["#714338"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-korichnevij-napivprozorij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1412"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-brown-trensparent-300x300.webp"
+    },
+    {
+     "name": "синій напівпрозорий",
+     "hex": ["#0579e4"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-sinij-napivprozorij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1393"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-blue-transparent-700-700-2-300x300.webp"
+    },
+    {
+     "name": "червоний напівпрозорий",
+     "hex": ["#d81806"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-chervonij-napivprozorij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-red-transparent-700-700-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-petg-fr",
+   "name": "PETG FR",
+   "material": "PETG",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#cbc8c0"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/soret-fr-z-antipirenom-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/copet-fr-700-700-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-petg-metallic",
+   "name": "PETG Metallic",
+   "material": "PETG",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [220, 250],
+    "bedTemp": [60, 70],
+    "cooling": "small-parts",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-sinij-perlamutr-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "зелений металік",
+     "hex": ["#327e7e"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-zelenij-metalik-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1390"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-green-metalic-700-700-2-300x300.webp"
+    },
+    {
+     "name": "металік",
+     "hex": ["#80878e"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-metalik-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-metalik-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-metalik-o175mm-vaga30kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET--metalic-700-700-2-300x300.webp"
+    },
+    {
+     "name": "перламутр",
+     "hex": ["#e8e7e1"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-perlamutr-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-white-perl-700-700-300x300.webp"
+    },
+    {
+     "name": "синій металік",
+     "hex": ["#56708b"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-sinij-metalik-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1391"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-blue-metalic-2-300x300.webp"
+    },
+    {
+     "name": "синій перламутр",
+     "hex": ["#7ec1d2"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-sinij-perlamutr-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/copet-blue-perl-700-700-300x300.webp"
+    },
+    {
+     "name": "фіолетовий металік",
+     "hex": ["#3e3176"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-fioletovij-metalik-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1392"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-violet-metalic-700-700-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-petg-multicam",
+   "name": "PETG Multicam",
+   "material": "PETG",
+   "series": "Multicam",
+   "specs": {
+    "nozzleTemp": [240, 260],
+    "bedTemp": [70, 80],
+    "cooling": "small-parts",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-bilij-o175mm-vaga075kg",
+   "specNote": "Режими звичайної лінійки PETG: окремих для цієї серії виробник не дає",
+   "colors": [
+    {
+     "name": "мультикам",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "multi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-multikam-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-multikam-o175mm-vaga30kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/coPET/coPET-multicam-700-700-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-petg-random",
+   "name": "PETG Random",
+   "material": "PETG",
+   "series": "Random",
+   "specs": {
+    "nozzleTemp": [235, 250],
+    "bedTemp": [70, 80],
+    "cooling": "small-parts",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-vipadkovij-kolir-o175mm-vaga-075kg",
+   "colors": [
+    {
+     "name": "випадковий колір",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "random",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-vipadkovij-kolir-o175mm-vaga-075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Tsveta/X-COLOR-COPET-2-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-petg-transition",
+   "name": "PETG Transition",
+   "material": "PETG",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [240, 260],
+    "bedTemp": [70, 80],
+    "cooling": "small-parts",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-bilij-o175mm-vaga075kg",
+   "specNote": "Режими звичайної лінійки PETG: окремих для цієї серії виробник не дає",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-perehidnij-kolir-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-perehidnij-kolir-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/copet/copet-perehidnij-kolir-o175mm-vaga30kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Tsveta/PLA-perehid-colors-500-500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla",
+   "name": "PLA",
+   "material": "PLA",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-indigo-o175mm-vaga075kg",
+   "specNote": "На сторінках окремих кольорів інші температури сопла: 210–245 °C, 210–225 °C",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f0f1f2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-bilij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-bilij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-bilij-o175mm-vaga25kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-white-2022-300x300.webp"
+    },
+    {
+     "name": "бірюзовий",
+     "hex": ["#088da1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-biryuzovij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-biryuzovij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/PLA-green-blue700-700-300x300.webp"
+    },
+    {
+     "name": "блакитний",
+     "hex": ["#75b9e9"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-blakitnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-blakitnij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-light-blue-2022-300x300.webp"
+    },
+    {
+     "name": "бузковий",
+     "hex": ["#a03868"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-buzkovij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-buzkovij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/PLA-lilac680-680-300x300.webp"
+    },
+    {
+     "name": "вишневий",
+     "hex": ["#9b090b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-vishnevij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-cherry-2022-300x300.webp"
+    },
+    {
+     "name": "графіт",
+     "hex": ["#535152"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-grafitovij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-grafitovij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-grafitovij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-graphite-2022-300x300.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#f4d30f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zhovtij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zhovtij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-yellow-2022-300x300.jpg"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#087e39"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zelenij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zelenij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zelenij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-green-2022-300x300.webp"
+    },
+    {
+     "name": "золото",
+     "hex": ["#d2a640"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zolotij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-glod-22-300x300.webp"
+    },
+    {
+     "name": "індиго",
+     "hex": ["#4f2b4f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-indigo-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1338"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-indigo-2022-300x300.webp"
+    },
+    {
+     "name": "койот",
+     "hex": ["#a47e4b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-kojot-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-kojot-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-kojot-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-coyote-2022-300x300.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#79483d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-korichnevij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-korichnevij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-brown-2022-300x300.webp"
+    },
+    {
+     "name": "мідь",
+     "hex": ["#bc6951"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-midnij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/PLA-copper-700-700-mf-300x300.webp"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#ececec"],
+     "hexSource": "photo",
+     "clear": "full",
+     "finish": "translucent",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-naturalnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-naturalnij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-naturalnij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-nature-2022-300x300.webp"
+    },
+    {
+     "name": "оливковий",
+     "hex": ["#7a951a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-olivkovij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-olivkovij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-olivka-2022-300x300.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#fc7906"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-pomaranchevij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-pomaranchevij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-orange-2022-300x300.webp"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#e66e9f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-rozhevij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-rozhevij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-pink-2022-300x300.webp"
+    },
+    {
+     "name": "салатовий",
+     "hex": ["#abdc18"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-salatovij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-salatovij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-salatovij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-salad-2022-300x300.webp"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#adaea7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-svitlo-sirij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-svitlo-sirij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-svitlo-sirij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-light-grey-2022-300x300.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#2e4b9e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-sinij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-sinij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-blue-2022-300x300.webp"
+    },
+    {
+     "name": "темно-сірий",
+     "hex": ["#7a7b78"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-temno-sirij-o175mm-vaga05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-temno-sirij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-temno-sirij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-temno-sirij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-dark-grey-2022-300x300.webp"
+    },
+    {
+     "name": "тілесний",
+     "hex": ["#edad6c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-tilesnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-tilesnij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-bodily-2022-300x300.webp"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#593f89"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fioletovij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fioletovij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-violet-2022-300x300.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#706b3c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-haki-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-haki-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-haki-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/PLA_haki_2022-300x300.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#ce110e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chervonij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chervonij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chervonij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-red-2022-300x300.webp"
+    },
+    {
+     "name": "чорне золото",
+     "hex": ["#222221"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chorne-zoloto-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-gold-marble-2022-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1c1c1c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chornij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chornij-o175mm-vaga25kg1"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-black-2022-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-chameleon",
+   "name": "PLA Chameleon",
+   "material": "PLA",
+   "series": "Chameleon",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-sinij-hameleon-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "зелений хамелеон",
+     "hex": ["#2d312e"],
+     "hexSource": "photo",
+     "finish": "chameleon",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zelenij-hameleon-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1347"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/PLA-green-chameleon-700-700-300x300.webp"
+    },
+    {
+     "name": "синій хамелеон",
+     "hex": ["#2a282e"],
+     "hexSource": "photo",
+     "finish": "chameleon",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-sinij-hameleon-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1357"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/pla-blue-chameleon-700-700-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-clear",
+   "name": "PLA Clear",
+   "material": "PLA",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fioletovij-napivprozorij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "жовтий напівпрозорий",
+     "hex": ["#c8b803"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zhovtij-napivprozorij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1343"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-yellow-trasparent-2022-300x300.webp"
+    },
+    {
+     "name": "зелений напівпрозорий",
+     "hex": ["#086965"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zelenij-napivprozorij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1345"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-green-transperent-2022-300x300.webp"
+    },
+    {
+     "name": "помаранчевий напівпрозорий",
+     "hex": ["#de6709"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-pomaranchevij-napivprozorij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1354"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-orange-transparent-2022-300x300.webp"
+    },
+    {
+     "name": "рожевий напівпрозорий",
+     "hex": ["#f72474"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-rozhevij-napivprozorij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1364"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-pink-transparent-2022-300x300.webp"
+    },
+    {
+     "name": "синій напівпрозорий",
+     "hex": ["#3854a6"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-sinij-napivprozorij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1356"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-blue-trasparent-2022-300x300.webp"
+    },
+    {
+     "name": "фіолетовий напівпрозорий",
+     "hex": ["#7753a1"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fioletovij-napivprozorij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1359"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-violet-transparent-2022-300x300.webp"
+    },
+    {
+     "name": "червоний напівпрозорий",
+     "hex": ["#b6100c"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chervonij-napivprozorij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1367"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-red-transparent-2020-300x300.webp"
+    },
+    {
+     "name": "чорний напівпрозорий",
+     "hex": ["#4f4e4d"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chornij-napivprozorij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1371"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-black-trasporent-2022-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-duo",
+   "name": "PLA Duo",
+   "material": "PLA",
+   "series": "Duo",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-indigo-o175mm-vaga075kg",
+   "specNote": "Режими звичайної лінійки PLA: окремих для цієї серії виробник не дає",
+   "colors": [
+    {
+     "name": "дуоколір білий-синій пастель",
+     "hex": ["#f1f1f1", "#2e4b9e"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-duokolir-bilij-sinij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/plaweb-blue-white-840-840-s-300x300.jpg"
+    },
+    {
+     "name": "дуоколір білий-чорний",
+     "hex": ["#f1f1f1", "#1a1a1a"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-duokolir-bilij-chornij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/pla-duo-filament-white-black-800-800-size-300x300.jpg"
+    },
+    {
+     "name": "дуоколір оливковий-рожевий",
+     "hex": ["#7a951a", "#e66e9f"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1407"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1408"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-duokolir-olivkovij-rozhevij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/PLA-PINK-OLIVA-WEB-700-700-300x300.jpg"
+    },
+    {
+     "name": "дуоколір помаранчевий-фіолетовий",
+     "hex": ["#fc7906", "#593f89"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-duokolir-pomaranchevij-fioletovij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/pla-duo-orange-violet-700-700-300x300.jpg"
+    },
+    {
+     "name": "дуоколір червоний-зелений пастель",
+     "hex": ["#f59777", "#a9dcda"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1409"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-duokolir-chervonij-zelenij-pastel-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/products/PLA-duo/MG_7770_web_1000_close-300x300.webp"
+    },
+    {
+     "name": "дуоколір чорний-жовтий",
+     "hex": ["#1a1a1a", "#f4d30f"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-duokolir-chornij-zhovtij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/pla-duo-black-yellow-size-700-700-300x300.jpg"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-glow",
+   "name": "PLA Glow",
+   "material": "PLA",
+   "series": "Glow",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fosforescentnij-zelenij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "фосфоресцентний блакитний",
+     "hex": ["#cedada"],
+     "hexSource": "photo",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fosforescentnij-blakitnij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-blue-lumenic-2022-300x300.webp"
+    },
+    {
+     "name": "фосфоресцентний зелений",
+     "hex": ["#cfdfb1"],
+     "hexSource": "photo",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fosforescentnij-zelenij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fosforescentnij-zelenij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fosforescentnij-zelenij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/pla-lumenic-green-2022-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-gradient",
+   "name": "PLA Gradient",
+   "material": "PLA",
+   "series": "Gradient",
+   "specs": {
+    "nozzleTemp": [210, 245],
+    "bedTemp": [60, 70],
+    "maxFlow": 16,
+    "chamberTemp": [25, 30],
+    "adhesive": "Monocoat #1",
+    "density": 1.24,
+    "tensile": 51,
+    "elongation": 5,
+    "tensileXY": 45,
+    "hdt045": 48,
+    "youngModulus": 2300,
+    "impactUnnotched": 13
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-gradiyent-naturalnij-sinij-metalik-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "градієнт натуральний-синій металік",
+     "hex": ["#adadad", "#1f4fbf"],
+     "hexSource": "parts",
+     "finish": "gradient",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-gradiyent-naturalnij-sinij-metalik-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-gradient_nature-blue-metalic-2022-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-iron",
+   "name": "PLA Iron",
+   "material": "PLA",
+   "series": "Iron",
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "залізо",
+     "hex": ["#5b5956"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/pla-cfe-zalizo-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Tsveta/PLA-CFE-composit-300x300.jpg"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-marble",
+   "name": "PLA Marble",
+   "material": "PLA",
+   "series": "Marble",
+   "specs": {
+    "nozzleTemp": [210, 245],
+    "bedTemp": [60, 70],
+    "maxFlow": 16,
+    "chamberTemp": [25, 30],
+    "adhesive": "Monocoat #1",
+    "density": 1.24,
+    "tensile": 51,
+    "elongation": 5,
+    "tensileXY": 45,
+    "hdt045": 48,
+    "youngModulus": 2300,
+    "impactUnnotched": 13
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-bilij-marmur-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "білий мармур",
+     "hex": ["#f0f1f2"],
+     "hexSource": "photo",
+     "finish": "marble",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-bilij-marmur-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-white-marble-2022-300x300.webp"
+    },
+    {
+     "name": "червоний мармур",
+     "hex": ["#e7d1d6"],
+     "hexSource": "photo",
+     "finish": "marble",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chervonij-marmur-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-red-marble-2022-300x300.webp"
+    },
+    {
+     "name": "чорний мармур",
+     "hex": ["#313132"],
+     "hexSource": "photo",
+     "finish": "marble",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chornij-marmur-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-black-marble-2022-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-matte",
+   "name": "PLA Matte",
+   "material": "PLA",
+   "series": "Matte",
+   "specs": {
+    "nozzleTemp": [210, 230],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-matovij-chervonij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "матовий червоний",
+     "hex": ["#de3441"],
+     "hexSource": "photo",
+     "finish": "matte",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-matovij-chervonij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-red-mate-2022-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-metallic",
+   "name": "PLA Metallic",
+   "material": "PLA",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-perlamutr-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "металік",
+     "hex": ["#87888c"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-metalik-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-metalik-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-metalik-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-metalik-2022-300x300.webp"
+    },
+    {
+     "name": "металік напівпрозорий",
+     "hex": ["#9c9ba3"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-metalik-napivprozorij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1353"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-metalic-tranparent-2022-300x300.webp"
+    },
+    {
+     "name": "перламутр",
+     "hex": ["#dcd8ca"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-perlamutr-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-perlamutr-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-pearl-2022-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-multicam",
+   "name": "PLA Multicam",
+   "material": "PLA",
+   "series": "Multicam",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-indigo-o175mm-vaga075kg",
+   "specNote": "Режими звичайної лінійки PLA: окремих для цієї серії виробник не дає",
+   "colors": [
+    {
+     "name": "мультикам",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "multi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-multikam-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/multikam-o175mm-vaga1kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-multikam-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/Pl-multicam-700-700-mf-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-neon",
+   "name": "PLA Neon",
+   "material": "PLA",
+   "series": "Neon",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-rozhevij-neonovij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "жовтий неоновий",
+     "hex": ["#f6e919"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zhovtij-neonovij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-yellow-neon-2022-300x300.webp"
+    },
+    {
+     "name": "зелений неоновий",
+     "hex": ["#02bf0f"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zelenij-neonovij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA/PLA-greenneon-700-700-mf-2022jpg-300x300.webp"
+    },
+    {
+     "name": "помаранчевий неоновий",
+     "hex": ["#ff7904"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-pomaranchevij-neonovij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1355"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/PLA-orange-neon-700-700-mf-2022-300x300.webp"
+    },
+    {
+     "name": "рожевий неоновий",
+     "hex": ["#d32967"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-rozhevij-neonovij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1365"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-pink-fluer-2022-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-pastel",
+   "name": "PLA Pastel",
+   "material": "PLA",
+   "series": "Pastel",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chervonij-pastelnij-o175mm-vaga10kg",
+   "colors": [
+    {
+     "name": "пастельний жовтий",
+     "hex": ["#f2de62"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zhovtij-pastelnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zhovtij-pastelnij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-pastel-yellow-2022-300x300.webp"
+    },
+    {
+     "name": "пастельний зелений",
+     "hex": ["#a9dcda"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zelenij-pastelnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-zelenij-pastelnij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-green-pastel-2022-300x300.webp"
+    },
+    {
+     "name": "пастельний помаранчевий",
+     "hex": ["#fbbb3a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-pomaranchevij-pastelnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-pomaranchevij-pastelnij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-orange-pastael-2022-300x300.webp"
+    },
+    {
+     "name": "пастельний рожевий",
+     "hex": ["#f1b1c7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-rozhevij-pastelnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-rozhevij-pastelnij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-pink-pastel-2022-300x300.webp"
+    },
+    {
+     "name": "пастельний синій",
+     "hex": ["#bbceea"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-sinij-pastelnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-sinij-pastelnij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-blue-pastel-2022-300x300.webp"
+    },
+    {
+     "name": "пастельний фіолетовий",
+     "hex": ["#cfadd7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fioletovij-pastelnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fioletovij-pastelnij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-violet-pastel-2022-300x300.webp"
+    },
+    {
+     "name": "пастельний червоний",
+     "hex": ["#f59777"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chervonij-pastelnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-chervonij-pastelnij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-red-pastel-2022-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-photochromic",
+   "name": "PLA Photochromic",
+   "material": "PLA",
+   "series": "Photochromic",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fotohromnij-rozhevo-fioletovij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "фотохромний рожево-фіолетовий",
+     "hex": ["#ddacaa", "#cab3fe"],
+     "hexSource": "photo",
+     "finish": "photochromic",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-fotohromnij-rozhevo-fioletovij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/PLA-photohrom--750-750-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-thermochromic",
+   "name": "PLA Thermochromic",
+   "material": "PLA",
+   "series": "Thermochromic",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-termohromnij-fioletovo-rozhevij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "термохромний фіолетово-рожевий",
+     "hex": ["#5c438d", "#b48db9"],
+     "hexSource": "photo",
+     "finish": "thermochromic",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-termohromnij-fioletovo-rozhevij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/PLA-termohrom-pink-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-transition",
+   "name": "PLA Transition",
+   "material": "PLA",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [210, 245],
+    "bedTemp": [60, 70],
+    "maxFlow": 16,
+    "chamberTemp": [25, 30],
+    "adhesive": "Monocoat #1",
+    "density": 1.24,
+    "tensile": 51,
+    "elongation": 5,
+    "tensileXY": 45,
+    "hdt045": 48,
+    "youngModulus": 2300,
+    "impactUnnotched": 13
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-marmur-perehidnij-o175mm-vaga075kg",
+   "specNote": "На сторінках окремих кольорів інші температури сопла: 200–220 °C",
+   "colors": [
+    {
+     "name": "мармур перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-marmur-perehidnij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA/tpla-perehid-colors-500-500-300x300.webp"
+    },
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-perehidnij-kolir-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-perehidnij-kolir-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla/pla-perehidnij-kolir-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Tsveta/PLA-perehid-colors-500-500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-wood",
+   "name": "PLA Wood",
+   "material": "PLA",
+   "series": "Wood",
+   "specs": {
+    "nozzleTemp": [230, 240],
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/pla-wood-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "дерево",
+     "hex": ["#d2ae7e"],
+     "hexSource": "photo",
+     "finish": "wood",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/pla-wood-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/PLA_wood-680-680-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-flex",
+   "name": "PLA-FLEX",
+   "material": "PLA-FLEX",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [210, 230],
+    "bedTemp": [60, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla-flex/pla-ht-chornij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#ececec"],
+     "hexSource": "photo",
+     "clear": "full",
+     "finish": "translucent",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla-flex/pla-ht-naturalnij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLAHT/PLA-HT-nature-2022-300x300.webp"
+    },
+    {
+     "name": "темно-сірий",
+     "hex": ["#7a7b77"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla-flex/pla-ht-temno-sirij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLAHT/PLA-HT-dark-grey-2022-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1c1c1c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla-flex/pla-ht-chornij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/PLA_black_075kg_2022-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pla-lw",
+   "name": "PLA-LW",
+   "material": "PLA-LW",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [240, 240],
+    "flowRatio": 0.7,
+    "bedTemp": [50, 70],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla-lw/pla-lw-sirij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "сірий",
+     "hex": ["#929594"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla-lw/pla-lw-sirij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla-lw/pla-lw-sirij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA%20jpg/PLA-LW-grey-700-700-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1c1c1c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla-lw/pla-lw-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/standartnye-materialy/pla-lw/pla-lw-chornij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/PLA2022/PLA-black-2022-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-pp",
+   "name": "PP",
+   "material": "PP",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [200, 230],
+    "bedTemp": [110, 120],
+    "cooling": "off",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/rr/pp-naturalnij-o175mm-ves0125kg",
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#dadbd4"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.125,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/rr/pp-naturalnij-o175mm-ves0125kg"
+      },
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/rr/pp-naturalnij-o175mm-ves05kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Tsveta/polypropylene-500-500-mf-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpe-d100",
+   "name": "TPE D100",
+   "material": "TPE",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [230, 260],
+    "bedTemp": [90, 110],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-haki-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f2f2ef"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-bilij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-white-300x300.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#fce80d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-zhovtij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-yellow-300x300.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#0c963b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-zelenij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-green-300x300.webp"
+    },
+    {
+     "name": "койот",
+     "hex": ["#a47e4d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-kojot-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/elastan-coyote-2022-500x500-300x300.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#2b59b7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-sinij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-blue-300x300.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#706b3b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-haki-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-haki-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-haki-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-haki-300x300.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#e2100d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-chervonij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-chervonij-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-red-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1d1d1f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-chornij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-chornij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-chornij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-black-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpe-d100-metallic",
+   "name": "TPE D100 Metallic",
+   "material": "TPE",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [230, 260],
+    "bedTemp": [90, 110],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-haki-o175mm-vaga075kg",
+   "specNote": "Режими звичайної лінійки TPE D100: окремих для цієї серії виробник не дає",
+   "colors": [
+    {
+     "name": "металік",
+     "hex": ["#818488"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-metalik-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-metalik-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-metalik-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-metlic-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpe-d100-transition",
+   "name": "TPE D100 Transition",
+   "material": "TPE",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [230, 260],
+    "bedTemp": [90, 110],
+    "cooling": "on",
+    "speed": [30, 80]
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-perehidnij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-perehidnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-perehidnij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d100-perehidnij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/elastan-perehid-colors-500-500-500x500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpe-d160",
+   "name": "TPE D160",
+   "material": "TPE",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f2f2ef"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d160-bilij-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-white-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1d1d1f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d160-chornij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d160-chornij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-black-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpe-d70",
+   "name": "TPE D70",
+   "material": "TPE",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [230, 260],
+    "bedTemp": [90, 110],
+    "cooling": "on",
+    "speed": [30, 80],
+    "shore": "70D"
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-haki-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f2f2ef"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-bilij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-bilij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-bilij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-white-300x300.webp"
+    },
+    {
+     "name": "койот",
+     "hex": ["#a37d4c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-kojot-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-kojot-o175mm-vaga10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/elastan-coyote-2022-500x500-300x300.jpg"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#b2b2b4"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-svitlo-sirij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-svitlo-sirij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1398"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan70-light-grey-300x300.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#706b3b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-haki-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-haki-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-haki-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-haki-300x300.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1d1d1f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-chornij-d70-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-chornij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-chornij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-black-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpe-d70-cf",
+   "name": "TPE D70 CF",
+   "material": "TPE",
+   "series": null,
+   "specs": {
+    "shore": "70D"
+   },
+   "specSource": null,
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#373a3b"],
+     "hexSource": "photo",
+     "finish": "cf",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/elastan-d70-ccf-carbon-fiber-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/elastan-d70-ccf-carbon-fiber-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/elastan-d70-ccf-carbon-fiber-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/black_reel-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpe-d70-gf",
+   "name": "TPE D70 GF",
+   "material": "TPE",
+   "series": null,
+   "specs": {
+    "shore": "70D"
+   },
+   "specSource": null,
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#2d2c34"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/elastan-d70-cgf-glass-fiber-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1405"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/Elastan-CGF-blacf-750gr-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpe-d70-metallic",
+   "name": "TPE D70 Metallic",
+   "material": "TPE",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [230, 260],
+    "bedTemp": [90, 110],
+    "cooling": "on",
+    "speed": [30, 80],
+    "shore": "70D"
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-metalik-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "металік",
+     "hex": ["#818488"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-metalik-o175mm-vaga075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-metlic-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpe-d70-transition",
+   "name": "TPE D70 Transition",
+   "material": "TPE",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [230, 260],
+    "bedTemp": [90, 110],
+    "cooling": "on",
+    "speed": [30, 80],
+    "shore": "70D"
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-perehidnij-o175mm-vaga075kg",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-perehidnij-o175mm-vaga075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-perehidnij-o175mm-vaga10kg"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/elastan/elastan-d70-perehidnij-o175mm-vaga25kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/elastan-perehid-colors-500-500-500x500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpu-40d",
+   "name": "TPU 40D",
+   "material": "TPU",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [225, 245],
+    "bedTemp": [20, 60],
+    "cooling": "on",
+    "speed": [20, 30],
+    "shore": "40D"
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-naturalnij-o175mm-ves05kg",
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#ececec"],
+     "hexSource": "photo",
+     "clear": "full",
+     "finish": "translucent",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-naturalnij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-naturalnij-o175mm-ves075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU_natural-700-700-300x300.jpg"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#6f6b3b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1410"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Elastan/Elastan-haki-300x300.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1d1d1f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-chornij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-chornij-o175mm-ves075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-chornij-o175mm-ves10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-black-500x500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpu-40d-clear",
+   "name": "TPU 40D Clear",
+   "material": "TPU",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [225, 245],
+    "bedTemp": [20, 60],
+    "cooling": "on",
+    "speed": [20, 30],
+    "shore": "40D"
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-chervonij-napivprozorij-o175mm-ves05kg",
+   "colors": [
+    {
+     "name": "жовтий напівпрозорий",
+     "hex": ["#dcce01"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-zhovtij-napivprozorij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-zhovtij-napivprozorij-o175mm-ves075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-eyllow-300x300.webp"
+    },
+    {
+     "name": "зелений напівпрозорий",
+     "hex": ["#067f5f"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-zelenij-napivprozorij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-zelenij-napivprozorij-o175mm-ves075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-green-300x300.webp"
+    },
+    {
+     "name": "синій напівпрозорий",
+     "hex": ["#086ce6"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-sinij-napivprozorij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-sinij-napivprozorij-o175mm-ves075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-blue-l-300x300.webp"
+    },
+    {
+     "name": "фіолетовий напівпрозорий",
+     "hex": ["#57289c"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-fioletovij-napivprozorij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-fioletovij-napivprozorij-o175mm-ves075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-viollet-700-700-300x300.webp"
+    },
+    {
+     "name": "червоний напівпрозорий",
+     "hex": ["#aa3212"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-chervonij-napivprozorij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-chervonij-napivprozorij-o175mm-ves075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-chervonij-napivprozorij-o175mm-ves10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-red-l-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpu-40d-random",
+   "name": "TPU 40D Random",
+   "material": "TPU",
+   "series": "Random",
+   "specs": {
+    "nozzleTemp": [225, 245],
+    "bedTemp": [20, 60],
+    "cooling": "on",
+    "speed": [20, 30],
+    "shore": "40D"
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-vipadkovij-kolir-o175mm-ves075kg",
+   "colors": [
+    {
+     "name": "випадковий колір",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "random",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-40d-vipadkovij-kolir-o175mm-ves075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/tpu-random-colors-500-500-500x500-500x500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpu-80a",
+   "name": "TPU 80A",
+   "material": "TPU",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [225, 245],
+    "bedTemp": [20, 60],
+    "cooling": "on",
+    "speed": [20, 30],
+    "shore": "80A"
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-80a-chornij-o175mm-ves05kg",
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#1d1d1f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-80a-chornij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-80a-chornij-o175mm-ves075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-black-500x500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpu-90a",
+   "name": "TPU 90A",
+   "material": "TPU",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [225, 245],
+    "bedTemp": [20, 60],
+    "cooling": "on",
+    "speed": [20, 30],
+    "shore": "90A"
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-chornij-o175mm-ves05kg",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#ecf1f5"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-bilij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-bilij-o175mm-ves075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-bilij-o175mm-ves10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU90a-white-300x300.webp"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#ececec"],
+     "hexSource": "photo",
+     "clear": "full",
+     "finish": "translucent",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-naturalnij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-naturalnij-o175mm-ves075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/index.php?route=product/product&product_id=1411"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU_natural-700-700-300x300.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1d1d1f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-chornij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-chornij-o175mm-ves075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-chornij-o175mm-ves10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-black-500x500-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpu-90a-clear",
+   "name": "TPU 90A Clear",
+   "material": "TPU",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [225, 245],
+    "bedTemp": [20, 60],
+    "cooling": "on",
+    "speed": [20, 30],
+    "shore": "90A"
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-fioletovij-napivprozorij-o175mm-ves075kg",
+   "colors": [
+    {
+     "name": "жовтий напівпрозорий",
+     "hex": ["#dcce01"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-zhovtij-napivprozorij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-zhovtij-napivprozorij-o175mm-ves075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-zhovtij-napivprozorij-o175mm-ves10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-eyllow-300x300.webp"
+    },
+    {
+     "name": "зелений напівпрозорий",
+     "hex": ["#067f5f"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-zelenij-napivprozorij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-zelenij-napivprozorij-o175mm-ves075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-green-300x300.webp"
+    },
+    {
+     "name": "синій напівпрозорий",
+     "hex": ["#086ce6"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-sinij-napivprozorij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-sinij-napivprozorij-o175mm-ves075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-blue-l-300x300.webp"
+    },
+    {
+     "name": "фіолетовий напівпрозорий",
+     "hex": ["#57289c"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-fioletovij-napivprozorij-o175mm-ves05kg"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-fioletovij-napivprozorij-o175mm-ves075kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-viollet-700-700-300x300.webp"
+    },
+    {
+     "name": "червоний напівпрозорий",
+     "hex": ["#aa3212"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-chervonij-napivprozorij-o175mm-ves075kg"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-chervonij-napivprozorij-o175mm-ves10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-red-l-300x300.webp"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpu-90a-transition",
+   "name": "TPU 90A Transition",
+   "material": "TPU",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [225, 245],
+    "bedTemp": [20, 60],
+    "cooling": "on",
+    "speed": [20, 30],
+    "shore": "90A"
+   },
+   "specSource": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-chornij-o175mm-ves05kg",
+   "specNote": "Режими звичайної лінійки TPU 90A: окремих для цієї серії виробник не дає",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/tpu/tpu-90a-perehidnij-kolir-o175mm-ves10kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/tpu-random-colors-500-500-500x500-500x500-300x300.jpg"
+    }
+   ]
+  },
+  {
+   "id": "monofilament-tpu-conductive",
+   "name": "TPU Conductive",
+   "material": "TPU",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#1d1d1f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/tpu-conductive-o175mm-10m"
+      },
+      {
+       "weightKg": 0.5,
+       "url": "https://monofilament.com.ua/ua/products/inzhinernye-plastiki/kompozicijni-materiali/tpu-conductive-o175mm-ves05kg"
+      }
+     ],
+     "photo": "https://monofilament.com.ua/image/cache/catalog/Engineering%20materials/TPU-black-500x500-300x300.webp"
+    }
+   ]
+  }
+ ]
+}

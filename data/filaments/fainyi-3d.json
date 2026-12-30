@@ -1,0 +1,667 @@
+{
+ "brand": "Файний 3D",
+ "storeId": "fainyi-3d",
+ "site": "https://fainyi3d.com",
+ "country": "UA",
+ "checkedAt": "2026-12-30",
+ "lines": [
+  {
+   "id": "fainyi-3d-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "бежевий",
+     "hex": ["#ead08f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1927258149-fajnij-petg-copet.html",
+       "sku": "213 coPET_0.850kg_beige"
+      }
+     ],
+     "photo": "https://images.prom.ua/4798414533_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "білий",
+     "hex": ["#f5f3ec"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880228951-fajnij-petg-copet.html",
+       "sku": "201 coPET_0.850 kg_White"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://fainyi3d.com/ua/p1871976192-fajnyj-petg-copet.html",
+       "sku": "221 coPET_3kg_White"
+      }
+     ],
+     "photo": "https://images.prom.ua/4874460014_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "бірюзовий",
+     "hex": ["#006a9a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p2026804147-fajnij-petg-copet.html",
+       "sku": "КоПЕТ бірюзовий"
+      }
+     ],
+     "photo": "https://images.prom.ua/5135586241_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "блакитний",
+     "hex": ["#0064d7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880276370-fajnij-petg-copet.html",
+       "sku": "204 coPET_0.850kg_LBlue"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827518752_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "графіт",
+     "hex": ["#4c4d4c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1931862670-fajnij-petg-copet.html",
+       "sku": "215 coPET_0.850kg_graphit"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://fainyi3d.com/ua/p1980150296-fajnij-petg-copet.html",
+       "sku": "графіт 3 кг"
+      }
+     ],
+     "photo": "https://images.prom.ua/4877805764_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#ecd329"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880276377-fajnij-petg-copet.html",
+       "sku": "210 coPET_0.850kg_Yellow"
+      }
+     ],
+     "photo": "https://images.prom.ua/4812198551_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#007a04"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880276372-fajnij-petg-copet.html",
+       "sku": "205 coPET_0.850kg_Green"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827516560_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#483525"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880276369-fajnij-petg-copet.html",
+       "sku": "211 coPET_0.850kg_Brown"
+      }
+     ],
+     "photo": "https://images.prom.ua/4812182675_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "лимонний",
+     "hex": ["#eeb700"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1931895052-fajnij-petg-copet.html",
+       "sku": "220 coPET_0.850kg_lemon"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827526045_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#fe5600"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880276373-fajnij-petg-copet.html",
+       "sku": "209 coPET_0.850kg_Orange"
+      }
+     ],
+     "photo": "https://images.prom.ua/5089834785_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#e46a9e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880276374-fajnij-petg-copet.html",
+       "sku": "208 coPET_0.850kg_Pink"
+      }
+     ],
+     "photo": "https://images.prom.ua/4812189490_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "синій",
+     "hex": ["#1f47b4"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880276368-fajnij-petg-copet.html",
+       "sku": "203 coPET_0.850kg_Blue"
+      }
+     ],
+     "photo": "https://images.prom.ua/4798363043_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#9c9d92"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880276367-fajnij-petg-copet.html",
+       "sku": "202 coPET_0.850kg_Grey"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://fainyi3d.com/ua/p1881778864-fajnij-petg-copet.html",
+       "sku": "222 coPET_3kg_Grey"
+      }
+     ],
+     "photo": "https://images.prom.ua/4798358927_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "темний",
+     "hex": [],
+     "hexSource": "none",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://fainyi3d.com/ua/p2994783510-fajnyj-petg-copet.html",
+       "sku": "темний"
+      }
+     ]
+    },
+    {
+     "name": "трав'яний",
+     "hex": ["#5ad400"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1931896573-fajnij-petg-copet.html",
+       "sku": "218 coPET_0.850kg_l.green"
+      }
+     ],
+     "photo": "https://images.prom.ua/4969101442_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#9d5bb7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880276375-fajnij-petg-copet.html",
+       "sku": "212 coPET_0.850kg_Purple"
+      }
+     ],
+     "photo": "https://images.prom.ua/4812295440_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#38371a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880276371-fajnij-petg-copet.html",
+       "sku": "206 coPET_0.850kg Khaki"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://fainyi3d.com/ua/p1980149668-fajnij-petg-copet.html",
+       "sku": "хакі 3 кг"
+      }
+     ],
+     "photo": "https://images.prom.ua/4812184442_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#d23e17"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880276376-fajnij-petg-copet.html",
+       "sku": "207 coPET_0.850kg_Red"
+      }
+     ],
+     "photo": "https://images.prom.ua/4798367902_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#2a2925"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1880276366-fajnij-petg-copet.html",
+       "sku": "200 coPET_0.850kg_Black"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://fainyi3d.com/ua/p1881778863-fajnij-petg-copet.html",
+       "sku": "220 coPET_3kg_Black"
+      }
+     ],
+     "photo": "https://images.prom.ua/4798356867_w500_h500_fajnij-petg-copet.jpg"
+    }
+   ]
+  },
+  {
+   "id": "fainyi-3d-petg-clear",
+   "name": "PETG Clear",
+   "material": "PETG",
+   "series": "Clear",
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "прозорий",
+     "hex": ["#f5efe0"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1927259192-fajnij-petg-copet.html",
+       "sku": "214 cоPET_0.850kg_trans"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://fainyi3d.com/ua/p2634297916-fajnij-petg-copet.html",
+       "sku": "прозорий 3 кг"
+      }
+     ],
+     "photo": "https://images.prom.ua/4812212796_w500_h500_fajnij-petg-copet.jpg"
+    }
+   ]
+  },
+  {
+   "id": "fainyi-3d-petg-metallic",
+   "name": "PETG Metallic",
+   "material": "PETG",
+   "series": "Metallic",
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "металік",
+     "hex": ["#6c6d6d"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1931877613-fajnij-petg-copet.html",
+       "sku": "216 coPET_0.850kg_metal"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827522821_w500_h500_fajnij-petg-copet.jpg"
+    },
+    {
+     "name": "перламутр",
+     "hex": ["#f5f2df"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1931894647-fajnij-petg-copet.html",
+       "sku": "217 coPET_0.850kg_pearl"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827589247_w500_h500_fajnij-petg-copet.jpg"
+    }
+   ]
+  },
+  {
+   "id": "fainyi-3d-pla",
+   "name": "PLA",
+   "material": "PLA",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "бежевий",
+     "hex": ["#d8bb80"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1931951602-fajnij-pla-plastik.html",
+       "sku": "113 pla_0,850kg_beige"
+      }
+     ],
+     "photo": "https://images.prom.ua/4812297137_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "білий",
+     "hex": ["#f7f5e6"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1874458784-fajnij-pla-plastik.html",
+       "sku": "101 pla_0,850kg_White"
+      }
+     ],
+     "photo": "https://images.prom.ua/4812262405_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "бірюзовий",
+     "hex": ["#006a9a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1931954938-fajnij-pla-plastik.html",
+       "sku": "119 pla_0.850kg_turquoise"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827551104_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "блакитний",
+     "hex": ["#0064d7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1881789873-fajnij-pla-plastik.html",
+       "sku": "104 pla_0,850kg_LightBlue"
+      }
+     ],
+     "photo": "https://images.prom.ua/5005419523_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "графіт",
+     "hex": ["#676b66"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1931953657-fajnij-pla-plastik.html",
+       "sku": "115 pla_0.850kg_graphitic"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://fainyi3d.com/ua/p1931967169-fajnij-pla-plastik.html",
+       "sku": "125 pla_3kg_graphitic"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827547670_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#f9c200"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1881789878-fajnij-pla-plastik.html",
+       "sku": "110 pla_0,850kg_Yellow"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827541071_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#20811f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1881789874-fajnij-pla-plastik.html",
+       "sku": "105 pla_0,850kg_Green"
+      }
+     ],
+     "photo": "https://images.prom.ua/4812273339_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#4d3e2f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1881789879-fajnij-pla-plastik.html",
+       "sku": "111 pla_0,850kg_Brown"
+      }
+     ],
+     "photo": "https://images.prom.ua/5005422448_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#fe5600"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1881789877-fajnij-pla-plastik.html",
+       "sku": "109 pla_0,850kg_Orange"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827540491_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#fc72a8"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1881789880-fajnij-pla-plastik.html",
+       "sku": "108 pla_0,850kg_Pink"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827541637_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "синій",
+     "hex": ["#1549ca"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1881789872-fajnij-pla-plastik.html",
+       "sku": "103 pla_0,850kg_Blue"
+      }
+     ],
+     "photo": "https://images.prom.ua/4812270278_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#a7aca7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1881789871-fajnij-pla-plastik.html",
+       "sku": "102 pla_0,850kg_Grey"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://fainyi3d.com/ua/p1881793337-fajnij-pla-plastik.html",
+       "sku": "122 pla_3kg_Grey"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827537028_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "трав'яний",
+     "hex": ["#5ad400"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1881789875-fajnij-pla-plastik.html",
+       "sku": "118 pla_0,85kg_LightGreen"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827539220_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#9d5bb7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1881789881-fajnij-pla-plastik.html",
+       "sku": "112 pla_0,850kg_Purple"
+      }
+     ],
+     "photo": "https://images.prom.ua/4812295440_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#42490a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1931954873-fajnij-pla-plastik.html",
+       "sku": "106 pla_0.850k_khaki"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://fainyi3d.com/ua/p1931967644-fajnij-pla-plastik.html",
+       "sku": "126 pla_3kg_khaki"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827549542_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#cc0000"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1881789876-fajnij-pla-plastik.html",
+       "sku": "107 pla_0,850kg_Red"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827539882_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#2e2c25"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1881789870-fajnyj-pla-plastik.html",
+       "sku": "100 pla_0,850kg_Black"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827535995_w500_h500_fajnij-pla-plastik.jpg"
+    }
+   ]
+  },
+  {
+   "id": "fainyi-3d-pla-clear",
+   "name": "PLA Clear",
+   "material": "PLA",
+   "series": "Clear",
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "прозорий",
+     "hex": ["#f8f4d8"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1931952489-fajnij-pla-plastik.html",
+       "sku": "114 pla_0.850kg_прозорий"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827542940_w500_h500_fajnij-pla-plastik.jpg"
+    }
+   ]
+  },
+  {
+   "id": "fainyi-3d-pla-metallic",
+   "name": "PLA Metallic",
+   "material": "PLA",
+   "series": "Metallic",
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "металік",
+     "hex": ["#6c6d6d"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1931955243-fajnij-pla-plastik.html",
+       "sku": "116 pla_0.850kg_metal"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827551829_w500_h500_fajnij-pla-plastik.jpg"
+    },
+    {
+     "name": "перламутр",
+     "hex": ["#f5f2df"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.85,
+       "url": "https://fainyi3d.com/ua/p1931953039-fajnij-pla-plastik.html",
+       "sku": "117 pla_0.850kg_pearl"
+      }
+     ],
+     "photo": "https://images.prom.ua/4827546706_w500_h500_fajnij-pla-plastik.jpg"
+    }
+   ]
+  }
+ ]
+}

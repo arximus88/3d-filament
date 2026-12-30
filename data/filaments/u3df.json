@@ -1,0 +1,1620 @@
+{
+ "brand": "U3DF",
+ "storeId": "u3df",
+ "site": "https://u3df.com.ua/ua/",
+ "country": "UA",
+ "checkedAt": "2026-12-30",
+ "lines": [
+  {
+   "id": "u3df-abs-premium",
+   "name": "ABS Premium",
+   "material": "ABS",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [220, 245]
+   },
+   "specSource": "https://u3df.com.ua/ua/p1403056216-nit-abs-premium.html",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#edf0f6"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p603012776-nit-abs-premium.html",
+       "sku": "0206075"
+      }
+     ],
+     "photo": "https://images.prom.ua/1117294493_w500_h500_nitka-abs-premium.jpg"
+    },
+    {
+     "name": "блакитний",
+     "hex": ["#48dbfe"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p612624735-nit-abs-premium.html",
+       "sku": "0202075"
+      }
+     ],
+     "photo": "https://images.prom.ua/1117299959_w500_h500_nitka-abs-premium.jpg"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#fcea03"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p603013261-nit-abs-premium.html",
+       "sku": "0205075"
+      }
+     ],
+     "photo": "https://images.prom.ua/1117298535_w500_h500_nitka-abs-premium.jpg"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#135e63"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p612622851-nit-abs-premium.html",
+       "sku": "0212750"
+      }
+     ],
+     "photo": "https://images.prom.ua/1117299771_w500_h500_nitka-abs-premium.jpg"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#2a1c0e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p1403056216-nit-abs-premium.html",
+       "sku": "0217075"
+      }
+     ],
+     "photo": "https://images.prom.ua/4380849991_w500_h500_nitka-abs-premium.jpg"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#d1690f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p738033126-nit-abs-premium.html",
+       "sku": "0213050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p738034359-nit-abs-premium.html",
+       "sku": "0213750"
+      }
+     ],
+     "photo": "https://images.prom.ua/1857976201_w500_h500_nitka-abs-premium.jpg"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#6b49c7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p796481714-nit-abs-premium.html",
+       "sku": "0211075"
+      }
+     ],
+     "photo": "https://images.prom.ua/1857981122_w500_h500_nitka-abs-premium.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-abs-premium-neon",
+   "name": "ABS Premium Neon",
+   "material": "ABS",
+   "series": "Neon",
+   "specs": {
+    "nozzleTemp": [220, 245]
+   },
+   "specSource": "https://u3df.com.ua/ua/p723625174-nit-abs-premium.html",
+   "colors": [
+    {
+     "name": "жовтий флуоресцентний",
+     "hex": ["#ffd400"],
+     "hexSource": "name",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p723625174-nit-abs-premium.html",
+       "sku": "0215075"
+      }
+     ],
+     "photo": "https://images.prom.ua/1206385256_w500_h500_nitka-abs-premium.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-abs-x",
+   "name": "ABS X",
+   "material": "ABS",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [220, 245]
+   },
+   "specSource": "https://u3df.com.ua/ua/p1020026297-nit-abs-abs.html",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#edf1f5"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p692190875-nit-abs-abs.html",
+       "sku": "0103050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p692191419-nit-abs-abs.html",
+       "sku": "0103750"
+      }
+     ],
+     "photo": "https://images.prom.ua/1139065037_w500_h500_nitka-abs-x-abs-x.jpg"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#f6ca02"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p692192282-nit-abs-abs.html",
+       "sku": "0104050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p692193071-nit-abs-abs.html",
+       "sku": "0104750"
+      }
+     ],
+     "photo": "https://images.prom.ua/1117295064_w500_h500_nitka-abs-x-abs-x.jpg"
+    },
+    {
+     "name": "жовтогарячий",
+     "hex": ["#d1690f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p783707136-nit-abs-abs.html",
+       "sku": "0107050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p783715028-nit-abs-abs.html",
+       "sku": "0107750"
+      }
+     ],
+     "photo": "https://images.prom.ua/1857976201_w500_h500_nitka-abs-x-abs-x.jpg"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#1fba54"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p730219831-nit-abs-abs.html",
+       "sku": "0106050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p730220625-nit-abs-abs.html",
+       "sku": "0106750"
+      }
+     ],
+     "photo": "https://images.prom.ua/1117295816_w500_h500_nitka-abs-x-abs-x.jpg"
+    },
+    {
+     "name": "синій",
+     "hex": ["#0347d4"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p692188842-nit-abs-abs.html",
+       "sku": "0102050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p692189760-nit-abs-abs.html",
+       "sku": "0102750"
+      }
+     ],
+     "photo": "https://images.prom.ua/1049046176_w500_h500_nitka-abs-x-abs-x.jpg"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#646665"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p1020026297-nit-abs-abs.html",
+       "sku": "0111050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p1020026342-nit-abs-abs.html",
+       "sku": "0111750"
+      }
+     ],
+     "photo": "https://images.prom.ua/1910114647_w500_h500_nitka-abs-x-abs-x.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#ef0f0b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p692193610-nit-abs-abs.html",
+       "sku": "0105050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p692194367-nit-abs-abs.html",
+       "sku": "0105750"
+      }
+     ],
+     "photo": "https://images.prom.ua/1117297310_w500_h500_nitka-abs-x-abs-x.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#0d1013"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p692182487-nit-abs-abs.html",
+       "sku": "0101050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p692186501-nit-abs-abs.html",
+       "sku": "0101075"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://u3df.com.ua/ua/p754183587-nit-abs-abs.html",
+       "sku": "0101250"
+      }
+     ],
+     "photo": "https://images.prom.ua/1117297991_w500_h500_nitka-abs-x-abs-x.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-abs-x-neon",
+   "name": "ABS X Neon",
+   "material": "ABS",
+   "series": "Neon",
+   "specs": {
+    "nozzleTemp": [220, 245]
+   },
+   "specSource": "https://u3df.com.ua/ua/p1403021850-nit-abs-abs.html",
+   "colors": [
+    {
+     "name": "жовтий флуоресцентний",
+     "hex": ["#ffd400"],
+     "hexSource": "name",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p738023921-nit-abs-abs.html",
+       "sku": "0109050"
+      }
+     ],
+     "photo": "https://images.prom.ua/1206385256_w500_h500_nitka-abs-x-abs-x.jpg"
+    },
+    {
+     "name": "рожевий флуоресцентний",
+     "hex": ["#ff7fb5"],
+     "hexSource": "name",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p738023039-nit-abs-abs.html",
+       "sku": "0108050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p1403021850-nit-abs-abs.html",
+       "sku": "0108075"
+      }
+     ],
+     "photo": "https://images.prom.ua/1238922729_w500_h500_nitka-abs-x-abs-x.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-hips",
+   "name": "HIPS",
+   "material": "HIPS",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "жовтий",
+     "hex": ["#f9dd02"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p623437062-hips-plastik-dlya.html",
+       "sku": "0504050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p623436362-hips-plastik-dlya.html",
+       "sku": "0504075"
+      }
+     ],
+     "photo": "https://images.prom.ua/1117286837_w500_h500_hips-plastik-dlya.jpg"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#18b653"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p623456446-hips-plastik-dlya.html",
+       "sku": "0506050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p682835455-hips-plastik-dlya.html",
+       "sku": "0506075"
+      }
+     ],
+     "photo": "https://images.prom.ua/994017730_w500_h500_hips-plastik-dlya.jpg"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#c6d0e9"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p682829193-hips-plastik-dlya.html",
+       "sku": "0507050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p682829689-hips-plastik-dlya.html",
+       "sku": "0507075"
+      }
+     ],
+     "photo": "https://images.prom.ua/1117276022_w500_h500_hips-plastik-dlya.jpg"
+    },
+    {
+     "name": "синій",
+     "hex": ["#0c5fd7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p623444257-hips-plastik-dlya.html",
+       "sku": "0505050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p623443398-hips-plastik-dlya.html",
+       "sku": "0505075"
+      }
+     ],
+     "photo": "https://images.prom.ua/994009886_w500_h500_hips-plastik-dlya.jpg"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#5339d3"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p623433441-hips-plastik-dlya.html",
+       "sku": "0508075"
+      }
+     ],
+     "photo": "https://images.prom.ua/993996150_w500_h500_hips-plastik-dlya.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#d11c35"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p682830940-hips-plastik-dlya.html",
+       "sku": "0503050"
+      }
+     ],
+     "photo": "https://images.prom.ua/1117284732_w500_h500_hips-plastik-dlya.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-nylon",
+   "name": "Nylon",
+   "material": "Nylon",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#c8d7db"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p627593484-nylon-plastik-dlya.html",
+       "sku": "0701050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p627595957-nylon-plastik-dlya.html",
+       "sku": "0701075"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://u3df.com.ua/ua/p627597271-nylon-plastik-dlya.html",
+       "sku": "0701250"
+      }
+     ],
+     "photo": "https://images.prom.ua/1003068505_w500_h500_nylon-6-pa.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-pc-abs",
+   "name": "PC/ABS",
+   "material": "PC/ABS",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [245, 270],
+    "maxUseTemp": 120
+   },
+   "specSource": "https://u3df.com.ua/ua/p1016085240-nit-pcabs-plastik.html",
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#1a1c24"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p609552451-nit-pcabs-plastik.html",
+       "sku": "0602050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p1016085240-nit-pcabs-plastik.html",
+       "sku": "0602075"
+      }
+     ],
+     "photo": "https://images.prom.ua/1910108346_w500_h500_nitka-pcabs-plastik.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-pctg",
+   "name": "PCTG",
+   "material": "PCTG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [210, 240],
+    "maxUseTemp": 76
+   },
+   "specSource": "https://u3df.com.ua/ua/p1491246964-nit-pstg-plastik.html",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f1f1f1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p1491246964-nit-pstg-plastik.html",
+       "sku": "1702050"
+      }
+     ],
+     "photo": "https://images.prom.ua/1771356296_w500_h500_nitka-pctg-plastik.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#151515"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p1491246999-nit-pstg-plastik.html",
+       "sku": "1703050"
+      }
+     ],
+     "photo": "https://images.prom.ua/1771167764_w500_h500_nitka-pctg-plastik.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-pctg-clear",
+   "name": "PCTG Clear",
+   "material": "PCTG",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [210, 240],
+    "maxUseTemp": 76
+   },
+   "specSource": "https://u3df.com.ua/ua/p1491246789-nit-pstg-plastik.html",
+   "colors": [
+    {
+     "name": "прозорий",
+     "hex": ["#edeee9"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p1491246789-nit-pstg-plastik.html",
+       "sku": "1701050"
+      }
+     ],
+     "photo": "https://images.prom.ua/1771166989_w500_h500_nitka-pctg-plastik.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [210, 240],
+    "bedTemp": [60, 80],
+    "density": 1.29
+   },
+   "specSource": "https://u3df.com.ua/ua/p1183117843-nit-petg-copet.html",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f1f1f1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p1719324541-nit-petg-copet.html",
+       "sku": "0407300"
+      },
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p964252763-nit-petg-copet.html",
+       "sku": "0407050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p964253125-nit-petg-copet.html",
+       "sku": "0407075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p964253443-nit-petg-copet.html",
+       "sku": "0407100"
+      }
+     ],
+     "photo": "https://images.prom.ua/4111670080_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "бронза",
+     "hex": ["#857562"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p1277412174-nit-petg-copet.html",
+       "sku": "0416050"
+      }
+     ],
+     "photo": "https://images.prom.ua/2674901460_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "графіт",
+     "hex": ["#3a3c3d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p1704491387-nitka-petg-copet.html",
+       "sku": "0420050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p1704502322-nitka-petg-copet.html",
+       "sku": "0420075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p1715562623-nitka-petg-copet.html",
+       "sku": "0420100"
+      }
+     ],
+     "photo": "https://images.prom.ua/4065512392_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#c7a917"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p2635092323-nit-petg-copet.html",
+       "sku": "0426050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p2635097424-nit-petg-copet.html",
+       "sku": "0426075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p2635100338-nit-petg-copet.html",
+       "sku": "0426100"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p2635106175-nit-petg-copet.html",
+       "sku": "0426300"
+      }
+     ],
+     "photo": "https://images.prom.ua/6685548918_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#589b60"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p964255888-nit-petg-copet.html",
+       "sku": "0409050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p964258437-nit-petg-copet.html",
+       "sku": "0409075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p964259888-nit-petg-copet.html",
+       "sku": "0409100"
+      }
+     ],
+     "photo": "https://images.prom.ua/1771367773_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "койот",
+     "hex": ["#756d3c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p2307945984-nit-petg-copet.html",
+       "sku": "0423050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p2307965213-nit-petg-copet.html",
+       "sku": "0423075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p2307967016-nit-petg-copet.html",
+       "sku": "0423100"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p2307968255-nit-petg-copet.html",
+       "sku": "0423300"
+      }
+     ],
+     "photo": "https://images.prom.ua/6171975354_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#5a3727"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p2634020073-nit-petg-copet.html",
+       "sku": "0425050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p2634024891-nit-petg-copet.html",
+       "sku": "0425075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p2634025574-nit-petg-copet.html",
+       "sku": "0425100"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p2634026446-nit-petg-copet.html",
+       "sku": "0425300"
+      }
+     ],
+     "photo": "https://images.prom.ua/6683993554_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "лимонний",
+     "hex": ["#d6d302"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p1183117843-nit-petg-copet.html",
+       "sku": "0412050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p1183123339-nit-petg-copet.html",
+       "sku": "0412075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p1719338094-nit-petg-copet.html",
+       "sku": "0412100"
+      }
+     ],
+     "photo": "https://images.prom.ua/2386550987_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#d45b1c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p2635109030-nit-petg-copet.html",
+       "sku": "0427050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p2635111994-nit-petg-copet.html",
+       "sku": "0427075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p2635112701-nit-petg-copet.html",
+       "sku": "0427100"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p2635114207-nit-petg-copet.html",
+       "sku": "0427300"
+      }
+     ],
+     "photo": "https://images.prom.ua/6685559492_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "світло-синій",
+     "hex": ["#147fd0"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p964207945-nit-petg-copet.html",
+       "sku": "0405050"
+      }
+     ],
+     "photo": "https://images.prom.ua/1771187065_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "синій",
+     "hex": ["#2145b0"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p964202125-nit-petg-copet.html",
+       "sku": "0403050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p964206413-nit-petg-copet.html",
+       "sku": "0403075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p964207175-nit-petg-copet.html",
+       "sku": "0403100"
+      }
+     ],
+     "photo": "https://images.prom.ua/1771169009_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#5a5c5b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p1183130071-nit-petg-copet.html",
+       "sku": "0414050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p1183133581-nit-petg-copet.html",
+       "sku": "0414075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p1286572110-nit-petg-copet.html",
+       "sku": "0414100"
+      }
+     ],
+     "photo": "https://images.prom.ua/2609422620_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#4c3e8e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p964260769-nitka-petg-copet.html",
+       "sku": "0410050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p964261371-nitka-petg-copet.html",
+       "sku": "0410075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p964261775-nitka-petg-copet.html",
+       "sku": "0410100"
+      }
+     ],
+     "photo": "https://images.prom.ua/1771373777_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#545c3a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p2633859941-nit-petg-copet.html",
+       "sku": "0424050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p2633870961-nit-petg-copet.html",
+       "sku": "0424075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p2633877483-nit-petg-copet.html",
+       "sku": "0424100"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p2633887876-nit-petg-copet.html",
+       "sku": "0424300"
+      }
+     ],
+     "photo": "https://images.prom.ua/6683750154_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#c51e16"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p1883930975-nit-petg-copet.html",
+       "sku": "0404050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p1883933146-nit-petg-copet.html",
+       "sku": "0404075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p1883933338-nit-petg-copet.html",
+       "sku": "0404100"
+      }
+     ],
+     "photo": "https://images.prom.ua/4652600104_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#151515"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p688600086-nit-petg-copet.html",
+       "sku": "0402050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p688600248-nit-petg-copet.html",
+       "sku": "0402075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p688600254-nit-petg-copet.html",
+       "sku": "0402100"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p688600266-nit-petg-copet.html",
+       "sku": "0402300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1771167764_w500_h500_nitka-petg-copet.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-petg-clear",
+   "name": "PETG Clear",
+   "material": "PETG",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [210, 240],
+    "bedTemp": [60, 80],
+    "density": 1.29
+   },
+   "specSource": "https://u3df.com.ua/ua/p1183125663-nit-petg-copet.html",
+   "colors": [
+    {
+     "name": "прозорий",
+     "hex": ["#edeee9"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p631440392-nit-petg-copet.html",
+       "sku": "0401050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p631500079-nit-petg-copet.html",
+       "sku": "0401075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p631500922-nit-petg-copet.html",
+       "sku": "0401100"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p631501696-nit-petg-copet.html",
+       "sku": "0401300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1771166989_w500_h500_nitka-petg-copet.jpg"
+    },
+    {
+     "name": "прозоро-зелений",
+     "hex": ["#016502"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p1183125663-nit-petg-copet.html",
+       "sku": "0413050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p1183128132-nit-petg-copet.html",
+       "sku": "0413075"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://u3df.com.ua/ua/p1403041931-nit-petg-copet.html",
+       "sku": "0413100"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p1719317523-nit-petg-copet.html",
+       "sku": "0413300"
+      }
+     ],
+     "photo": "https://images.prom.ua/2386567105_w500_h500_nitka-petg-copet.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-pla",
+   "name": "PLA",
+   "material": "PLA",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [190, 220],
+    "bedTemp": [55, 70]
+   },
+   "specSource": "https://u3df.com.ua/ua/p1079665783-nit-pla-pla.html",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f1f1f1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822552648-nit-pla-pla.html",
+       "sku": "0302050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822553566-nit-pla-pla.html",
+       "sku": "0302075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p833013577-nit-pla-pla.html",
+       "sku": "0302300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1428143049_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "бронза",
+     "hex": ["#984e2b"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p855374229-nit-pla-pla.html",
+       "sku": "0321050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p855375283-nit-pla-pla.html",
+       "sku": "0321075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p1807776140-nit-pla-pla.html",
+       "sku": "0321300"
+      }
+     ],
+     "photo": "https://images.prom.ua/4408161380_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#e2d602"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822554284-nit-pla-pla.html",
+       "sku": "0304050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822554492-nit-pla-pla.html",
+       "sku": "0304075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p833009760-nit-pla-pla.html",
+       "sku": "0304300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1428152089_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "жовтогарячий",
+     "hex": ["#e66204"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822555760-nit-pla-pla.html",
+       "sku": "0307050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822555887-nit-pla-pla.html",
+       "sku": "0307075"
+      }
+     ],
+     "photo": "https://images.prom.ua/1428168103_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "золото",
+     "hex": ["#d6bd62"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822560461-nit-pla-pla.html",
+       "sku": "0314050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822560697-nit-pla-pla.html",
+       "sku": "0314075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p833015492-nit-pla-pla.html",
+       "sku": "0314300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1428216743_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#523c2a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p1079668101-nit-pla-pla.html",
+       "sku": "0332050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p1079665783-nit-pla-pla.html",
+       "sku": "0332075"
+      }
+     ],
+     "photo": "https://images.prom.ua/2077439389_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#d6d6c3"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p620225466-nit-pla-pla.html",
+       "sku": "0320050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p1812124479-nit-pla-pla.html",
+       "sku": "0320075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p1812125059-nit-pla-pla.html",
+       "sku": "0320300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1175522185_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "небесно-блакитний",
+     "hex": ["#85d0f7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822556851-nit-pla-pla.html",
+       "sku": "0309050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822557176-nit-pla-pla.html",
+       "sku": "0309075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p833002416-nit-pla-pla.html",
+       "sku": "0309300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1428181252_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "полуночно-синій",
+     "hex": ["#15137e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p833017671-nit-pla-pla.html",
+       "sku": "0312300"
+      }
+     ],
+     "photo": "https://images.prom.ua/4392463351_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#ed4709"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p833007960-nit-pla-pla.html",
+       "sku": "0307300"
+      }
+     ],
+     "photo": "https://images.prom.ua/4358724295_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "салатовий",
+     "hex": ["#83ce43"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822554903-nit-pla-pla.html",
+       "sku": "0305050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822555187-nit-pla-pla.html",
+       "sku": "0305075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p833009285-nit-pla-pla.html",
+       "sku": "0305300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1428160052_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "синій",
+     "hex": ["#0737ab"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822558013-nit-pla-pla.html",
+       "sku": "0311050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822558217-nit-pla-pla.html",
+       "sku": "0311075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p1812106795-nit-pla-pla.html",
+       "sku": "0311300"
+      },
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822558445-nit-pla-pla.html",
+       "sku": "0312050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822558598-nit-pla-pla.html",
+       "sku": "0312075"
+      }
+     ],
+     "photo": "https://images.prom.ua/4408165124_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#767c7f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p855375607-nit-pla-pla.html",
+       "sku": "0325050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p855376507-nit-pla-pla.html",
+       "sku": "0325075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p1719339422-nit-pla-pla.html",
+       "sku": "0325300"
+      }
+     ],
+     "photo": "https://images.prom.ua/4111717242_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#735a99"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822556360-nit-pla-pla.html",
+       "sku": "0308050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822556637-nit-pla-pla.html",
+       "sku": "0308075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p833004946-nit-pla-pla.html",
+       "sku": "0308300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1428176185_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#d11d0b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822553726-nit-pla-pla.html",
+       "sku": "0303050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822553890-nit-pla-pla.html",
+       "sku": "0303075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p833006921-nit-pla-pla.html",
+       "sku": "0303300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1428148220_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#0e0f0f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822564157-nit-pla-pla.html",
+       "sku": "0319050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822564450-nit-pla-pla.html",
+       "sku": "0319075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p1719351996-nit-pla-pla.html",
+       "sku": "0319300"
+      }
+     ],
+     "photo": "https://images.prom.ua/4111782725_w500_h500_nitka-pla-pla.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-pla-glow",
+   "name": "PLA Glow",
+   "material": "PLA",
+   "series": "Glow",
+   "specs": {
+    "nozzleTemp": [190, 220],
+    "bedTemp": [55, 70]
+   },
+   "specSource": "https://u3df.com.ua/ua/p1812210021-nit-pla-pla.html",
+   "colors": [
+    {
+     "name": "натуральний люмінесцентний",
+     "hex": ["#d2cbab"],
+     "hexSource": "photo",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p933465587-nitka-pla-pla.html",
+       "sku": "0328050"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p1812210021-nit-pla-pla.html",
+       "sku": "0328300"
+      }
+     ],
+     "photo": "https://images.prom.ua/4408654402_w500_h500_nitka-pla-pla.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-pla-metallic",
+   "name": "PLA Metallic",
+   "material": "PLA",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [190, 220],
+    "bedTemp": [55, 70]
+   },
+   "specSource": "https://u3df.com.ua/ua/p1807761449-nit-pla-pla.html",
+   "colors": [
+    {
+     "name": "металік",
+     "hex": ["#8e8f8f"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p738040591-nit-pla-pla.html",
+       "sku": "0301050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822549176-nit-pla-pla.html",
+       "sku": "0301075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p832954378-nit-pla-pla.html",
+       "sku": "0301300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1428123077_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "рожевий металік",
+     "hex": ["#c77b97"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p946830651-nit-pla-pla.html",
+       "sku": "0323050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p946829976-nit-pla-pla.html",
+       "sku": "0323075"
+      }
+     ],
+     "photo": "https://images.prom.ua/1724151487_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "синій металік",
+     "hex": ["#1a2f4e"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p946831656-nit-pla-pla.html",
+       "sku": "0324050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p946831292-nit-pla-pla.html",
+       "sku": "0324075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p1807761449-nit-pla-pla.html",
+       "sku": "0324300"
+      }
+     ],
+     "photo": "https://images.prom.ua/4392656786_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "фіолетовий металік",
+     "hex": ["#462863"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p942412807-nit-pla-pla.html",
+       "sku": "0322050"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p1807765738-nit-pla-pla.html",
+       "sku": "0322300"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p942410621-nit-pla-pla.html",
+       "sku": "0322075"
+      }
+     ],
+     "photo": "https://images.prom.ua/4392684274_w500_h500_nitka-pla-pla.jpg"
+    }
+   ]
+  },
+  {
+   "id": "u3df-pla-neon",
+   "name": "PLA Neon",
+   "material": "PLA",
+   "series": "Neon",
+   "specs": {
+    "nozzleTemp": [190, 220],
+    "bedTemp": [55, 70]
+   },
+   "specSource": "https://u3df.com.ua/ua/p822561268-nit-pla-pla.html",
+   "colors": [
+    {
+     "name": "лимонний флуоресцентний",
+     "hex": ["#caea4e"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822561644-nit-pla-pla.html",
+       "sku": "0317050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822561726-nit-pla-pla.html",
+       "sku": "0317075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p833014238-nit-pla-pla.html",
+       "sku": "0317300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1428230496_w500_h500_nitka-pla-pla.jpg"
+    },
+    {
+     "name": "рожевий флуоресцентний",
+     "hex": ["#df7d8c"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://u3df.com.ua/ua/p822561268-nit-pla-pla.html",
+       "sku": "0316050"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://u3df.com.ua/ua/p822561454-nit-pla-pla.html",
+       "sku": "0316075"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://u3df.com.ua/ua/p833005674-nit-pla-pla.html",
+       "sku": "0316300"
+      }
+     ],
+     "photo": "https://images.prom.ua/1428226792_w500_h500_nitka-pla-pla.jpg"
+    }
+   ]
+  }
+ ]
+}

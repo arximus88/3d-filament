@@ -1,0 +1,1620 @@
+{
+ "brand": "Pochatok Filament",
+ "storeId": "pochatok-filament",
+ "site": "https://pochatok-filament.com/ua/",
+ "country": "UA",
+ "checkedAt": "2026-12-30",
+ "lines": [
+  {
+   "id": "pochatok-filament-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [210, 250],
+    "bedTemp": [75, 95],
+    "speed": [50, 100]
+   },
+   "specSource": "https://pochatok-filament.com/ua/p2349867753-petg-filament-nit.html",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f5f2ec"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2349867753-petg-filament-nit.html",
+       "sku": "513039"
+      }
+     ],
+     "photo": "https://images.prom.ua/6672730665_w500_h500_petg-filament-nitka.jpg"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#4a4d50"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3041409069-petg-filament-nit.html",
+       "sku": "513043"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865469956_w500_h500_petg-filament-nitka.jpg"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#70706f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2351227559-petg-filament-nit.html",
+       "sku": "513017"
+      }
+     ],
+     "photo": "https://images.prom.ua/7609803880_w500_h500_petg-filament-nitka.jpg"
+    },
+    {
+     "name": "хакі койот",
+     "hex": ["#6e5936"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2351297941-petg-filament-nit.html",
+       "sku": "513055"
+      }
+     ],
+     "photo": "https://images.prom.ua/6672366505_w500_h500_petg-filament-nitka.jpg"
+    },
+    {
+     "name": "хакі оліва",
+     "hex": ["#635931"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2351218303-petg-filament-nit.html",
+       "sku": "513054"
+      }
+     ],
+     "photo": "https://images.prom.ua/6786015956_w500_h500_petg-filament-nitka.jpg"
+    },
+    {
+     "name": "чорний глянцевий",
+     "hex": ["#080808"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2351195148-petg-filament-nit.html",
+       "sku": "513003"
+      }
+     ],
+     "photo": "https://images.prom.ua/6571606501_w500_h500_petg-filament-nitka.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pochatok-filament-petg-clear",
+   "name": "PETG Clear",
+   "material": "PETG",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [210, 250],
+    "bedTemp": [75, 95],
+    "speed": [50, 100]
+   },
+   "specSource": "https://pochatok-filament.com/ua/p2351283161-petg-filament-nit.html",
+   "colors": [
+    {
+     "name": "прозорий",
+     "hex": ["#f0ede7"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2351283161-petg-filament-nit.html",
+       "sku": "513001"
+      }
+     ],
+     "photo": "https://images.prom.ua/6571415746_w500_h500_petg-filament-nitka.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pochatok-filament-pla",
+   "name": "PLA",
+   "material": "PLA",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [30, 60],
+    "cooling": "on",
+    "density": 1.24,
+    "flexuralModulus": 3500,
+    "impact": 16,
+    "vicat": 55,
+    "hdt": 55,
+    "resin": "NatureWorks PLA"
+   },
+   "specSource": "https://pochatok-filament.com/ua/p1337214430-pla-filament-nit.html",
+   "colors": [
+    {
+     "name": "аква (блакитно-зелений)",
+     "hex": ["#5cb6b7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://pochatok-filament.com/ua/p2248408885-pla-filament-nit.html",
+       "sku": "13060"
+      }
+     ],
+     "photo": "https://images.prom.ua/6276874431_w500_h500_pla-filament-nit.jpg"
+    },
+    {
+     "name": "білосніжний",
+     "hex": ["#eef2f2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://pochatok-filament.com/ua/p1337217502-pla-filament-nit.html",
+       "sku": "13011"
+      }
+     ],
+     "photo": "https://images.prom.ua/6276873127_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "бірюзовий",
+     "hex": ["#01a288"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337218895-pla-filament-nit.html",
+       "sku": "13016"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865469546_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "бузковий",
+     "hex": ["#847da5"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://pochatok-filament.com/ua/p1857414671-pla-filament-nit.html",
+       "sku": "13053"
+      }
+     ],
+     "photo": "https://images.prom.ua/6451883494_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "діамантово-синій",
+     "hex": ["#131b6a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://pochatok-filament.com/ua/p1337216491-pla-filament-nit.html",
+       "sku": "13005"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865461678_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#078b3e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337216573-pla-filament-nit.html",
+       "sku": "13006"
+      }
+     ],
+     "photo": "https://images.prom.ua/6276873756_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "золотисто-жовтий",
+     "hex": ["#ffa901"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337216895-pla-filament-nit.html",
+       "sku": "13007"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865463164_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "кава з молоком",
+     "hex": ["#ad9056"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://pochatok-filament.com/ua/p1337458001-pla-filament-nit.html",
+       "sku": "13025"
+      }
+     ],
+     "photo": "https://images.prom.ua/5800141214_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#4e2519"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337217155-pla-filament-nit.html",
+       "sku": "13008"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865463435_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "малиновий",
+     "hex": ["#942740"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2223512382-plafilament-nit-plastik.html",
+       "sku": "13057"
+      }
+     ],
+     "photo": "https://images.prom.ua/6276874311_w500_h500_plafilament-nitka-plastik.jpg"
+    },
+    {
+     "name": "оливковий",
+     "hex": ["#2b5e16"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2227808616-plafilament-nit-plastik.html",
+       "sku": "13059"
+      }
+     ],
+     "photo": "https://images.prom.ua/5878586084_w500_h500_plafilament-nitka-plastik.jpg"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#fe5c2e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337217162-pla-filament-nit.html",
+       "sku": "13009"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865464400_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#c42859"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1427161360-pla-filament-nit.html",
+       "sku": "13037"
+      }
+     ],
+     "photo": "https://images.prom.ua/6433885782_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "салатовий",
+     "hex": ["#a0ad10"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3226860896-pla-filament-nit.html",
+       "sku": "13065"
+      }
+     ],
+     "photo": "https://images.prom.ua/7776387381_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "світло-блакитний",
+     "hex": ["#0293e8"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337218254-pla-filament-nit.html",
+       "sku": "13014"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865468631_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "світло-жовтий",
+     "hex": ["#cbad1c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337219695-pla-filament-nit.html",
+       "sku": "13021"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865472397_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "світло-зелений",
+     "hex": ["#1c9c2c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://pochatok-filament.com/ua/p1337457332-pla-filament-nit.html",
+       "sku": "13023"
+      }
+     ],
+     "photo": "https://images.prom.ua/2866221100_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "світло-рожевий",
+     "hex": ["#b58a8d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://pochatok-filament.com/ua/p2223495621-pla-filament-nit.html",
+       "sku": "13056"
+      }
+     ],
+     "photo": "https://images.prom.ua/6276874216_w500_h500_pla-pla-filament.jpg"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#bcbdb8"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1355571021-pla-filament-nit.html",
+       "sku": "13043"
+      }
+     ],
+     "photo": "https://images.prom.ua/2924101319_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "світло-червоний",
+     "hex": ["#ff4e10"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://pochatok-filament.com/ua/p1337216071-pla-filament-nit.html",
+       "sku": "13004"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865460963_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "синій",
+     "hex": ["#202882"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337219545-pla-filament-nit.html",
+       "sku": "13020"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865471455_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#4a4d50"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://pochatok-filament.com/ua/p1337219147-pla-filament-nit.html",
+       "sku": "13017"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2225917103-pla-filament-nit.html",
+       "sku": "13017"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://pochatok-filament.com/ua/p2225913161-pla-filament-nit.html",
+       "sku": "44017"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865469956_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "сіро-зелений (сіро-пісочний)",
+     "hex": ["#acb7a8"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1834300838-pla-filament-nit.html",
+       "sku": "13052"
+      }
+     ],
+     "photo": "https://images.prom.ua/4482686190_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "темно-блакитний",
+     "hex": ["#2e5494"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337457634-pla-filament-nit.html",
+       "sku": "13024"
+      }
+     ],
+     "photo": "https://images.prom.ua/2866222309_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "темно-зелений",
+     "hex": ["#064742"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337218705-pla-filament-nit.html",
+       "sku": "13015"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2225672711-pla-filament-nit.html",
+       "sku": "13015"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://pochatok-filament.com/ua/p1976177391-pla-filament-nit.html",
+       "sku": "44015"
+      }
+     ],
+     "photo": "https://images.prom.ua/6276873259_w500_h500_pla-filament-nitka-plastik.jpg"
+    },
+    {
+     "name": "темно-синій",
+     "hex": ["#191f6f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://pochatok-filament.com/ua/p1427156367-pla-filament-nit.html",
+       "sku": "13019"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865471455_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "темно-червоний",
+     "hex": ["#760a0f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337456718-pla-filament-nit.html",
+       "sku": "13022"
+      }
+     ],
+     "photo": "https://images.prom.ua/2866219663_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "теплий білий",
+     "hex": ["#f2f2ef"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337214430-pla-filament-nit.html",
+       "sku": "13002"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865457658_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "теракотовий",
+     "hex": ["#994523"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337460937-pla-filament-nit.html",
+       "sku": "13030"
+      }
+     ],
+     "photo": "https://images.prom.ua/2866229348_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#593aad"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337217533-pla-filament-nit.html",
+       "sku": "13012"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865466905_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#5d6b4d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2030956028-pla-filament-nit.html",
+       "sku": "13054"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2225786250-pla-filament-nit.html",
+       "sku": "13054"
+      }
+     ],
+     "photo": "https://images.prom.ua/6276873923_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "хакі койот",
+     "hex": ["#9a7a43"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2188446442-pla-filament-nit.html",
+       "sku": "13055"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2225837402-pla-filament-nit.html",
+       "sku": "13055"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://pochatok-filament.com/ua/p2225822548-pla-filament-nit.html",
+       "sku": "44055"
+      }
+     ],
+     "photo": "https://images.prom.ua/6276872545_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "хакі оліва",
+     "hex": ["#606e4f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://pochatok-filament.com/ua/p2225815113-pla-filament-nit.html",
+       "sku": "44054"
+      }
+     ],
+     "photo": "https://images.prom.ua/6159147743_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#fd221f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337219160-pla-filament-nit.html",
+       "sku": "13018"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865470688_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "червоно-коричневий",
+     "hex": ["#872013"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2223516938-pla-filament-nit.html",
+       "sku": "13058"
+      }
+     ],
+     "photo": "https://images.prom.ua/6276874375_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1c1d1e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3052661557-pla-filament-nit.html",
+       "sku": "32003"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://pochatok-filament.com/ua/p2225893086-pla-filament-plastik.html",
+       "sku": "44003"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865460196_w500_h500_pla-filament-plastik.jpg"
+    },
+    {
+     "name": "чорний глянцевий",
+     "hex": ["#2d3031"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337216003-pla-filament-nit.html",
+       "sku": "13003"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2225873460-pla-filament-nit.html",
+       "sku": "13003"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865460197_w500_h500_pla-filament-nitka.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pochatok-filament-pla-clear",
+   "name": "PLA Clear",
+   "material": "PLA",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [30, 60],
+    "cooling": "on",
+    "density": 1.24,
+    "flexuralModulus": 3500,
+    "impact": 16,
+    "vicat": 55,
+    "hdt": 55,
+    "resin": "NatureWorks PLA"
+   },
+   "specSource": "https://pochatok-filament.com/ua/p991675569-pla-filament-nit.html",
+   "colors": [
+    {
+     "name": "безкольоровий",
+     "hex": ["#f6f1dd"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1405590605-pla-filament-nit.html",
+       "sku": "33001"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p991675569-pla-filament-nit.html",
+       "sku": "13001"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865441934_w500_h500_pla-filament-nitka.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pochatok-filament-pla-duo",
+   "name": "PLA Duo",
+   "material": "PLA",
+   "series": "Duo",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [30, 60],
+    "cooling": "on",
+    "density": 1.24,
+    "flexuralModulus": 3500,
+    "impact": 16,
+    "vicat": 55,
+    "hdt": 55,
+    "resin": "NatureWorks PLA"
+   },
+   "specSource": "https://pochatok-filament.com/ua/p3135405601-pla-filament-dvuhtsvetnyj.html",
+   "colors": [
+    {
+     "name": "бірюзово-зелений / сигнально-фіолетовий",
+     "hex": ["#037e4e", "#87455b"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3135417568-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13307"
+      }
+     ],
+     "photo": "https://images.prom.ua/7936695374_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "бірюзово-зелений металік / золото металік",
+     "hex": ["#037e4e", "#8a6b39"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3135416644-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13306"
+      }
+     ],
+     "photo": "https://images.prom.ua/7660063413_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "мідь металік / золото металік",
+     "hex": ["#995742", "#8a6b39"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3135405601-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13301"
+      }
+     ],
+     "photo": "https://images.prom.ua/7686679610_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "рожевий / бірюзовий",
+     "hex": ["#c42859", "#01a288"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3135423670-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13309"
+      }
+     ],
+     "photo": "https://images.prom.ua/7585260285_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "сигнально-синій металік / бірюзово-зелений металік",
+     "hex": ["#282a92", "#037e4e"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3135415354-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13305"
+      }
+     ],
+     "photo": "https://images.prom.ua/7693980917_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "сигнально-синій металік / жовтий шовковий",
+     "hex": ["#282a92", "#a3871c"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3178265583-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13318"
+      }
+     ],
+     "photo": "https://images.prom.ua/7708626399_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "сигнально-синій металік / золото металік",
+     "hex": ["#282a92", "#8a6b39"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3135411506-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13303"
+      }
+     ],
+     "photo": "https://images.prom.ua/7682297719_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "сигнально-синій металік / сигнально-фіолетовий металік",
+     "hex": ["#282a92", "#87455b"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3177142960-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13319"
+      }
+     ],
+     "photo": "https://images.prom.ua/7708665358_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "сигнально-синій металік / срібло металік",
+     "hex": ["#282a92", "#a5a7a8"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3135413286-pochatok-filament-pla.html",
+       "sku": "13304"
+      }
+     ],
+     "photo": "https://images.prom.ua/7686690377_w500_h500_pochatok-filament-pla.jpg"
+    },
+    {
+     "name": "сигнально-синій металік / червоний металік",
+     "hex": ["#282a92", "#940e18"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://pochatok-filament.com/ua/p3135424785-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13310"
+      }
+     ],
+     "photo": "https://images.prom.ua/7659917298_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "сигнально-фіолетовий металік / золото металік",
+     "hex": ["#87455b", "#8a6b39"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3135422318-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13308"
+      }
+     ],
+     "photo": "https://images.prom.ua/7696559689_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "червоний металік / жовтий шовковий",
+     "hex": ["#940e18", "#a3871c"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3178433043-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13317"
+      },
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3296125198-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13317"
+      }
+     ],
+     "photo": "https://images.prom.ua/7684719035_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "червоний металік / золото металік",
+     "hex": ["#940e18", "#8a6b39"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3135409355-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13302"
+      }
+     ],
+     "photo": "https://images.prom.ua/7660040040_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "чорний / бірюзово-зелений",
+     "hex": ["#1a1a1a", "#037e4e"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3161977455-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13315"
+      }
+     ],
+     "photo": "https://images.prom.ua/7640850630_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "чорний / жовтий",
+     "hex": ["#1a1a1a", "#ffd400"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3161843722-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13314"
+      }
+     ],
+     "photo": "https://images.prom.ua/7716005978_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "чорний / золото",
+     "hex": ["#1a1a1a", "#8a6b39"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3161817221-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13312"
+      }
+     ],
+     "photo": "https://images.prom.ua/7640943211_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "чорний / срібло",
+     "hex": ["#1a1a1a", "#a5a7a8"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3161790894-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13311"
+      }
+     ],
+     "photo": "https://images.prom.ua/7640962667_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "чорний / фіолетовий",
+     "hex": ["#1a1a1a", "#593aad"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3161848706-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13316"
+      }
+     ],
+     "photo": "https://images.prom.ua/7640855092_w500_h500_pla-filament-dvokolorovij.jpg"
+    },
+    {
+     "name": "чорний / червоний",
+     "hex": ["#1a1a1a", "#fd221f"],
+     "hexSource": "parts",
+     "finish": "duo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3161840854-pla-filament-dvuhtsvetnyj.html",
+       "sku": "13313"
+      }
+     ],
+     "photo": "https://images.prom.ua/7982765888_w500_h500_pla-filament-dvokolorovij.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pochatok-filament-pla-glow",
+   "name": "PLA Glow",
+   "material": "PLA",
+   "series": "Glow",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [30, 60],
+    "cooling": "on",
+    "density": 1.24,
+    "flexuralModulus": 3500,
+    "impact": 16,
+    "vicat": 55,
+    "hdt": 55,
+    "resin": "NatureWorks PLA"
+   },
+   "specSource": "https://pochatok-filament.com/ua/p1550954542-pla-filament-nit.html",
+   "colors": [
+    {
+     "name": "блакитний люмінесцентний",
+     "hex": ["#0ea4d1"],
+     "hexSource": "photo",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2207236612-pla-filament-nit.html",
+       "sku": "13117"
+      }
+     ],
+     "photo": "https://images.prom.ua/6276874140_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "жовтий люмінесцентний",
+     "hex": ["#957604"],
+     "hexSource": "photo",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2482345323-pla-filament-nit.html",
+       "sku": "13118"
+      }
+     ],
+     "photo": "https://images.prom.ua/6467484132_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "зелений люмінесцентний",
+     "hex": ["#0a9a7e"],
+     "hexSource": "photo",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1550954542-pla-filament-nit.html",
+       "sku": "13116"
+      }
+     ],
+     "photo": "https://images.prom.ua/6471187234_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "помаранчевий люмінесцентний",
+     "hex": ["#d05d05"],
+     "hexSource": "photo",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2482368063-pla-filament-nit.html",
+       "sku": "13121"
+      }
+     ],
+     "photo": "https://images.prom.ua/6467552315_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "пурпуровий люмінесцентний",
+     "hex": ["#923486"],
+     "hexSource": "photo",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2482366082-pla-filament-nit.html",
+       "sku": "13120"
+      }
+     ],
+     "photo": "https://images.prom.ua/6467548087_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "фіолетовий люмінесцентний",
+     "hex": ["#792e93"],
+     "hexSource": "photo",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2482364788-pla-filament-nit.html",
+       "sku": "13119"
+      }
+     ],
+     "photo": "https://images.prom.ua/6467535163_w500_h500_pla-filament-nitka.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pochatok-filament-pla-marble",
+   "name": "PLA Marble",
+   "material": "PLA",
+   "series": "Marble",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [30, 60],
+    "cooling": "on",
+    "density": 1.24,
+    "flexuralModulus": 3500,
+    "impact": 16,
+    "vicat": 55,
+    "hdt": 55,
+    "resin": "NatureWorks PLA"
+   },
+   "specSource": "https://pochatok-filament.com/ua/p2293927870-pla-filament-nit.html",
+   "colors": [
+    {
+     "name": "білий мармур",
+     "hex": ["#f3f1ef"],
+     "hexSource": "photo",
+     "finish": "marble",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2576190613-pla-filament-nit.html",
+       "sku": "13062"
+      }
+     ],
+     "photo": "https://images.prom.ua/6606760782_w500_h500_pla-filament-plastik.jpg"
+    },
+    {
+     "name": "чорний мармур",
+     "hex": ["#31312c"],
+     "hexSource": "photo",
+     "finish": "marble",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p2293927870-pla-filament-nit.html",
+       "sku": "13061"
+      }
+     ],
+     "photo": "https://images.prom.ua/6276874464_w500_h500_pla-filament-nit.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pochatok-filament-pla-matte",
+   "name": "PLA Matte",
+   "material": "PLA",
+   "series": "Matte",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [30, 60],
+    "cooling": "on",
+    "density": 1.24,
+    "flexuralModulus": 3500,
+    "impact": 16,
+    "vicat": 55,
+    "hdt": 55,
+    "resin": "NatureWorks PLA"
+   },
+   "specSource": "https://pochatok-filament.com/ua/p1501535460-pla-filament-nit.html",
+   "colors": [
+    {
+     "name": "чорний матовий",
+     "hex": ["#2d3031"],
+     "hexSource": "photo",
+     "finish": "matte",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1501535460-pla-filament-nit.html",
+       "sku": "13046"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865460197_w500_h500_pla-filament-nitka.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pochatok-filament-pla-metallic",
+   "name": "PLA Metallic",
+   "material": "PLA",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [30, 60],
+    "cooling": "on",
+    "density": 1.24,
+    "flexuralModulus": 3500,
+    "impact": 16,
+    "vicat": 55,
+    "hdt": 55,
+    "resin": "NatureWorks PLA"
+   },
+   "specSource": "https://pochatok-filament.com/ua/p1337458405-pla-filament-nit.html",
+   "colors": [
+    {
+     "name": "бірюзово-зелений металік",
+     "hex": ["#037e4e"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337462596-pla-filament-nit.html",
+       "sku": "13032"
+      }
+     ],
+     "photo": "https://images.prom.ua/7858904465_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "голубино-синій металік",
+     "hex": ["#636d8d"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337463589-pla-filament-nit.html",
+       "sku": "13034"
+      }
+     ],
+     "photo": "https://images.prom.ua/2866234130_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "золото металік",
+     "hex": ["#8a6b39"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337458405-pla-filament-nit.html",
+       "sku": "13026"
+      }
+     ],
+     "photo": "https://images.prom.ua/2866224960_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "мідь металік",
+     "hex": ["#995742"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3092689065-pla-filament-nit.html",
+       "sku": "13064"
+      }
+     ],
+     "photo": "https://images.prom.ua/7487232635_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "небесно-синій металік",
+     "hex": ["#1b5eb2"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337463037-pla-filament-nit.html",
+       "sku": "13033"
+      }
+     ],
+     "photo": "https://images.prom.ua/2866233110_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "перламутр металік",
+     "hex": ["#b6b29e"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337459444-pla-filament-nit.html",
+       "sku": "13028"
+      }
+     ],
+     "photo": "https://images.prom.ua/2866227094_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "рожевий металік",
+     "hex": ["#f772d4"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1437142754-pla-filament-nit.html",
+       "sku": "13045"
+      }
+     ],
+     "photo": "https://images.prom.ua/3191695268_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "світло-бронзовий металік",
+     "hex": ["#886932"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3091427894-pla-filament-nit.html",
+       "sku": "13063"
+      }
+     ],
+     "photo": "https://images.prom.ua/7484373022_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "сигнально-синій металік",
+     "hex": ["#282a92"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337464181-pla-filament-nit.html",
+       "sku": "13036"
+      }
+     ],
+     "photo": "https://images.prom.ua/6599437977_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "сигнально-фіолетовий металік",
+     "hex": ["#87455b"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337464125-pla-filament-nit.html",
+       "sku": "13035"
+      }
+     ],
+     "photo": "https://images.prom.ua/2866235714_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "срібло металік",
+     "hex": ["#a5a7a8"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337459074-pla-filament-nit.html",
+       "sku": "13027"
+      }
+     ],
+     "photo": "https://images.prom.ua/2866226330_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "червоний металік",
+     "hex": ["#940e18"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1384204036-pla-filament-nit.html",
+       "sku": "13044"
+      }
+     ],
+     "photo": "https://images.prom.ua/6598712087_w500_h500_pla-filament-nitka.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pochatok-filament-pla-neon",
+   "name": "PLA Neon",
+   "material": "PLA",
+   "series": "Neon",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [30, 60],
+    "cooling": "on",
+    "density": 1.24,
+    "flexuralModulus": 3500,
+    "impact": 16,
+    "vicat": 55,
+    "hdt": 55,
+    "resin": "NatureWorks PLA"
+   },
+   "specSource": "https://pochatok-filament.com/ua/p1337217434-pla-filament-nit.html",
+   "colors": [
+    {
+     "name": "помаранчевий флуоресцентний",
+     "hex": ["#e81703"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337217434-pla-filament-nit.html",
+       "sku": "13010"
+      }
+     ],
+     "photo": "https://images.prom.ua/6276872936_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "рожевий флуоресцентний",
+     "hex": ["#ff4390"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1337217960-pla-filament-nit.html",
+       "sku": "13013"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865467957_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "світло-жовтий флуоресцентний",
+     "hex": ["#b1cc2e"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1355558313-pla-filament-nit.html",
+       "sku": "13040"
+      }
+     ],
+     "photo": "https://images.prom.ua/2924081506_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "світло-зелений флуоресцентний",
+     "hex": ["#3ea747"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1355564439-pla-filament-175.html",
+       "sku": "13041"
+      }
+     ],
+     "photo": "https://images.prom.ua/2924091018_w500_h500_pla-filament-175.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pochatok-filament-pla-silk",
+   "name": "PLA Silk",
+   "material": "PLA",
+   "series": "Silk",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [30, 60],
+    "cooling": "on",
+    "density": 1.24,
+    "flexuralModulus": 3500,
+    "impact": 16,
+    "vicat": 55,
+    "hdt": 55,
+    "resin": "NatureWorks PLA"
+   },
+   "specSource": "https://pochatok-filament.com/ua/p1541528004-pla-filament-nit.html",
+   "colors": [
+    {
+     "name": "білий шовковий",
+     "hex": ["#f1f1f1"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1541528004-pla-filament-nit.html",
+       "sku": "13047"
+      }
+     ],
+     "photo": "https://images.prom.ua/7350522093_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "блакитний шовковий",
+     "hex": ["#337593"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1573095626-pla-filament-nit.html",
+       "sku": "13051"
+      }
+     ],
+     "photo": "https://images.prom.ua/3637095088_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "жовтий шовковий",
+     "hex": ["#a3871c"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1573080964-pla-filament-nit.html",
+       "sku": "13050"
+      }
+     ],
+     "photo": "https://images.prom.ua/3637090802_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "золото шовковий",
+     "hex": ["#8b591d"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1551113600-pla-filament-nit.html",
+       "sku": "13048"
+      }
+     ],
+     "photo": "https://images.prom.ua/3566077873_w500_h500_pla-filament-nitka.jpg"
+    },
+    {
+     "name": "чорний шовковий",
+     "hex": ["#141415"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p1551114297-pla-filament-nit.html",
+       "sku": "13049"
+      }
+     ],
+     "photo": "https://images.prom.ua/3566082166_w500_h500_pla-filament-nitka.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pochatok-filament-pla-wood",
+   "name": "PLA Wood",
+   "material": "PLA",
+   "series": "Wood",
+   "specs": {
+    "nozzleTemp": [200, 220],
+    "bedTemp": [30, 60],
+    "cooling": "on",
+    "density": 1.24,
+    "flexuralModulus": 3500,
+    "impact": 16,
+    "vicat": 55,
+    "hdt": 55,
+    "resin": "NatureWorks PLA"
+   },
+   "specSource": "https://pochatok-filament.com/ua/p3112258657-pla-plastik-dlya.html",
+   "colors": [
+    {
+     "name": "світле дерево",
+     "hex": ["#8d7257"],
+     "hexSource": "photo",
+     "finish": "wood",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3112258657-pla-plastik-dlya.html",
+       "sku": "13201"
+      }
+     ],
+     "photo": "https://images.prom.ua/7531854903_w500_h500_pla-w-plastik-dlya.jpg"
+    },
+    {
+     "name": "темне дерево",
+     "hex": ["#875f4f"],
+     "hexSource": "photo",
+     "finish": "wood",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://pochatok-filament.com/ua/p3112649777-pla-plastik-dlya.html",
+       "sku": "13202"
+      }
+     ],
+     "photo": "https://images.prom.ua/7531926040_w500_h500_pla-w-dlya-3d-druku.jpg"
+    }
+   ]
+  },
+  {
+   "id": "pochatok-filament-pva",
+   "name": "PVA",
+   "material": "PVA",
+   "series": null,
+   "specs": null,
+   "specSource": null,
+   "colors": [
+    {
+     "name": "безкольоровий",
+     "hex": ["#f6f1dd"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://pochatok-filament.com/ua/p1834148374-pva-filament-nit.html",
+       "sku": "73001"
+      }
+     ],
+     "photo": "https://images.prom.ua/2865441934_w500_h500_pva-filament-nitka.jpg"
+    }
+   ]
+  }
+ ]
+}

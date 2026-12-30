@@ -1,0 +1,141 @@
+{
+ "brand": "Армія Друк",
+ "storeId": "armyprint",
+ "site": "https://armyprint.com",
+ "country": "UA",
+ "checkedAt": "2026-12-30",
+ "lines": [
+  {
+   "id": "armiia-druk-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [250, 270],
+    "bedTemp": [70, 80]
+   },
+   "specSource": "https://armyprint.com/product/petg-black/",
+   "colors": [
+    {
+     "name": "синій",
+     "hex": ["#0654b5"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://armyprint.com/product/petg-blue/",
+       "sku": "PETG-BLU-3"
+      }
+     ],
+     "photo": "https://armyprint.com/photos/spool-blue.jpg"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#a7b1b8"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://armyprint.com/product/petg-gray/",
+       "sku": "PETG-GRY-3"
+      }
+     ],
+     "photo": "https://armyprint.com/photos/spool-light.jpg"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#546240"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://armyprint.com/product/petg-khaki/",
+       "sku": "PETG-KHK-3"
+      }
+     ],
+     "photo": "https://armyprint.com/photos/spool-khaki.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#db070e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://armyprint.com/product/petg-red/",
+       "sku": "PETG-RED-3"
+      }
+     ],
+     "photo": "https://armyprint.com/photos/spool-red.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#555553"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://armyprint.com/product/petg-black/",
+       "sku": "PETG-BLK-3"
+      }
+     ],
+     "photo": "https://armyprint.com/photos/winding-01.jpg"
+    }
+   ]
+  },
+  {
+   "id": "armiia-druk-petg-clear",
+   "name": "PETG Clear",
+   "material": "PETG",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [250, 270],
+    "bedTemp": [70, 80]
+   },
+   "specSource": "https://armyprint.com/product/petg-clear/",
+   "colors": [
+    {
+     "name": "прозорий",
+     "hex": ["#e4ecf3"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://armyprint.com/product/petg-clear/",
+       "sku": "PETG-CLR-3"
+      }
+     ],
+     "photo": "https://armyprint.com/photos/spool-clear.jpg"
+    }
+   ]
+  },
+  {
+   "id": "armiia-druk-petg-esd",
+   "name": "PETG-ESD",
+   "material": "PETG-ESD",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [250, 270],
+    "bedTemp": [70, 80]
+   },
+   "specSource": "https://armyprint.com/product/petg-esd-black/",
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#1b1716"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://armyprint.com/product/petg-esd-black/",
+       "sku": "PETG-ESD-BLK-3"
+      }
+     ],
+     "photo": "https://armyprint.com/photos/spools-3kg.jpg"
+    }
+   ]
+  }
+ ]
+}

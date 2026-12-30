@@ -1,0 +1,1242 @@
+{
+ "brand": "Plexiwire",
+ "storeId": "plexiwire",
+ "site": "https://shop.plexiwire.com.ua",
+ "country": "UA",
+ "checkedAt": "2026-12-30",
+ "lines": [
+  {
+   "id": "plexiwire-abs",
+   "name": "ABS",
+   "material": "ABS",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [235, 250],
+    "bedTemp": [90, 110]
+   },
+   "specSource": "https://shop.plexiwire.com.ua/abs-filament/abs-black-300/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f1f2f0"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-white-400/",
+       "sku": "ABS-102400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/34/1800x1800l80mc100/abs-white-400-60104683379115.webp"
+    },
+    {
+     "name": "блакитний",
+     "hex": ["#02aee5"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-light-blue-400/",
+       "sku": "ABS-116400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/2/1800x1800l80mc100/78337817042404.webp"
+    },
+    {
+     "name": "бордовий",
+     "hex": ["#792f37"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-maroon-400/",
+       "sku": "ABS-111400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/50/1800x1800l80mc100/84283109062683.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#fbd301"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-yellow-400/",
+       "sku": "ABS-103400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/44/1800x1800l80mc100/61538069115491.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#039147"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-green-400/",
+       "sku": "ABS-106400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/42/1800x1800l80mc100/22011388150863.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#60331a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-brown-400/",
+       "sku": "ABS-113400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/4/1800x1800l80mc100/16865919094952.webp"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#f3eee0"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-natural-400/",
+       "sku": "ABS-101400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/46/1800x1800l80mc100/49716337349273.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#f58202"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-orange-400/",
+       "sku": "ABS-104400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/48/1800x1800l80mc100/92039261494462.webp"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#e66fab"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-pink-400/",
+       "sku": "ABS-110400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/6/1800x1800l80mc100/66782666048944.webp"
+    },
+    {
+     "name": "салатовий",
+     "hex": ["#03b834"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-lime-green-400/",
+       "sku": "ABS-109400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/8/1800x1800l80mc100/56015042258836.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#0e509e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-blue-400/",
+       "sku": "ABS-107400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/40/1800x1800l80mc100/29132126290218.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#9a9a9d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-gray-400/",
+       "sku": "ABS-115400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/14/1800x1800l80mc100/23514260261645.webp"
+    },
+    {
+     "name": "срібло",
+     "hex": ["#85878a"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-silver-400/",
+       "sku": "ABS-114400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/12/1800x1800l80mc100/37172001546175.webp"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#6f4399"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-purple-400/",
+       "sku": "ABS-112400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/10/1800x1800l80mc100/72135120012814.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#cf143c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-red-400/",
+       "sku": "ABS-105400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/38/1800x1800l80mc100/76168391914674.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#181819"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/abs-black-300/",
+       "sku": "ABS-108300"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/37/1800x1800l80mc100/abs-black-300-89350079612717.webp"
+    }
+   ]
+  },
+  {
+   "id": "plexiwire-abs-cf",
+   "name": "ABS-CF",
+   "material": "ABS-CF",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [235, 250],
+    "bedTemp": [90, 110]
+   },
+   "specSource": "https://shop.plexiwire.com.ua/abs-cf10-filament/abs-cf10-black-100/",
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#1e1f1e"],
+     "hexSource": "photo",
+     "finish": "cf",
+     "packs": [
+      {
+       "weightKg": 0.25,
+       "url": "https://shop.plexiwire.com.ua/abs-cf10-filament/abs-cf10-black-100/",
+       "sku": "ABS-1208100"
+      },
+      {
+       "weightKg": 0.5,
+       "url": "https://shop.plexiwire.com.ua/abs-cf10-filament/abs-cf10-black-200/",
+       "sku": "ABS-1208200"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/36/1800x1800l80mc100/abs-cf10-black-100-49145033277497.webp"
+    }
+   ]
+  },
+  {
+   "id": "plexiwire-abs-plus",
+   "name": "ABS+",
+   "material": "ABS+",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [235, 250],
+    "bedTemp": [90, 110],
+    "maxUseTemp": 85
+   },
+   "specSource": "https://shop.plexiwire.com.ua/abs-plus-filament/abs-plus-black-400/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f1f2f0"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-plus-filament/abs-plus-white-400/",
+       "sku": "ABS+302400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/29/1800x1800l80mc100/54666631481833.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#fcd901"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-plus-filament/abs-plus-yellow-400/",
+       "sku": "ABS+303400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/26/1800x1800l80mc100/48749960352074.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#03985a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-plus-filament/abs-plus-green-400/",
+       "sku": "ABS+306400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/24/1800x1800l80mc100/82235787405064.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#0266de"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-plus-filament/abs-plus-blue-400/",
+       "sku": "ABS+307400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/25/1800x1800l80mc100/95355466669745.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#848d89"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-plus-filament/abs-plus-grey-400/",
+       "sku": "ABS+315400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/43/1800x1800l80mc100/35703234923632.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#b01a2b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-plus-filament/abs-plus-red-400/",
+       "sku": "ABS+305400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/27/1800x1800l80mc100/49853351172520.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#212121"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-plus-filament/abs-plus-black-400/",
+       "sku": "ABS+308400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/28/1800x1800l80mc100/81469226571396.webp"
+    }
+   ]
+  },
+  {
+   "id": "plexiwire-asa",
+   "name": "ASA",
+   "material": "ASA",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [260, 270],
+    "bedTemp": [90, 100],
+    "cooling": "off",
+    "maxFlow": 12,
+    "density": 1.07,
+    "vicat": 94,
+    "maxUseTemp": 93,
+    "enclosure": "recommended"
+   },
+   "specSource": "https://shop.plexiwire.com.ua/abs-filament/asa-white-400/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#eff2f3"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/abs-filament/asa-white-400/",
+       "sku": "ASA-702400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/6/1800x1800l80mc100/asa-white-400-78292651683828.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#0ca35e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/asa-filament/asa-green-400/",
+       "sku": "ASA-706400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/15/1800x1800l80mc100/asa-green-400-58678972817595.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#0133a1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/asa-filament/asa-blue-400/",
+       "sku": "ASA-707400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/12/1800x1800l80mc100/asa-blue-400-92364776829441.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#777b7f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/asa-filament/asa-gray-400/",
+       "sku": "ASA-715400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/24/1800x1800l80mc100/asa-gray-400-17463841870030.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#4b493f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/asa-filament/asa-khaki-400/",
+       "sku": "ASA-717400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/21/1800x1800l80mc100/asa-khaki-400-72198026910838.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#ee1b27"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/asa-filament/asa-red-400/",
+       "sku": "ASA-705400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/18/1800x1800l80mc100/asa-red-400-62621007860404.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#0d0d0a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://shop.plexiwire.com.ua/asa-filament/asa-black-400/",
+       "sku": "ASA-708400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/9/1800x1800l80mc100/asa-black-400-36524236578370.webp"
+    }
+   ]
+  },
+  {
+   "id": "plexiwire-flex",
+   "name": "FLEX",
+   "material": "FLEX",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [230, 250],
+    "bedTemp": [50, 80],
+    "shore": "90A"
+   },
+   "specSource": "https://shop.plexiwire.com.ua/flex-filament/flex-black-100/",
+   "colors": [
+    {
+     "name": "жовтий",
+     "hex": ["#ddb401"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.9,
+       "url": "https://shop.plexiwire.com.ua/flex-filament/flex-yellow-300/",
+       "sku": "FLEX-603300"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/23/1800x1800l80mc100/flex-yellow-300-21895339813339.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#008c57"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.9,
+       "url": "https://shop.plexiwire.com.ua/flex-filament/flex-green-300/",
+       "sku": "FLEX-606300"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/21/1800x1800l80mc100/flex-green-300-14277239217804.webp"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#c7bfa3"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.6,
+       "url": "https://shop.plexiwire.com.ua/flex-filament/flex-natural-200/",
+       "sku": "FLEX-601200"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/3/1800x1800l80mc100/flex-natural-200-93364403560956.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#dd6600"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.9,
+       "url": "https://shop.plexiwire.com.ua/flex-filament/flex-orange-300/",
+       "sku": "FLEX-604300"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/17/1800x1800l80mc100/flex-orange-300-24423800063158.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#014090"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.3,
+       "url": "https://shop.plexiwire.com.ua/plexiwire-filament/flex-blue-100/",
+       "sku": "FLEX-607100"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/4/1800x1800l80mc100/flex-blue-100-23224236451996.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#828683"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.3,
+       "url": "https://shop.plexiwire.com.ua/plexiwire-filament/flex-gray-100/",
+       "sku": "FLEX-615100"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/6/1800x1800l80mc100/flex-gray-100-93600867400643.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#b9172a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.9,
+       "url": "https://shop.plexiwire.com.ua/flex-filament/flex-red-300/",
+       "sku": "FLEX-605300"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/13/1800x1800l80mc100/flex-red-300-26530632827486.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#302f2f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.3,
+       "url": "https://shop.plexiwire.com.ua/flex-filament/flex-black-100/",
+       "sku": "FLEX-608100"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/5/1800x1800l80mc100/flex-black-100-18564812396554.webp"
+    }
+   ]
+  },
+  {
+   "id": "plexiwire-nylon",
+   "name": "Nylon",
+   "material": "Nylon",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [250, 265],
+    "bedTemp": [100, 120],
+    "drying": {
+     "temp": [80, 80],
+     "hours": [3, null]
+    }
+   },
+   "specSource": "https://shop.plexiwire.com.ua/nylon-filament/nylon-black-300/",
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#dfe2e2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.55,
+       "url": "https://shop.plexiwire.com.ua/nylon-filament/nylon-natural-200/",
+       "sku": "NYLON-401200"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/34/1800x1800l80mc100/46772417887904.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#141311"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.825,
+       "url": "https://shop.plexiwire.com.ua/nylon-filament/nylon-black-300/",
+       "sku": "NYLON-408300"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/32/1800x1800l80mc100/44602001283438.webp"
+    }
+   ]
+  },
+  {
+   "id": "plexiwire-nylon-cf",
+   "name": "Nylon-CF",
+   "material": "Nylon-CF",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [255, 265],
+    "bedTemp": [100, 120]
+   },
+   "specSource": "https://shop.plexiwire.com.ua/nylon-filament/nylon-cf10-black-200/",
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#31322e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.55,
+       "url": "https://shop.plexiwire.com.ua/nylon-filament/nylon-cf10-black-200/",
+       "sku": "NYLON-1008200"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/17/1800x1800l80mc100/22833407420606.webp"
+    }
+   ]
+  },
+  {
+   "id": "plexiwire-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [230, 255],
+    "bedTemp": [50, 70]
+   },
+   "specSource": "https://shop.plexiwire.com.ua/petg-filament/petg-black-300/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#eff1f2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.9,
+       "url": "https://shop.plexiwire.com.ua/petg-filament/petg-white-300/",
+       "sku": "PETG-802300"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/1/1800x1800l80mc100/petg-white-300-58981815275634.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#eece30"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://shop.plexiwire.com.ua/petg-filament/petg-yellow-400/",
+       "sku": "PETG-803400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/8/1800x1800l80mc100/petg-yellow-400-82205745648459.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#3b8152"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://shop.plexiwire.com.ua/petg-filament/petg-green-400/",
+       "sku": "PETG-806400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/10/1800x1800l80mc100/petg-green-400-18047963894815.webp"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#c3c6c2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://shop.plexiwire.com.ua/petg-filament/petg-plastik-dlya-3d-printera-naturalnyy-400m-12kg-175mm/",
+       "sku": "PETG-801400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/48/1800x1800l80mc100/petg-plastik-dlya-3d-printera-naturalnyy-400m-12kg-175mm-86001158779375.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#e16425"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://shop.plexiwire.com.ua/petg-filament/petg-orange-400/",
+       "sku": "PETG-804400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/9/1800x1800l80mc100/petg-orange-400-78914764569295.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#145096"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://shop.plexiwire.com.ua/petg-filament/petg-blue-400/",
+       "sku": "PETG-807400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/6/1800x1800l80mc100/petg-blue-400-44683802159679.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#85837c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://shop.plexiwire.com.ua/petg-filament/petg-gray-400/",
+       "sku": "PETG-815400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/12/1800x1800l80mc100/petg-gray-400-74456251509873.webp"
+    },
+    {
+     "name": "срібло",
+     "hex": ["#90918b"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://shop.plexiwire.com.ua/petg-filament/petg-silver-400/",
+       "sku": "PETG-814400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/6/1800x1800l80mc100/petg-silver-400-96291729710761.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#4a5c29"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://shop.plexiwire.com.ua/petg-filament/petg-khaki-400/",
+       "sku": "PETG-817400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/37/1800x1800l80mc100/petg-khaki-400-62372859347529.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#a61522"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://shop.plexiwire.com.ua/petg-filament/petg-red-400/",
+       "sku": "PETG-805400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/4/1800x1800l80mc100/petg-red-400-96606932941574.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#1e1e1c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.9,
+       "url": "https://shop.plexiwire.com.ua/petg-filament/petg-black-300/",
+       "sku": "PETG-808300"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/3/1800x1800l80mc100/petg-black-300-95400691672003.webp"
+    }
+   ]
+  },
+  {
+   "id": "plexiwire-petg-cf",
+   "name": "PETG-CF",
+   "material": "PETG-CF",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [230, 255],
+    "bedTemp": [50, 70]
+   },
+   "specSource": "https://shop.plexiwire.com.ua/petg-cf10-filament/petg-cf10-black-100/",
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#211d1e"],
+     "hexSource": "photo",
+     "finish": "cf",
+     "packs": [
+      {
+       "weightKg": 0.3,
+       "url": "https://shop.plexiwire.com.ua/petg-cf10-filament/petg-cf10-black-100/",
+       "sku": "PETG-1808100"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/1/1800x1800l80mc100/petg-cf10-black-100-99585226284475.webp"
+    }
+   ]
+  },
+  {
+   "id": "plexiwire-pla",
+   "name": "PLA",
+   "material": "PLA",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [205, 220],
+    "bedTemp": [40, 60]
+   },
+   "specSource": "https://shop.plexiwire.com.ua/pla-filament/pla-black-400/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f0f2f1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-white-400/",
+       "sku": "PLA-502400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/34/1800x1800l80mc100/pla-white-400-20577876223427.webp"
+    },
+    {
+     "name": "блакитний",
+     "hex": ["#4084c7"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-light-blue-400/",
+       "sku": "PLA-516400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/44/1800x1800l80mc100/pla-light-blue-400-28558833771823.webp"
+    },
+    {
+     "name": "бронза",
+     "hex": ["#986b39"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/plexiwire-filament/pla-bronze-400/",
+       "sku": "PLA-518400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/9/1800x1800l80mc100/pla-bronze-400-56696008180437.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#e2b401"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-yellow-400/",
+       "sku": "PLA-503400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/28/1800x1800l80mc100/pla-yellow-400-39557784605484.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#038658"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-green-400/",
+       "sku": "PLA-506400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/22/1800x1800l80mc100/pla-green-400-85561254606524.webp"
+    },
+    {
+     "name": "золото",
+     "hex": ["#9f6f10"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-gold-400/",
+       "sku": "PLA-519400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/27/1800x1800l80mc100/pla-gold-400-65845087372830.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#7c472c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-brown-400/",
+       "sku": "PLA-513400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/30/1800x1800l80mc100/pla-brown-400-41902652893845.webp"
+    },
+    {
+     "name": "мідь",
+     "hex": ["#6f3c31"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-copper-400/",
+       "sku": "PLA-521400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/36/1800x1800l80mc100/pla-copper-400-71730377410406.webp"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#d7c8ae"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-natural-400/",
+       "sku": "PLA-501400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/16/1800x1800l80mc100/pla-natural-400-68525940400364.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#f96a02"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-orange-400/",
+       "sku": "PLA-504400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/24/1800x1800l80mc100/pla-orange-400-40338988798278.webp"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#d7819f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-pink-400/",
+       "sku": "PLA-510400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/38/1800x1800l80mc100/pla-pink-400-16932620705148.webp"
+    },
+    {
+     "name": "салатовий",
+     "hex": ["#59a90d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-lime-green-400/",
+       "sku": "PLA-509400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/42/1800x1800l80mc100/pla-lime-green-400-55952319377252.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#005ac8"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-blue-400/",
+       "sku": "PLA-507400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/20/1800x1800l80mc100/pla-blue-400-74336013194863.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#7f8281"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-gray-400/",
+       "sku": "PLA-515400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/46/1800x1800l80mc100/pla-gray-400-37383022060040.webp"
+    },
+    {
+     "name": "срібло",
+     "hex": ["#7f7d74"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-silver-400/",
+       "sku": "PLA-514400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/14/1800x1800l80mc100/pla-silver-400-64946099816224.webp"
+    },
+    {
+     "name": "сталь",
+     "hex": ["#696e71"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-steel-400/",
+       "sku": "PLA-520400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/37/1800x1800l80mc100/pla-steel-400-30966598934222.webp"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#a782c5"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-purple-400/",
+       "sku": "PLA-512400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/32/1280x1280l80mc100/pla-purple-400-74304206240506.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#4f5e33"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-khaki-400/",
+       "sku": "PLA-517400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/40/1800x1800l80mc100/pla-khaki-400-30167510511311.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#d9111d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-red-400/",
+       "sku": "PLA-505400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/26/1800x1800l80mc100/pla-red-400-26212095840632.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#26241f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-black-400/",
+       "sku": "PLA-508400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/18/1800x1800l80mc100/pla-black-400-95669052229785.webp"
+    }
+   ]
+  },
+  {
+   "id": "plexiwire-pla-glitter",
+   "name": "PLA Glitter",
+   "material": "PLA",
+   "series": "Glitter",
+   "specs": {
+    "nozzleTemp": [205, 220],
+    "bedTemp": [40, 60]
+   },
+   "specSource": "https://shop.plexiwire.com.ua/pla-filament/pla-glitter-maroon-400/",
+   "colors": [
+    {
+     "name": "бордовий glitter",
+     "hex": ["#71352d"],
+     "hexSource": "photo",
+     "finish": "sparkle",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-filament/pla-glitter-maroon-400/",
+       "sku": "PLA-526400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/40/1800x1800l80mc100/pla-glitter-maroon-400-29431101749989.webp"
+    },
+    {
+     "name": "зелений glitter",
+     "hex": ["#03614b"],
+     "hexSource": "photo",
+     "finish": "sparkle",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-glitter-filament/pla-glitter-green-400/",
+       "sku": "PLA-523400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/46/1800x1800l80mc100/pla-glitter-green-400-53632591637518.webp"
+    },
+    {
+     "name": "маджента glitter",
+     "hex": ["#923c65"],
+     "hexSource": "photo",
+     "finish": "sparkle",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-glitter-filament/pla-glitter-magenta-400/",
+       "sku": "PLA-525400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/49/1800x1800l80mc100/pla-glitter-magenta-400-95830959812562.webp"
+    },
+    {
+     "name": "оліва glitter",
+     "hex": ["#6f6520"],
+     "hexSource": "photo",
+     "finish": "sparkle",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-glitter-filament/pla-glitter-olive-400/",
+       "sku": "PLA-524400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/2/1800x1800l80mc100/pla-glitter-olive-400-99931632107146.webp"
+    },
+    {
+     "name": "синій glitter",
+     "hex": ["#063d6c"],
+     "hexSource": "photo",
+     "finish": "sparkle",
+     "packs": [
+      {
+       "weightKg": 1.185,
+       "url": "https://shop.plexiwire.com.ua/pla-glitter-filament/pla-glitter-blue-400/",
+       "sku": "PLA-522400"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/43/1800x1800l80mc100/pla-glitter-blue-400-11570268658079.webp"
+    }
+   ]
+  },
+  {
+   "id": "plexiwire-pla-cf",
+   "name": "PLA-CF",
+   "material": "PLA-CF",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [205, 220],
+    "bedTemp": [40, 60]
+   },
+   "specSource": "https://shop.plexiwire.com.ua/pla-cf10-filament/pla-cf10-black-100/",
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#1d191a"],
+     "hexSource": "photo",
+     "finish": "cf",
+     "packs": [
+      {
+       "weightKg": 0.3,
+       "url": "https://shop.plexiwire.com.ua/pla-cf10-filament/pla-cf10-black-100/",
+       "sku": "PLA-608100"
+      },
+      {
+       "weightKg": 0.6,
+       "url": "https://shop.plexiwire.com.ua/pla-cf10-filament/pla-cf10-black-200/",
+       "sku": "PLA-608200"
+      }
+     ],
+     "photo": "https://shop.plexiwire.com.ua/content/images/50/1800x1800l80mc100/pla-cf10-black-100-88407772661273.webp"
+    }
+   ]
+  }
+ ]
+}

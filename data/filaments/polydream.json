@@ -1,0 +1,1461 @@
+{
+ "brand": "Polydream",
+ "storeId": "polydream",
+ "site": "https://polydreamshop.co.ua",
+ "country": "UA",
+ "checkedAt": "2026-12-30",
+ "lines": [
+  {
+   "id": "polydream-abs",
+   "name": "ABS",
+   "material": "ABS",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [225, 240],
+    "bedTemp": [100, 110],
+    "cooling": "off"
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/abs-abs-plastik--bezheviy/23338994/",
+   "colors": [
+    {
+     "name": "бежевий",
+     "hex": ["#e3a97e"],
+     "hexSource": "photo",
+     "ral": "RAL 1001",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--bezheviy/23338994/",
+       "sku": "ABS1001/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--bezheviy/23338995/",
+       "sku": "ABS1001/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ABS%202026/ABS_beige_(burya_v_pusteli)_SHI.png"
+    },
+    {
+     "name": "жовто-золотий",
+     "hex": ["#facd2e"],
+     "hexSource": "photo",
+     "ral": "RAL 1004",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--zhovto-zolotiy/23338906/",
+       "sku": "ABS1004/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--zhovto-zolotiy/23338907/",
+       "sku": "ABS1004/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ABS%202026/ABS_yellow_gold_(zhovto_zolotyi)_1_compressed_basic.jpg"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#10a35d"],
+     "hexSource": "photo",
+     "ral": "RAL 6029",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--zeleniy/23338852/",
+       "sku": "ABS6029/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--zeleniy/23338853/",
+       "sku": "ABS6029/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ABS%202026/ABS_green_(zelenyi)_SHI.png"
+    },
+    {
+     "name": "зелено-бежевий",
+     "hex": ["#9e9963"],
+     "hexSource": "photo",
+     "ral": "RAL 1000",
+     "packs": [
+      {
+       "weightKg": 0.5,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--zeleno-bezhev/23338992/",
+       "sku": "ABS1000/05"
+      },
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--zeleno-bezhev/23338991/",
+       "sku": "ABS1000/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--zeleno-bezhev/23338993/",
+       "sku": "ABS1000/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ABS%20plus%202026/ABS_green_beige_C.png"
+    },
+    {
+     "name": "натуральний",
+     "hex": ["#e8e4ca"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--naturalniy/23338845/",
+       "sku": "ABS0000/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--naturalniy/23338847/",
+       "sku": "ABS0000/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ABS%202026/ABS_natural_(naturalnyi)_SHI.png"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#f83a25"],
+     "hexSource": "photo",
+     "ral": "RAL 3028",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--chervoniy/23338855/",
+       "sku": "ABS3028/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--chervoniy/23338854/",
+       "sku": "ABS3028/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ABS%202026/ABS_red_(chervonyi)_SHI.png"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#4d4d4d"],
+     "hexSource": "photo",
+     "ral": "RAL 9005",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--chorniy/23338840/",
+       "sku": "ABS9005/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/abs-abs-plastik--chorniy/23338842/",
+       "sku": "ABS9005/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ABS%202026/ABS_black_(chornyi)_SHI.png"
+    }
+   ]
+  },
+  {
+   "id": "polydream-asa",
+   "name": "ASA",
+   "material": "ASA",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [240, 260],
+    "bedTemp": [90, 110],
+    "cooling": "off"
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--biliy-slonova-kistka/23339151/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f4f1ee"],
+     "hexSource": "photo",
+     "ral": "RAL 9010",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--biliy-slonova-kistka/23339151/",
+       "sku": "ASAPro9010/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--biliy-slonova-kistka/23573546/",
+       "sku": "ASAPro9010/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ASA/ASA_9010.png"
+    },
+    {
+     "name": "жовто-золотий",
+     "hex": ["#f3d13e"],
+     "hexSource": "photo",
+     "ral": "RAL 1004",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku-zhovto-zolotiy/23395597/",
+       "sku": "ASAPro1004/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku-zhovto-zolotiy/23395598/",
+       "sku": "ASAPro1004/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ASA/ASA_yellow_gold_1004.png"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#535941"],
+     "hexSource": "photo",
+     "ral": "RAL 6020",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--hromoviy-zeleniy-haki-11817967/23339105/",
+       "sku": "ASAPro6020/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--hromoviy-zeleniy-haki-11817967/23573548/",
+       "sku": "ASAPro6020/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ASA/ASA_%D1%81hrome_green_(khaki)_1_SHI.png"
+    },
+    {
+     "name": "оливково-сірий",
+     "hex": ["#94896d"],
+     "hexSource": "photo",
+     "ral": "RAL 7016",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--olivkovo-siriy/23339152/",
+       "sku": "ASAPro7016/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--olivkovo-siriy/23573532/",
+       "sku": "ASAPro7016/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ASA/ASAOlevegrey.png"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#fe6e26"],
+     "hexSource": "photo",
+     "ral": "RAL 2008",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku-pom/23395591/",
+       "sku": "ASAPro2008/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku-pom/23395592/",
+       "sku": "ASAPro2008/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ASA/ASA_orange_2008.png"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#c6c9ca"],
+     "hexSource": "photo",
+     "ral": "RAL 7035",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku-svitlo-siriy/23395599/",
+       "sku": "ASAPro7035/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku-svitlo-siriy/23395600/",
+       "sku": "ASAPro7035/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ASA/ASA_light_grey_7035.png"
+    },
+    {
+     "name": "синій",
+     "hex": ["#2574bb"],
+     "hexSource": "photo",
+     "ral": "RAL 5005",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--signalniy-siniy/23339153/",
+       "sku": "ASAPro5005/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--signalniy-siniy/23573543/",
+       "sku": "ASAPro5005/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ASA/ASASignalBlue.png"
+    },
+    {
+     "name": "сланцево-сірий",
+     "hex": ["#6a6a6f"],
+     "hexSource": "photo",
+     "ral": "RAL 7015",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--slantsevo-siriy-11817966/23339103/",
+       "sku": "ASAPro7015/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--slantsevo-siriy-11817966/23573547/",
+       "sku": "ASAPro7015/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ASA/ASA_slantsevo_siryi_SHI.png"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#fb242b"],
+     "hexSource": "photo",
+     "ral": "RAL 3028",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku-chervoniy/23395593/",
+       "sku": "ASAPro3028/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku-chervoniy/23395594/",
+       "sku": "ASAPro3028/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ASA/ASA_red_3028.png"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#272727"],
+     "hexSource": "photo",
+     "ral": "RAL 9005",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--chorniy-9667384/23339081/",
+       "sku": "ASAPro9005/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku--chorniy-9667384/23573551/",
+       "sku": "ASAPro9005/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ASA/ASA_black_(chornyi)_1__SHI.png"
+    },
+    {
+     "name": "шоколадно-коричневий",
+     "hex": ["#60382e"],
+     "hexSource": "photo",
+     "ral": "RAL 8017",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku-shokoladno-korichneviy/23395595/",
+       "sku": "ASAPro8017/10"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/asa-pro-asa-pro-plastik-dlya-3d-druku-shokoladno-korichneviy/23395596/",
+       "sku": "ASAPro8017/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/ASA/ASA_chocolate_brown_8017.png"
+    }
+   ]
+  },
+  {
+   "id": "polydream-mabs",
+   "name": "mABS",
+   "material": "mABS",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [230, 260],
+    "bedTemp": [90, 110],
+    "fan": [0, 20]
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/mabs-mabs-plastik-dlya-3d-druku-naturalniy/23875016/",
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#eaecee"],
+     "hexSource": "photo",
+     "clear": "full",
+     "finish": "translucent",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/mabs-mabs-plastik-dlya-3d-druku-naturalniy/23875016/",
+       "sku": "MABS0000/10"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D0%B8/MABS/MABS_Polydream_natural_clear_notext.jpg"
+    }
+   ]
+  },
+  {
+   "id": "polydream-nylon",
+   "name": "Nylon",
+   "material": "Nylon",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [255, 265],
+    "bedTemp": [95, 105],
+    "cooling": "off",
+    "speed": [30, 50]
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/nylon-neylon-poliamid-6-plastik-dlya-3d-druku--chorniy-7089873/23339057/",
+   "colors": [
+    {
+     "name": "натуральний",
+     "hex": ["#eddcc6"],
+     "hexSource": "photo",
+     "ral": "RAL 1013",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://polydreamshop.co.ua/shop/nylon-neylon-poliamid-6-plastik-dlya-3d-druku--naturalniy-6982819/23339055/",
+       "sku": "NYLON1013/11"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/Nylon/Nylon_natural_(naturalnyi)_SHI.png"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#272727"],
+     "hexSource": "photo",
+     "ral": "RAL 9005",
+     "packs": [
+      {
+       "weightKg": null,
+       "url": "https://polydreamshop.co.ua/shop/nylon-neylon-poliamid-6-plastik-dlya-3d-druku--chorniy-7089873/23339057/",
+       "sku": "NYLON9005/11"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/Nylon/Nylon_black_(chornyi)_1__SHI.png"
+    }
+   ]
+  },
+  {
+   "id": "polydream-nylon-cf-cf10",
+   "name": "Nylon-CF CF10",
+   "material": "Nylon-CF",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [260, 290],
+    "bedTemp": [80, 100],
+    "fan": [0, 30],
+    "speed": [40, 120],
+    "drying": {
+     "temp": [70, 80],
+     "hours": [8, 12]
+    },
+    "hardenedNozzle": true,
+    "minNozzle": 0.4
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/neylon-pa6-cf10-nylon-plastik-dlya-3d-druku-chorniy/23887011/",
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#272727"],
+     "hexSource": "photo",
+     "finish": "cf",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/neylon-pa6-cf10-nylon-plastik-dlya-3d-druku-chorniy/23887011/",
+       "sku": "PA6CF10/10"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/Nylon/PA6CF.png"
+    }
+   ]
+  },
+  {
+   "id": "polydream-nylon-cf-ht-cf15",
+   "name": "Nylon-CF HT CF15",
+   "material": "Nylon-CF",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [270, 300],
+    "bedTemp": [80, 100],
+    "fan": [0, 30],
+    "speed": [40, 100],
+    "drying": {
+     "temp": [70, 80],
+     "hours": [8, 12]
+    },
+    "hardenedNozzle": true,
+    "minNozzle": 0.4
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/neylon-pa6-ht-cf15-nylon-plastik-dlya-3d-druku-chorniy/23887010/",
+   "colors": [
+    {
+     "name": "чорний",
+     "hex": ["#272727"],
+     "hexSource": "photo",
+     "finish": "cf",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://polydreamshop.co.ua/shop/neylon-pa6-ht-cf15-nylon-plastik-dlya-3d-druku-chorniy/23887010/",
+       "sku": "PA6HTCF15/10"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/Nylon/PA6CF.png"
+    }
+   ]
+  },
+  {
+   "id": "polydream-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [240, 260],
+    "bedTemp": [70, 80],
+    "fan": [50, 100]
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/petg-petg-plastik--chorniy/23338899/",
+   "colors": [
+    {
+     "name": "бірюзово-блакитний",
+     "hex": ["#02948c"],
+     "hexSource": "photo",
+     "ral": "RAL 5018",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--perlinno-fioletoviy/23339126/",
+       "sku": "PETG5018/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--perlinno-fioletoviy/23339128/",
+       "sku": "PETG5018/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--perlinno-fioletoviy/23339127/",
+       "sku": "PETG5018/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PETG/%D0%B1%D0%B5%D0%B7%20%D0%BA%D0%B0%D1%87%D0%BA%D0%B8/Polydream_PETG_Turquoise_Blue.png"
+    },
+    {
+     "name": "лимонно-жовтий",
+     "hex": ["#f9e004"],
+     "hexSource": "photo",
+     "ral": "RAL 1016",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--limonno-zhovtiy/23339154/",
+       "sku": "PETG1016/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--limonno-zhovtiy/23339156/",
+       "sku": "PETG1016/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--limonno-zhovtiy/23339155/",
+       "sku": "PETG1016/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PETG/PETG_lemon-1.png"
+    },
+    {
+     "name": "небесно-синій",
+     "hex": ["#02609f"],
+     "hexSource": "photo",
+     "ral": "RAL 5015",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--nebesno-sini/23339129/",
+       "sku": "PETG5015/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--nebesno-sini/23339131/",
+       "sku": "PETG5015/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--nebesno-sini/23339130/",
+       "sku": "PETG5015/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PETG/%D0%B1%D0%B5%D0%B7%20%D0%BA%D0%B0%D1%87%D0%BA%D0%B8/Polydream_PETG_Nebesno_syniy.png"
+    },
+    {
+     "name": "оливково-сірий",
+     "hex": ["#8f846a"],
+     "hexSource": "photo",
+     "ral": "RAL 7002",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--olivkovo-siriy/23339120/",
+       "sku": "PETG7002/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--olivkovo-siriy/23339122/",
+       "sku": "PETG7002/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--olivkovo-siriy/23339121/",
+       "sku": "PETG7002/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PETG/PETG_olive_grey_(olyvkovo_siryi)_1.png"
+    },
+    {
+     "name": "перлинно-фіолетовий",
+     "hex": ["#59349e"],
+     "hexSource": "photo",
+     "ral": "RAL 4011",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--perlinno-fioletoviy-7518899/23339132/",
+       "sku": "PETG4011/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--perlinno-fioletoviy-7518899/23339134/",
+       "sku": "PETG4011/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--perlinno-fioletoviy-7518899/23339133/",
+       "sku": "PETG4011/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PETG/PETG_Purple.png"
+    },
+    {
+     "name": "пурпурово-рожевий",
+     "hex": ["#f0449c"],
+     "hexSource": "photo",
+     "ral": "RAL 4010",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--purpurovo-rozheviy/23339123/",
+       "sku": "PETG4010/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--purpurovo-rozheviy/23339125/",
+       "sku": "PETG4010/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--purpurovo-rozheviy/23339124/",
+       "sku": "PETG4010/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PETG/PETG_purplish_pink_1.png"
+    },
+    {
+     "name": "світло-рожевий",
+     "hex": ["#f8a1a6"],
+     "hexSource": "photo",
+     "ral": "RAL 3015",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--svitlo-rozheviy/23339114/",
+       "sku": "PETG3015/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--svitlo-rozheviy/23339116/",
+       "sku": "PETG3015/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--svitlo-rozheviy/23339115/",
+       "sku": "PETG3015/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PETG/PETG_light_Pink.png"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#bcbdbe"],
+     "hexSource": "photo",
+     "ral": "RAL 7035",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku-svitlo-siriy/23339161/",
+       "sku": "PETG7035/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku-svitlo-siriy/23339163/",
+       "sku": "PETG7035/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku-svitlo-siriy/23339162/",
+       "sku": "PETG7035/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PETG/%D0%B1%D0%B5%D0%B7%20%D0%BA%D0%B0%D1%87%D0%BA%D0%B8/Polydream_PETG_Light_Gray.png"
+    },
+    {
+     "name": "синій",
+     "hex": ["#0659b2"],
+     "hexSource": "photo",
+     "ral": "RAL 5005",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--nebesno-siniy/23339111/",
+       "sku": "PETG5005/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--nebesno-siniy/23339113/",
+       "sku": "PETG5005/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--nebesno-siniy/23339112/",
+       "sku": "PETG5005/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PETG/%D0%B1%D0%B5%D0%B7%20%D0%BA%D0%B0%D1%87%D0%BA%D0%B8/Polydream_PETG_Syniy.png"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#121212"],
+     "hexSource": "photo",
+     "ral": "RAL 9005",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik--chorniy/23338899/",
+       "sku": "PETG9005/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik--chorniy/23338902/",
+       "sku": "PETG9005/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik--chorniy/23338901/",
+       "sku": "PETG9005/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PETG/PETG_Black_-1.png"
+    }
+   ]
+  },
+  {
+   "id": "polydream-petg-clear",
+   "name": "PETG Clear",
+   "material": "PETG",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [240, 260],
+    "bedTemp": [70, 80],
+    "fan": [50, 100]
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--sapfirno-siniy-napivprozoriy-6362551/23339023/",
+   "colors": [
+    {
+     "name": "сапфірно-синій напівпрозорий",
+     "hex": ["#123a40"],
+     "hexSource": "photo",
+     "ral": "RAL 5003",
+     "finish": "translucent",
+     "clear": "semi",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--sapfirno-siniy-napivprozoriy-6362551/23339023/",
+       "sku": "PETG5003K/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--sapfirno-siniy-napivprozoriy-6362551/23339025/",
+       "sku": "PETG5003K/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--sapfirno-siniy-napivprozoriy-6362551/23339024/",
+       "sku": "PETG5003K/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PETG/%D0%B1%D0%B5%D0%B7%20%D0%BA%D0%B0%D1%87%D0%BA%D0%B8/Polydream_PETG_Translucent_Sapphire_Blue.png"
+    }
+   ]
+  },
+  {
+   "id": "polydream-petg-metallic",
+   "name": "PETG Metallic",
+   "material": "PETG",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [240, 260],
+    "bedTemp": [70, 80],
+    "fan": [50, 100]
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--siriy-metalik-8531811/23339078/",
+   "colors": [
+    {
+     "name": "сірий металік",
+     "hex": ["#8b929a"],
+     "hexSource": "photo",
+     "ral": "RAL 7001",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--siriy-metalik-8531811/23339078/",
+       "sku": "PETG7001/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--siriy-metalik-8531811/23339080/",
+       "sku": "PETG7001/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/petg-petg-plastik-dlya-3d-druku--siriy-metalik-8531811/23339079/",
+       "sku": "PETG7001/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PETG/%D0%B1%D0%B5%D0%B7%20%D0%BA%D0%B0%D1%87%D0%BA%D0%B8/Polydream_PETG_Metallic_Gray.png"
+    }
+   ]
+  },
+  {
+   "id": "polydream-pla",
+   "name": "PLA",
+   "material": "PLA",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [190, 220],
+    "bedTemp": [20, 60],
+    "cooling": "on"
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/pla-pla-plastik--chervoniy/23338971/",
+   "colors": [
+    {
+     "name": "бежевий",
+     "hex": ["#eab994"],
+     "hexSource": "photo",
+     "ral": "RAL 1001",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku--bezheviy-burya-v-pusteli-6819464/23339050/",
+       "sku": "PLA1001/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku--bezheviy-burya-v-pusteli-6819464/23339051/",
+       "sku": "PLA1001/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku--bezheviy-burya-v-pusteli-6819464/23339049/",
+       "sku": "PLA1001/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PLA%202026/PLA_beige_(bezhevyi)_1.jpg"
+    },
+    {
+     "name": "жовто-зелений",
+     "hex": ["#abe83c"],
+     "hexSource": "photo",
+     "ral": "RAL 6018",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--zhovto-zeleniy/23338974/",
+       "sku": "PLA6018/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--zhovto-zeleniy/23338976/",
+       "sku": "PLA6018/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--zhovto-zeleniy/23338975/",
+       "sku": "PLA6018/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PLA%202026/PLA_yellow-green_(zhovto-zelenyi)_1.jpg"
+    },
+    {
+     "name": "жовто-золотий",
+     "hex": ["#fdcc1c"],
+     "hexSource": "photo",
+     "ral": "RAL 1004",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--zhovto-zolotiy/23338963/",
+       "sku": "PLA1004/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--zhovto-zolotiy/23338965/",
+       "sku": "PLA1004/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--zhovto-zolotiy/23338964/",
+       "sku": "PLA1004/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PLA%202026/PLA_yellow_gold(zhovto_zolotyi)_1_SHI-1.png"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#17b065"],
+     "hexSource": "photo",
+     "ral": "RAL 6024",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--zhovto-zeleniy-2103213618/23338977/",
+       "sku": "PLA6024/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--zhovto-zeleniy-2103213618/23338979/",
+       "sku": "PLA6024/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--zhovto-zeleniy-2103213618/23338978/",
+       "sku": "PLA6024/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PLA%202026/PLA_greenzelenyi_1.jpg"
+    },
+    {
+     "name": "світло-рожевий",
+     "hex": ["#fdb8b6"],
+     "hexSource": "photo",
+     "ral": "RAL 3015",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku-svitlo-rozheviy/23339117/",
+       "sku": "PLA3015/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku-svitlo-rozheviy/23339119/",
+       "sku": "PLA3015/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku-svitlo-rozheviy/23339118/",
+       "sku": "PLA3015/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PLA%202026/PLA_light_pink_(svitlo_rozhevui)_1.jpg"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#d1cec5"],
+     "hexSource": "photo",
+     "ral": "RAL 7046",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku--siriy-6859300/23339053/",
+       "sku": "PLA7035/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku--siriy-6859300/23339054/",
+       "sku": "PLA7035/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku--siriy-6859300/23339052/",
+       "sku": "PLA7035/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PLA%202026/PLA_grey_(siryi)_1.jpg"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#936ad4"],
+     "hexSource": "photo",
+     "ral": "RAL 4005",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--fioletoviy/23338968/",
+       "sku": "PLA4005/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--fioletoviy/23338970/",
+       "sku": "PLA4005/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--fioletoviy/23338969/",
+       "sku": "PLA4005/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PLA%202026/PLA_violet_(fioletovyi)_1.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#f94731"],
+     "hexSource": "photo",
+     "ral": "RAL 3028",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--chervoniy/23338971/",
+       "sku": "PLA3028/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--chervoniy/23338973/",
+       "sku": "PLA3028/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--chervoniy/23338972/",
+       "sku": "PLA3028/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PLA%202026/PLA_red_(chervonyi)_1.jpg"
+    },
+    {
+     "name": "шоколадно-коричневий",
+     "hex": ["#745745"],
+     "hexSource": "photo",
+     "ral": "RAL 8017",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--shokoladno-korichneviy/23338985/",
+       "sku": "PLA8017/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--shokoladno-korichneviy/23338987/",
+       "sku": "PLA8017/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik--shokoladno-korichneviy/23338986/",
+       "sku": "PLA8017/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PLA%202026/PLA_brown(choko_korychnevyi)_1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "polydream-pla-glow",
+   "name": "PLA Glow",
+   "material": "PLA",
+   "series": "Glow",
+   "specs": {
+    "nozzleTemp": [190, 220],
+    "bedTemp": [20, 60],
+    "cooling": "on"
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku-siniy-fosforestsentniy-glow-in-the-dark/23339159/",
+   "colors": [
+    {
+     "name": "зелений фосфоресцентний",
+     "hex": ["#01a04b"],
+     "hexSource": "photo-dark",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku-zeleniy-fosforestsentniy-glow-in-the-dark/23339160/",
+       "sku": "PLA4769/12"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PLA%202026/PLA_glow_in_the_dark_green.jpg"
+    },
+    {
+     "name": "синій фосфоресцентний",
+     "hex": ["#027d86"],
+     "hexSource": "photo-dark",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku-siniy-fosforestsentniy-glow-in-the-dark/23339159/",
+       "sku": "PLA4768/12"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PLA%202026/PLA_glow_in_the_dark_blue.jpg"
+    }
+   ]
+  },
+  {
+   "id": "polydream-pla-pastel",
+   "name": "PLA Pastel",
+   "material": "PLA",
+   "series": "Pastel",
+   "specs": {
+    "nozzleTemp": [190, 220],
+    "bedTemp": [20, 60],
+    "cooling": "on"
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku--pastelno-siniy/23339005/",
+   "colors": [
+    {
+     "name": "пастельно-синій",
+     "hex": ["#aee8e9"],
+     "hexSource": "photo",
+     "ral": "RAL 5024",
+     "packs": [
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku--pastelno-siniy/23339005/",
+       "sku": "PLA5024/12"
+      },
+      {
+       "weightKg": 1.2,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku--pastelno-siniy/23339007/",
+       "sku": "PLA5024/12RR"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://polydreamshop.co.ua/shop/pla-pla-plastik-dlya-3d-druku--pastelno-siniy/23339006/",
+       "sku": "PLA5024/30"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/PLA%202026/PLA_pastel_blue_pastelno_syniy)_1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "polydream-tpu-d50",
+   "name": "TPU D50",
+   "material": "TPU",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [225, 250],
+    "bedTemp": [40, 80],
+    "cooling": "on",
+    "shore": "51–53D"
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/tpu-d50-plastik-dlya-3d-druku-serednya-tverdist--fioletoviy/23339135/",
+   "colors": [
+    {
+     "name": "зелений",
+     "hex": ["#01b16a"],
+     "hexSource": "photo",
+     "ral": "RAL 6024",
+     "packs": [
+      {
+       "weightKg": 1.1,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d50-plastik-dlya-3d-druku-serednya-tverdist--zele/23339100/",
+       "sku": "TPU-D506024/11"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/TPU/TPU_green_(zelenyi)_1_SHI_ball.png"
+    },
+    {
+     "name": "оливково-сірий",
+     "hex": ["#b09b6f"],
+     "hexSource": "photo",
+     "ral": "RAL 7002",
+     "packs": [
+      {
+       "weightKg": 1.1,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d50-plastik-dlya-3d-druku-serednya-tverdist--olivkovo-siriy/23339136/",
+       "sku": "TPU-D507002/11"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/TPU/TPU_olyvkovo_siryi_1_original_ball.jpg"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#714cc2"],
+     "hexSource": "photo",
+     "ral": "RAL 4005",
+     "packs": [
+      {
+       "weightKg": 1.1,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d50-plastik-dlya-3d-druku-serednya-tverdist--fioletoviy/23339135/",
+       "sku": "TPU-D504005/11"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D0%B8/TPU/TPUD504005.png"
+    }
+   ]
+  },
+  {
+   "id": "polydream-tpu-d55",
+   "name": "TPU D55",
+   "material": "TPU",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [225, 250],
+    "bedTemp": [40, 80],
+    "cooling": "on",
+    "shore": "55–57D"
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/tpu-d55-plastik-dlya-3d-druku-serednya-tverdist-olivkovo-siriy/23339157/",
+   "colors": [
+    {
+     "name": "оливково-сірий",
+     "hex": ["#b09b6f"],
+     "hexSource": "photo",
+     "ral": "RAL 7002",
+     "packs": [
+      {
+       "weightKg": 1.1,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d55-plastik-dlya-3d-druku-serednya-tverdist-olivkovo-siriy/23339157/",
+       "sku": "TPU-D557002/11"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d55-plastik-dlya-3d-druku-serednya-tverdist-olivkovo-siriy/23339158/",
+       "sku": "TPU-D557002/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/TPU/TPU_olyvkovo_siryi_1_original_ball.jpg"
+    }
+   ]
+  },
+  {
+   "id": "polydream-tpu-d60",
+   "name": "TPU D60",
+   "material": "TPU",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [225, 250],
+    "bedTemp": [40, 80],
+    "cooling": "on",
+    "shore": "60–62D"
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/tpu-d60-plastik-dlya-3d-druku-tverdiy--grafitoviy-siriy/23339149/",
+   "colors": [
+    {
+     "name": "графіт сірий",
+     "hex": ["#3d3f45"],
+     "hexSource": "photo",
+     "ral": "RAL 7024",
+     "packs": [
+      {
+       "weightKg": 1.1,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d60-plastik-dlya-3d-druku-tverdiy--grafitoviy-siriy/23339149/",
+       "sku": "TPU-D607024/11"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d60-plastik-dlya-3d-druku-tverdiy--grafitoviy-siriy/23339150/",
+       "sku": "TPU-D607024/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/TPU/1783799924227.png"
+    },
+    {
+     "name": "оливково-сірий",
+     "hex": ["#b09b6f"],
+     "hexSource": "photo",
+     "ral": "RAL 7002",
+     "packs": [
+      {
+       "weightKg": 1.1,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d60-plastik-dlya-3d-druku-tverdiy--olivkovo-siriy-10554420/23339102/",
+       "sku": "TPU-D607002/11"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d60-plastik-dlya-3d-druku-tverdiy--olivkovo-siriy-10554420/23339101/",
+       "sku": "TPU-D607002/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/TPU/TPU_olyvkovo_siryi_1_original_ball.jpg"
+    }
+   ]
+  },
+  {
+   "id": "polydream-tpu-d70",
+   "name": "TPU D70",
+   "material": "TPU",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [225, 255],
+    "bedTemp": [40, 95],
+    "cooling": "on",
+    "shore": "70D"
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--biliy/23339137/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f6f2ec"],
+     "hexSource": "photo",
+     "ral": "RAL 9003",
+     "packs": [
+      {
+       "weightKg": 1.1,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--biliy/23339137/",
+       "sku": "TPU-D709003/11"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--biliy/23339138/",
+       "sku": "TPU-D709003/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/TPU/TPU_white_(bilyi)_1_photo.jpg"
+    },
+    {
+     "name": "вогняно-червоний",
+     "hex": ["#c32629"],
+     "hexSource": "photo",
+     "ral": "RAL 3020",
+     "packs": [
+      {
+       "weightKg": 1.1,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--vognyano-chervoniy/23339143/",
+       "sku": "TPU-D703020/11"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--vognyano-chervoniy/23339144/",
+       "sku": "TPU-D703020/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/TPU/TPU_fire_red_(vognyano_chervonyi)_1__SHI.png"
+    },
+    {
+     "name": "графіт сірий",
+     "hex": ["#3d3f45"],
+     "hexSource": "photo",
+     "ral": "RAL 7024",
+     "packs": [
+      {
+       "weightKg": 1.1,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--grafitoviy-siriy/23339147/",
+       "sku": "TPU-D707024/11"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--grafitoviy-siriy/23339148/",
+       "sku": "TPU-D707024/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/TPU/1783799924227.png"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#f6f718"],
+     "hexSource": "photo",
+     "ral": "RAL 9003",
+     "packs": [
+      {
+       "weightKg": 1.1,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--zhovtiy/23339139/",
+       "sku": "TPU-D701016/11"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--zhovtiy/23339140/",
+       "sku": "TPU-D701016/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/TPU/TPU_yellow_(zhowtyi)_1_SHI.png"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#fd7513"],
+     "hexSource": "photo",
+     "ral": "RAL 2008",
+     "packs": [
+      {
+       "weightKg": 1.1,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--pomarancheviy/23339141/",
+       "sku": "TPU-D702008/11"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--pomarancheviy/23339142/",
+       "sku": "TPU-D702008/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/TPU/TPU_orange_(pomaranchevyi)_1__SHI_%D0%B8%D1%84%D0%B4%D0%B4.png"
+    }
+   ]
+  },
+  {
+   "id": "polydream-tpu-d70-metallic",
+   "name": "TPU D70 Metallic",
+   "material": "TPU",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [225, 255],
+    "bedTemp": [40, 95],
+    "cooling": "on",
+    "shore": "70D"
+   },
+   "specSource": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--siriy-metalik/23339145/",
+   "colors": [
+    {
+     "name": "сірий металік",
+     "hex": ["#95989e"],
+     "hexSource": "photo",
+     "ral": "RAL 7001",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1.1,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--siriy-metalik/23339145/",
+       "sku": "TPU-D707001/11"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://polydreamshop.co.ua/shop/tpu-d70-plastik-dlya-3d-druku-tverdiy--siriy-metalik/23339146/",
+       "sku": "TPU-D707001/25"
+      }
+     ],
+     "photo": "https://polydreamshop.co.ua/Media/shop-39663/New%20katalog%202026/TPU/TPU_grey_metal_(siryi_metalik)_1__SHI.png"
+    }
+   ]
+  }
+ ]
+}
