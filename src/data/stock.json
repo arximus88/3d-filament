@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-31T12:59:28.709Z",
+  "lastChecked": "2026-12-31T17:31:43.680Z",
   "companies": {
     "lbl-corp": {
       "PLA": "in",
@@ -116,6 +116,16 @@
       "PET": "in",
       "checkedAt": "2026-12-31T12:59:28.709Z"
     },
+    "esunua": {
+      "PLA": "in",
+      "PETG": "in",
+      "ABS": "in",
+      "ASA": "in",
+      "TPU": "in",
+      "PET": "out",
+      "TPE": "out",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
     "armyprint": {
       "PETG": "in",
       "PETG-ESD": "in",
@@ -135,7 +145,7 @@
     "skywire": {
       "PLA": "in",
       "PETG": "in",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     "boze": {
       "PLA": "in",

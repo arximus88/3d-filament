@@ -15,6 +15,7 @@ import { scrapePrestashop } from "./adapters/prestashop.mjs";
 import { scrapeWooCommerce } from "./adapters/woocommerce.mjs";
 import { scrapeBoze } from "./adapters/boze.mjs";
 import { scrapeArtline } from "./adapters/artline.mjs";
+import { scrapeEsunUa } from "./adapters/esunua.mjs";
 
 export const STORES = [
   // ---- Horoshop ----------------------------------------------------------
@@ -85,6 +86,7 @@ export const STORES = [
     base: "https://skywire.com.ua",
     variations: true,
     diameterMm: 1.75,
+    http: { timeoutMs: 60_000 }, // timed out at the default 25 s in the 2026-12-31 daily run
   },
 
   // ---- Prom.ua -----------------------------------------------------------
@@ -195,5 +197,14 @@ export const STORES = [
     base: "https://artline.ua",
     brandPages: ["creality", "bambu-lab", "elegoo", "esun"],
     brands: { Creality: "CN", "Bambu Lab": "CN", ELEGOO: "CN", eSUN: "CN" },
+  },
+  {
+    // The official eSUN supplier; orders are placed in its shop masteram.com.ua.
+    id: "esunua",
+    adapter: scrapeEsunUa,
+    brand: "eSUN",
+    origin: "imported",
+    base: "https://esunua.com",
+    diameterMm: 1.75,
   },
 ];

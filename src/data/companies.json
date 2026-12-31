@@ -193,6 +193,16 @@
     "description": "Широкий асортимент 3D принтерів та комплектуючих."
   },
   {
+    "id": "esunua",
+    "name": "Masteram (eSUN Україна)",
+    "type": "shop",
+    "city": "Київ",
+    "url": "https://esunua.com/",
+    "materials": ["PLA", "PETG", "ABS", "ASA", "TPU"],
+    "phone": "0 800 307 800",
+    "description": "Офіційний постачальник eSUN в Україні, компанія «Простір-Груп». Замовлення оформлює її магазин masteram.com.ua, офіси є також у Львові та Дніпрі."
+  },
+  {
     "id": "armyprint",
     "name": "Армія Друк",
     "type": "manufacturer",

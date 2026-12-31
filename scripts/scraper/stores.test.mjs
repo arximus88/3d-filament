@@ -2,6 +2,7 @@
 import { describe, expect, test } from "bun:test";
 import { parseArtlineListing } from "./adapters/artline.mjs";
 import { parseBozeListing } from "./adapters/boze.mjs";
+import { parseEsunListing } from "./adapters/esunua.mjs";
 import { parseWooItem, wooPrice } from "./adapters/woocommerce.mjs";
 import { STORES } from "./stores.mjs";
 
@@ -67,4 +68,12 @@ test("Artline listing: spools only, stock from the buy button", () => {
   expect(out).toHaveLength(2);
   expect(out[0]).toMatchObject({ material: "PETG", color: "синій", sku: "G00-B00", image: "https://img/x.webp", pricePerKg: 899, inStock: true, origin: "imported" });
   expect(out[1]).toMatchObject({ material: "PLA+", weightKg: 3, inStock: false });
+});
+
+test("eSUN Ukraine listing: English colours, price with a space, stock", () => {
+  const card = (name, price, pill) => `<article class="card"><img src="https://img/360/1.jpg?a" srcset="x"><h3 class="card__title"><a href="/products/x">Філамент для 3D-принтера eSUN ${name}, 1 кг</a></h3><strong class="card__price">${price} грн</strong><span class="pill">${pill}</span></article>`;
+  const [a, b, c] = parseEsunListing(card("ASA+ Cold White", "1 222", "В наявності") + card("PETG-CF Dark Grey", "1\u00a0316", "Немає в наявності") + card("TPU-87A CLEAR", "2 115", "В наявності"), store("esunua", "shop"));
+  expect(a).toMatchObject({ brand: "eSUN", origin: "imported", material: "ASA+", color: "білий", pricePerKg: 1222, diameterMm: 1.75, weightKg: 1, inStock: true, url: "https://esunua.com/products/x", image: "https://img/360/1.jpg?a" });
+  expect(b).toMatchObject({ material: "PETG-CF", color: "темно-сірий", pricePerSpool: 1316, inStock: false });
+  expect(c).toMatchObject({ material: "TPU", color: "прозорий" });
 });

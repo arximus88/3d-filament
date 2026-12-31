@@ -23,9 +23,7 @@
     },
     "skywire": {
       "products": 170,
-      "errors": 1,
-      "fatal": "The operation timed out.",
-      "stale": true
+      "errors": 0
     },
     "u3df": {
       "products": 177,
@@ -73,6 +71,10 @@
     },
     "artline": {
       "products": 481,
+      "errors": 0
+    },
+    "esunua": {
+      "products": 61,
       "errors": 0
     }
   },
@@ -7181,7 +7183,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13081-bilyj.webp",
       "inStock": true,
       "name": "Філамент PETG білий 01 — 3 кг, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7200,7 +7202,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13081-bilyj.webp",
       "inStock": true,
       "name": "Філамент PETG білий 01 — 3 кг",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7219,7 +7221,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14292-petdzh-1-kg-bilyj-na-plastyku_fajnal-2.webp",
       "inStock": true,
       "name": "Філамент PETG білий 01 — 1 кг, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7238,7 +7240,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14292-petdzh-1-kg-bilyj-na-plastyku_fajnal-2.webp",
       "inStock": true,
       "name": "Філамент PETG білий 01 — 1 кг",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7257,7 +7259,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/petg-bolotianyi-khaki-010-3kg-kotushka.webp",
       "inStock": true,
       "name": "Філамент PETG “Болотяний хакі” 010, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7276,7 +7278,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/petg-bolotianyi-khaki-010-3kg-kotushka.webp",
       "inStock": false,
       "name": "Філамент PETG “Болотяний хакі” 010",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7295,7 +7297,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/petg-bolotianyi-khaki-010-1kg-kotushka-zrazok.webp",
       "inStock": true,
       "name": "Філамент PETG “Болотяний хакі” 010, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7314,7 +7316,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/petg-bolotianyi-khaki-010-1kg-kotushka-zrazok.webp",
       "inStock": true,
       "name": "Філамент PETG “Болотяний хакі” 010",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7333,7 +7335,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14303-petdzh-1-kg-chervonyj-na-plastyku_fajnal-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Червоний” 014, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7352,7 +7354,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14303-petdzh-1-kg-chervonyj-na-plastyku_fajnal-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Червоний” 014",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7371,7 +7373,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13092-chervonyj.webp",
       "inStock": false,
       "name": "Філамент PETG “Червоний” 014, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7390,7 +7392,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13092-chervonyj.webp",
       "inStock": false,
       "name": "Філамент PETG “Червоний” 014",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7409,7 +7411,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14304-petdzh-1-kg-chornyj-na-plastyku_fajnal-1.webp",
       "inStock": true,
       "name": "Філамент PETG чорний 02, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7428,7 +7430,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14304-petdzh-1-kg-chornyj-na-plastyku_fajnal-1.webp",
       "inStock": true,
       "name": "Філамент PETG чорний 02",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7447,7 +7449,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13086-petg_chornyj_3kg_kotushka-1.webp",
       "inStock": true,
       "name": "Філамент PETG чорний 02, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7466,7 +7468,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13086-petg_chornyj_3kg_kotushka-1.webp",
       "inStock": false,
       "name": "Філамент PETG чорний 02",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7485,7 +7487,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/10/petg-purple-015-spool.webp",
       "inStock": false,
       "name": "Філамент PETG “Фіолетовий” 015, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7504,7 +7506,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/10/petg-purple-015-spool.webp",
       "inStock": false,
       "name": "Філамент PETG “Фіолетовий” 015",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7523,7 +7525,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13091-fioletovyj.webp",
       "inStock": false,
       "name": "Філамент PETG “Фіолетовий” 015, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7542,7 +7544,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13091-fioletovyj.webp",
       "inStock": false,
       "name": "Філамент PETG “Фіолетовий” 015",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7561,7 +7563,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13085-petg_petdzh_grafit_3kg_kotushka-1.webp",
       "inStock": false,
       "name": "Філамент PETG графітовий 04, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7580,7 +7582,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13085-petg_petdzh_grafit_3kg_kotushka-1.webp",
       "inStock": true,
       "name": "Філамент PETG графітовий 04",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7599,7 +7601,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14293-petdzh-1-kg-grafitovyj-na-plastyku_fajnal-1.webp",
       "inStock": true,
       "name": "Філамент PETG графітовий 04, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7618,7 +7620,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14293-petdzh-1-kg-grafitovyj-na-plastyku_fajnal-1.webp",
       "inStock": true,
       "name": "Філамент PETG графітовий 04",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7637,7 +7639,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/10/petg-cappuccino-022-spool.webp",
       "inStock": true,
       "name": "Філамент PETG «Капучино» 022, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7656,7 +7658,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/10/petg-cappuccino-022-spool.webp",
       "inStock": true,
       "name": "Філамент PETG «Капучино» 022",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7675,7 +7677,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13087-pla_kojot_3kg_kotushka-1.webp",
       "inStock": true,
       "name": "Філамент PETG “Койот” 05, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7694,7 +7696,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13087-pla_kojot_3kg_kotushka-1.webp",
       "inStock": true,
       "name": "Філамент PETG “Койот” 05",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7713,7 +7715,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2025/09/img_7602-2.jpg",
       "inStock": true,
       "name": "Філамент PETG “Койот” 05, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7732,7 +7734,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2025/09/img_7602-2.jpg",
       "inStock": true,
       "name": "Філамент PETG “Койот” 05",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7751,7 +7753,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14410-lyalkovyj-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Ляльковий” 021, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7770,7 +7772,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14410-lyalkovyj-1.webp",
       "inStock": true,
       "name": "Філамент PETG “Ляльковий” 021",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7789,7 +7791,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14297-petdzh-1-kg-neonovyj-yabluchnyj-na-plastyku_fajnal-1.webp",
       "inStock": false,
       "name": "Філамент PETG “неоновий яблучний” 016, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7808,7 +7810,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14297-petdzh-1-kg-neonovyj-yabluchnyj-na-plastyku_fajnal-1.webp",
       "inStock": false,
       "name": "Філамент PETG “неоновий яблучний” 016",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7827,7 +7829,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14291-petdzh-1-kg-kashtan-na-plastyku_fajnal-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Каштановий” 013, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7846,7 +7848,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14291-petdzh-1-kg-kashtan-na-plastyku_fajnal-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Каштановий” 013",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7865,7 +7867,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13083-kashtanovyj-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Каштановий” 013, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7884,7 +7886,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13083-kashtanovyj-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Каштановий” 013",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7903,7 +7905,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14298-petdzh-1-kg-persykovyj-neon-na-plastyku_fajnal-2.webp",
       "inStock": false,
       "name": "Філамент PETG “персиковий неон” 019, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7922,7 +7924,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14298-petdzh-1-kg-persykovyj-neon-na-plastyku_fajnal-2.webp",
       "inStock": true,
       "name": "Філамент PETG “персиковий неон” 019",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7941,7 +7943,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13089-prozoryj.webp",
       "inStock": true,
       "name": "Філамент PETG «Прозорий» 05, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7960,7 +7962,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13089-prozoryj.webp",
       "inStock": true,
       "name": "Філамент PETG «Прозорий» 05",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7979,7 +7981,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14299-petdzh-1-kg-prozoryj-na-plastyku_fajnal-1.webp",
       "inStock": true,
       "name": "Філамент PETG «Прозорий» 05, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -7998,7 +8000,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14299-petdzh-1-kg-prozoryj-na-plastyku_fajnal-1.webp",
       "inStock": true,
       "name": "Філамент PETG «Прозорий» 05",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8017,7 +8019,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14305-petdzh-slonova-kistka-1-kg-na-kot.webp",
       "inStock": true,
       "name": "Філамент PETG “Слонова кістка (BONE)” 07, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8036,7 +8038,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14305-petdzh-slonova-kistka-1-kg-na-kot.webp",
       "inStock": true,
       "name": "Філамент PETG “Слонова кістка (BONE)” 07",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8055,7 +8057,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13090-slonova-kistkajpg.webp",
       "inStock": true,
       "name": "Філамент PETG “Слонова кістка (BONE)” 07, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8074,7 +8076,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13090-slonova-kistkajpg.webp",
       "inStock": true,
       "name": "Філамент PETG “Слонова кістка (BONE)” 07",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8093,7 +8095,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14314-petedzh-3-kg-smaragd.webp",
       "inStock": true,
       "name": "Філамент PETG “смарагдовий” 018, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8112,7 +8114,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14314-petedzh-3-kg-smaragd.webp",
       "inStock": true,
       "name": "Філамент PETG “смарагдовий” 018",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8131,7 +8133,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14302-petdzh-1-kg-smaragd-na-plastyku_fajnal-1.webp",
       "inStock": true,
       "name": "Філамент PETG “смарагдовий” 018, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8150,7 +8152,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14302-petdzh-1-kg-smaragd-na-plastyku_fajnal-1.webp",
       "inStock": true,
       "name": "Філамент PETG “смарагдовий” 018",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8169,7 +8171,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14300-petdzh-1-kg-sygnalnyj-lajm-na-plastyku_fajnal-2.webp",
       "inStock": false,
       "name": "Філамент PETG “сигнальний лайм” 017, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8188,7 +8190,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14300-petdzh-1-kg-sygnalnyj-lajm-na-plastyku_fajnal-2.webp",
       "inStock": false,
       "name": "Філамент PETG “сигнальний лайм” 017",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8207,7 +8209,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14311-pla_petdzh_cynij_3kg_kotushka-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Синій” 09, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8226,7 +8228,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14311-pla_petdzh_cynij_3kg_kotushka-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Синій” 09",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8245,7 +8247,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14301-petdzh-1-kg-synij-na-pl-kot-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Синій” 09, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8264,7 +8266,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14301-petdzh-1-kg-synij-na-pl-kot-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Синій” 09",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8283,7 +8285,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14313-petdzh-tytanovyj-3-kg-kot.webp",
       "inStock": true,
       "name": "Філамент PETG “Титановий сірий” 020, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8302,7 +8304,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14313-petdzh-tytanovyj-3-kg-kot.webp",
       "inStock": true,
       "name": "Філамент PETG “Титановий сірий” 020",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8321,7 +8323,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14307-tytanovyj-siryj-petdzh-1-kg-na-kot.webp",
       "inStock": true,
       "name": "Філамент PETG “Титановий сірий” 020, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8340,7 +8342,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14307-tytanovyj-siryj-petdzh-1-kg-na-kot.webp",
       "inStock": true,
       "name": "Філамент PETG “Титановий сірий” 020",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8359,7 +8361,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14294-petdzh-1-kg-zhovtyj-na-plastyku_fajnal-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Жовтий” 08, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8378,7 +8380,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/14294-petdzh-1-kg-zhovtyj-na-plastyku_fajnal-1.webp",
       "inStock": false,
       "name": "Філамент PETG “Жовтий” 08",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8397,7 +8399,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13082-zhovtyj.webp",
       "inStock": false,
       "name": "Філамент PETG “Жовтий” 08, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8416,7 +8418,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13082-zhovtyj.webp",
       "inStock": false,
       "name": "Філамент PETG “Жовтий” 08",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8435,7 +8437,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13044-pla_bilyj1kgnakot-2.webp",
       "inStock": true,
       "name": "Філамент PLA+ білий 01, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8454,7 +8456,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13044-pla_bilyj1kgnakot-2.webp",
       "inStock": true,
       "name": "Філамент PLA+ білий 01",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8473,7 +8475,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13119-fajnal_bilyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ білий 01, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8492,7 +8494,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13119-fajnal_bilyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ білий 01",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8511,7 +8513,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13032-pla-bilyj-marmur-1kgnakotjpg-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ білий мармур 020, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8530,7 +8532,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13032-pla-bilyj-marmur-1kgnakotjpg-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ білий мармур 020",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8549,7 +8551,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-blakytnyj-040-kotushka.webp",
       "inStock": true,
       "name": "Філамент PLA+ блакитний 040, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8568,7 +8570,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-blakytnyj-040-kotushka.webp",
       "inStock": true,
       "name": "Філамент PLA+ блакитний 040",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8587,7 +8589,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13112-fajnal-burgundi-2.webp",
       "inStock": false,
       "name": "Філамент PLA+ «Бургунді» 028, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8606,7 +8608,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13112-fajnal-burgundi-2.webp",
       "inStock": false,
       "name": "Філамент PLA+ «Бургунді» 028",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8625,7 +8627,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13104-burgundi-2-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Бургунді» 028, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8644,7 +8646,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13104-burgundi-2-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Бургунді» 028",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8663,7 +8665,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-chervonyj-041-kotushka.webp",
       "inStock": true,
       "name": "Філамент PLA+ червоний 041, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8682,7 +8684,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-chervonyj-041-kotushka.webp",
       "inStock": true,
       "name": "Філамент PLA+ червоний 041",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8701,7 +8703,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13043-pla-chornyj_1kg_na_kot.webp",
       "inStock": true,
       "name": "Філамент PLA+ чорний 02, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8720,7 +8722,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13043-pla-chornyj_1kg_na_kot.webp",
       "inStock": true,
       "name": "Філамент PLA+ чорний 02",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8739,7 +8741,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13118-fajnal-chornyj-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ чорний 02, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8758,7 +8760,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13118-fajnal-chornyj-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ чорний 02",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8777,7 +8779,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13042-pla-czeglyanyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ цегляний 11, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8796,7 +8798,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13042-pla-czeglyanyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ цегляний 11",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8815,7 +8817,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13049-fialka.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Фіалковий» 034, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8834,7 +8836,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13049-fialka.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Фіалковий» 034",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8853,7 +8855,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13023-gellovin.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Гелловін» 023, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8872,7 +8874,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13023-gellovin.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Гелловін» 023",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8891,7 +8893,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13033-pla-glyboka-biryuza-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Глибока бірюза» 031, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8910,7 +8912,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13033-pla-glyboka-biryuza-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Глибока бірюза» 031",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8929,7 +8931,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13024-grafitovyj-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ графітовий 03, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8948,7 +8950,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13024-grafitovyj-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ графітовий 03",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8967,7 +8969,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13113-fajnal-grafit-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ графітовий 03, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -8986,7 +8988,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13113-fajnal-grafit-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ графітовий 03",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9005,7 +9007,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13041-pla-haki.webp",
       "inStock": true,
       "name": "Філамент PLA+ “Хакі” 017, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9024,7 +9026,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13041-pla-haki.webp",
       "inStock": true,
       "name": "Філамент PLA+ “Хакі” 017",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9043,7 +9045,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13117-fajnal-haki-1.webp",
       "inStock": false,
       "name": "Філамент PLA+ “Хакі” 017, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9062,7 +9064,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13117-fajnal-haki-1.webp",
       "inStock": false,
       "name": "Філамент PLA+ “Хакі” 017",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9081,7 +9083,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13114-fajnal-kamuflyazhnyj_3kg_kot-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Камуфляжний хакі» 037, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9100,7 +9102,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13114-fajnal-kamuflyazhnyj_3kg_kot-1.webp",
       "inStock": false,
       "name": "Філамент PLA+ «Камуфляжний хакі» 037",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9119,7 +9121,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13027-kamuflyazhnyj-haki-pla.webp",
       "inStock": false,
       "name": "Філамент PLA+ «Камуфляжний хакі» 037, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9138,7 +9140,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13027-kamuflyazhnyj-haki-pla.webp",
       "inStock": false,
       "name": "Філамент PLA+ «Камуфляжний хакі» 037",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9157,7 +9159,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13034-pla-karmin.webp",
       "inStock": false,
       "name": "Філамент PLA+ «Карміновий» 027, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9176,7 +9178,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13034-pla-karmin.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Карміновий» 027",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9195,7 +9197,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13076-petdzh_zhovtyj-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Лимонний» 038, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9214,7 +9216,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13076-petdzh_zhovtyj-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Лимонний» 038",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9233,7 +9235,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13029-nebesnyj-blakytnyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Небесний блакитний» 030, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9252,7 +9254,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13029-nebesnyj-blakytnyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Небесний блакитний» 030",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9271,7 +9273,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13031-nutella.webp",
       "inStock": true,
       "name": "Філамент PLA+ нутелла 12, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9290,7 +9292,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13031-nutella.webp",
       "inStock": true,
       "name": "Філамент PLA+ нутелла 12",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9309,7 +9311,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13162-pla_nutella_3kg_kotushka-1.webp",
       "inStock": false,
       "name": "Філамент PLA+ нутелла 12, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9328,7 +9330,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13162-pla_nutella_3kg_kotushka-1.webp",
       "inStock": false,
       "name": "Філамент PLA+ нутелла 12",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9347,7 +9349,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13089-prozoryj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Прозорий» 032, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9366,7 +9368,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13089-prozoryj.webp",
       "inStock": false,
       "name": "Філамент PLA+ «Прозорий» 032",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9385,7 +9387,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13045-prozoryj-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Прозорий» 032, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9404,7 +9406,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13045-prozoryj-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Прозорий» 032",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9423,7 +9425,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13105-royal.webp",
       "inStock": false,
       "name": "Філамент PLA+ «Роял» 026, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9442,7 +9444,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13105-royal.webp",
       "inStock": false,
       "name": "Філамент PLA+ «Роял» 026",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9461,7 +9463,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13035-pla-sapfir.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Сапфір» 035, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9480,7 +9482,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13035-pla-sapfir.webp",
       "inStock": false,
       "name": "Філамент PLA+ «Сапфір» 035",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9499,7 +9501,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13037-pla-siryj.webp",
       "inStock": true,
       "name": "Філамент PLA+ сірий 016, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9518,7 +9520,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13037-pla-siryj.webp",
       "inStock": true,
       "name": "Філамент PLA+ сірий 016",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9537,7 +9539,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13115-fajnal-siryj-1.webp",
       "inStock": false,
       "name": "Філамент PLA+ сірий 016, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9556,7 +9558,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13115-fajnal-siryj-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ сірий 016",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9575,7 +9577,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13047-smaragdovyj-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ смарагдовий 07, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9594,7 +9596,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13047-smaragdovyj-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ смарагдовий 07",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9613,7 +9615,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13116-fajnal-smaragl-1.webp",
       "inStock": false,
       "name": "Філамент PLA+ смарагдовий 07, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9632,7 +9634,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13116-fajnal-smaragl-1.webp",
       "inStock": false,
       "name": "Філамент PLA+ смарагдовий 07",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9651,7 +9653,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-sonyashnykovyj-039-kotushka.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Соняшниковий» 039, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9670,7 +9672,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-sonyashnykovyj-039-kotushka.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Соняшниковий» 039",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9689,7 +9691,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13039-pla-temnyj-fioletovyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ темний фіолетовий 05, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9708,7 +9710,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13039-pla-temnyj-fioletovyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ темний фіолетовий 05",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9727,7 +9729,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13048-tifani.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Тіффані» 029, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9746,7 +9748,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13048-tifani.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Тіффані» 029",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9765,7 +9767,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13040-pla-tilesnyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Тілесний» 022, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9784,7 +9786,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13040-pla-tilesnyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Тілесний» 022",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9803,7 +9805,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13022-voloshkovyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Волошковий» 033, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9822,7 +9824,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13022-voloshkovyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Волошковий» 033",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9841,7 +9843,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13050-yagidnyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Ягідний» 025, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9860,7 +9862,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13050-yagidnyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Ягідний» 025",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9879,7 +9881,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13051-yaskravyj-salatovyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Яскравий салатовий» 036, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9898,7 +9900,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13051-yaskravyj-salatovyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Яскравий салатовий» 036",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9917,7 +9919,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13026-zefirnyj-rozhevyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Зефірний рожевий» 024, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9936,7 +9938,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13026-zefirnyj-rozhevyj.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Зефірний рожевий» 024",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9955,7 +9957,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13025-zgushhenka-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Згущене молоко» 021, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9974,7 +9976,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13025-zgushhenka-1.webp",
       "inStock": true,
       "name": "Філамент PLA+ «Згущене молоко» 021",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -9993,7 +9995,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/11320-perehid.webp",
       "inStock": false,
       "name": "Перехідний PETG 1 кг, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10012,7 +10014,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/11320-perehid.webp",
       "inStock": false,
       "name": "Перехідний PETG 1 кг",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10031,7 +10033,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/11320-perehid.webp",
       "inStock": false,
       "name": "Перехідний PETG 3 кг, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10050,7 +10052,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/11320-perehid.webp",
       "inStock": false,
       "name": "Перехідний PETG 3 кг",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10069,7 +10071,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/11320-perehid.webp",
       "inStock": true,
       "name": "Перехідний PLA 1 кг, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10088,7 +10090,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/11320-perehid.webp",
       "inStock": true,
       "name": "Перехідний PLA 1 кг",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10107,7 +10109,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/11320-perehid.webp",
       "inStock": true,
       "name": "Перехідний PLA 3 кг, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10126,7 +10128,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/11320-perehid.webp",
       "inStock": false,
       "name": "Перехідний PLA 3 кг",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10145,7 +10147,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-biryuzovo-zelenyj-perlamutr-0003-kotushka.webp",
       "inStock": true,
       "name": "PLA+ «Бірюзово-зелений перламутр» 0003, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10164,7 +10166,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-biryuzovo-zelenyj-perlamutr-0003-kotushka.webp",
       "inStock": true,
       "name": "PLA+ «Бірюзово-зелений перламутр» 0003",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10183,7 +10185,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-metallic-antratsytovyj-003-refil-i-vaza.webp",
       "inStock": true,
       "name": "PLA+ METALLIC «Антрацитовий» 003, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10202,7 +10204,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-metallic-antratsytovyj-003-refil-i-vaza.webp",
       "inStock": true,
       "name": "PLA+ METALLIC «Антрацитовий» 003",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10221,7 +10223,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-metallic-indygo-004-refil-i-vaza.webp",
       "inStock": true,
       "name": "PLA+ METALLIC «Індиго» 004, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10240,7 +10242,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-metallic-indygo-004-refil-i-vaza.webp",
       "inStock": true,
       "name": "PLA+ METALLIC «Індиго» 004",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10259,7 +10261,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-silk-smaragdovyj-perlamutr-0003-refil-i-vaza.webp",
       "inStock": true,
       "name": "PLA+ METALLIC «Смарагдовий» 001, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10278,7 +10280,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-silk-smaragdovyj-perlamutr-0003-refil-i-vaza.webp",
       "inStock": true,
       "name": "PLA+ METALLIC «Смарагдовий» 001",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10297,7 +10299,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-metallic-stalevo-synij-002-vaza-v7.webp",
       "inStock": true,
       "name": "PLA+ METALLIC «Сталево-синій» 002, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10316,7 +10318,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-metallic-stalevo-synij-002-vaza-v7.webp",
       "inStock": true,
       "name": "PLA+ METALLIC «Сталево-синій» 002",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10335,7 +10337,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13036-pla-silk-malynovyj-perlamutr.webp",
       "inStock": true,
       "name": "PLA+ «Малиновий перламутр» 0001, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10354,7 +10356,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13036-pla-silk-malynovyj-perlamutr.webp",
       "inStock": true,
       "name": "PLA+ «Малиновий перламутр» 0001",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10373,7 +10375,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13046-silk-molochnyj-perlamutr.webp",
       "inStock": true,
       "name": "PLA+ «Молочний перламутр» 0002, без котушки",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "skywire",
@@ -10392,7 +10394,7 @@
       "image": "https://skywire.com.ua/wp-content/uploads/2026/07/13046-silk-molochnyj-perlamutr.webp",
       "inStock": true,
       "name": "PLA+ «Молочний перламутр» 0002",
-      "checkedAt": "2026-12-31T10:50:06.975Z"
+      "checkedAt": "2026-12-31T17:31:19.801Z"
     },
     {
       "store": "u3df",
@@ -70073,13 +70075,1290 @@
       "origin": "imported",
       "brandCountry": "CN",
       "checkedAt": "2026-12-31T12:59:28.709Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "ABS-CF",
+      "color": "чорний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1598,
+      "pricePerKg": 1598,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-abs-cf-black",
+      "image": "https://i85.psgsm.net/masteram.com.ua/p/929631/360/929631.jpg?4341b48532480504e21de2aa32306c99",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN ABS-CF Black, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "ABS",
+      "color": "чорний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1316,
+      "pricePerKg": 1316,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-abs-fr-black",
+      "image": "https://i92.psgsm.net/masteram.com.ua/p/929639/360/929639.jpg?fcd0622d82e0cf438d9ce44d7268b43b",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN ABS-FR Black, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "ABS-GF",
+      "color": "чорний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1598,
+      "pricePerKg": 1598,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-abs-gf-black",
+      "image": "https://i77.psgsm.net/masteram.com.ua/p/929636/360/929636.jpg?0ca00cbcebc4ee93757f2a1cb0922e89",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN ABS-GF Black, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "ABS",
+      "color": "чорний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1128,
+      "pricePerKg": 1128,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-abs-ht-black",
+      "image": "https://i53.psgsm.net/masteram.com.ua/p/929628/360/929628.jpg?553468d474a4e09e3413b96cccf9e23e",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN ABS-HT Black, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "ABS+",
+      "color": "чорний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 799,
+      "pricePerKg": 799,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-absplus-black",
+      "image": "https://i09.psgsm.net/masteram.com.ua/p/929637/360/929637.jpg?158a51ee975af583829cc91a2aa45b1b",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN ABS+ Black, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "ABS+",
+      "color": "білий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 799,
+      "pricePerKg": 799,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-absplus-cold-white",
+      "image": "https://i96.psgsm.net/masteram.com.ua/p/929638/360/929638.jpg?d19ddb71d2340754cd81db491e23aaa9",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN ABS+ Cold White, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "ASA+",
+      "color": "чорний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1222,
+      "pricePerKg": 1222,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-asaplus-black",
+      "image": "https://i17.psgsm.net/masteram.com.ua/p/929632/360/929632.jpg?13f8f16c28c7b1bc31ea9e02b2afc7db",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN ASA+ Black, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "ASA+",
+      "color": "білий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1222,
+      "pricePerKg": 1222,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-asaplus-cold-white",
+      "image": "https://i53.psgsm.net/masteram.com.ua/p/929635/360/929635.jpg?799d05c4953fa9ff7d9c6e6c0b0c9c38",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN ASA+ Cold White, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PET",
+      "color": "зелений",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1128,
+      "pricePerKg": 1128,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pet-luminous-green",
+      "image": "https://i91.psgsm.net/masteram.com.ua/p/929673/360/929673.jpg?51d3d807bcc84f8620a9800bf8fdfd00",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PET-Luminous Green, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PETG",
+      "color": "чорний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-petg-basic-black",
+      "image": "https://i02.psgsm.net/masteram.com.ua/p/929592/360/929592.jpg?df7108a87b5abe3926e1331c6b58bfbc",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PETG-Basic Black, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PETG",
+      "color": "прозорий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-petg-basic-clear",
+      "image": "https://i62.psgsm.net/masteram.com.ua/p/929591/360/929591.jpg?e51e99b582afaa8eb9e649c310eb39fe",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PETG-Basic Clear, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PETG",
+      "color": "синій прозорий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-petg-basic-translucent-blue",
+      "image": "https://i46.psgsm.net/masteram.com.ua/p/929595/360/929595.jpg?f61b94447129cc5469ccc84eea5195a4",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PETG-Basic Translucent Blue, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PETG",
+      "color": "зелений прозорий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-petg-basic-translucent-green",
+      "image": "https://i54.psgsm.net/masteram.com.ua/p/929594/360/929594.jpg?6b34b40b2867be71a1ad49a5bf57df71",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PETG-Basic Translucent Green, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PETG",
+      "color": "білий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-petg-basic-white",
+      "image": "https://i54.psgsm.net/masteram.com.ua/p/929593/360/929593.jpg?46f34d2e583e47819c340f4ae316d383",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PETG-Basic White, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PETG-CF",
+      "color": "темно-сірий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1316,
+      "pricePerKg": 1316,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-petg-cf-dark-grey",
+      "image": "https://i08.psgsm.net/masteram.com.ua/p/929623/360/929623.jpg?2986194f9ca8197138fd14f0e9a6db1b",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PETG-CF Dark Grey, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PETG",
+      "color": "чорний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1504,
+      "pricePerKg": 1504,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-petg-esd-black",
+      "image": "https://i24.psgsm.net/masteram.com.ua/p/929624/360/929624.jpg?a3d923e300bbbb3f054545ca69499cc0",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PETG-ESD Black, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PETG",
+      "color": "темно-сірий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 705,
+      "pricePerKg": 705,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-petg-matte-dark-grey",
+      "image": "https://i47.psgsm.net/masteram.com.ua/p/929598/360/929598.jpg?4620b10cf9e493e5232dac2a443770f3",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PETG-Matte Dark Grey, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PETG",
+      "color": "бежевий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 705,
+      "pricePerKg": 705,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-petg-matte-light-khaki",
+      "image": "https://i10.psgsm.net/masteram.com.ua/p/929597/360/929597.jpg?b96f27b8e33d26b0bda849c9674be738",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PETG-Matte Light Khaki, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PETG",
+      "color": "світло-зелений",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 705,
+      "pricePerKg": 705,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-petg-matte-matcha-green",
+      "image": "https://i23.psgsm.net/masteram.com.ua/p/929599/360/929599.jpg?8f761b78dad804d422bcca12470a7ef1",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PETG-Matte Matcha Green, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PETG",
+      "color": "білий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 705,
+      "pricePerKg": 705,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-petg-matte-white",
+      "image": "https://i14.psgsm.net/masteram.com.ua/p/929596/360/929596.jpg?f2fd46f1a1556c5bea79053e783b6d4d",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PETG-Matte White, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "бежевий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-basic-beige",
+      "image": "https://i11.psgsm.net/masteram.com.ua/p/929586/360/929586.jpg?863cb4171292b4100cdfe89624534af5",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-Basic Beige, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "чорний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-basic-black",
+      "image": "https://i31.psgsm.net/masteram.com.ua/p/929581/360/929581.jpg?1f9a30c14c861bf2ed749929d56d2e01",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-Basic Black, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "слонова кістка",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-basic-bone-white",
+      "image": "https://i79.psgsm.net/masteram.com.ua/p/929587/360/929587.jpg?332d43535b19a13f941e4bc3ba1fd3d6",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-Basic Bone White, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "білий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-basic-cold-white",
+      "image": "https://i91.psgsm.net/masteram.com.ua/p/929582/360/929582.jpg?2e91b928a2a08ef416b18d1dc6797122",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-Basic Cold white, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "фіолетовий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-basic-grape-purple",
+      "image": "https://i38.psgsm.net/masteram.com.ua/p/929590/360/929590.jpg?2bb67ceb58aa7cd0c109e02b56e6967e",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-Basic Grape Purple, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "сірий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-basic-grey",
+      "image": "https://i54.psgsm.net/masteram.com.ua/p/929589/360/929589.jpg?d3ab0c37e749dd73b0ff5a087a544a6e",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-Basic Grey, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "темно-зелений",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-basic-holly-green",
+      "image": "https://i43.psgsm.net/masteram.com.ua/p/929585/360/929585.jpg?df0e8bafb90744ada13268a07c68c1fc",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-Basic Holly Green, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "оливковий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-basic-olive-green",
+      "image": "https://i47.psgsm.net/masteram.com.ua/p/929584/360/929584.jpg?4d1f56ce02364a79658a4ce08a641230",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-Basic Olive Green, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "білий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-basic-white",
+      "image": "https://i39.psgsm.net/masteram.com.ua/p/929583/360/929583.jpg?bdebe105a3217645c7221a927b29f5e4",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-Basic White, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "жовтий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 611,
+      "pricePerKg": 611,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-basic-yellow",
+      "image": "https://i30.psgsm.net/masteram.com.ua/p/929588/360/929588.jpg?d8cde27c367efd58e789ed73be56c304",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-Basic Yellow, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA-CF",
+      "color": "чорний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1316,
+      "pricePerKg": 1316,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-cf-black",
+      "image": "https://i14.psgsm.net/masteram.com.ua/p/929609/360/929609.jpg?41a7e1b51631c2af654888e6a0ea6715",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-CF Black, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "перехідний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1034,
+      "pricePerKg": 1034,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-clear-rainbow-flame-crystal",
+      "image": "https://i31.psgsm.net/masteram.com.ua/p/929674/360/929674.jpg?11719c04e5071e0f61da4ed83d3a243a",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Clear Rainbow Flame Crystal, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "перехідний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1034,
+      "pricePerKg": 1034,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-clear-rainbow-purple-blue-cyan",
+      "image": "https://i31.psgsm.net/masteram.com.ua/p/929676/360/929676.jpg?589a8a97e0e2c6e0576192160994ff71",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-Clear Rainbow Purple Blue Cyan, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "перехідний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1034,
+      "pricePerKg": 1034,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-clear-rainbow-purple-red",
+      "image": "https://i11.psgsm.net/masteram.com.ua/p/929675/360/929675.jpg?03ff592aeb2c3c5c4182bbb42f56f37f",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Clear Rainbow Purple Red, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "перехідний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1034,
+      "pricePerKg": 1034,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-clear-rainbow-translucent-blue-white",
+      "image": "https://i83.psgsm.net/masteram.com.ua/p/929677/360/929677.jpg?73db9945777e56d49ee58fb669cc918e",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Clear Rainbow Translucent Blue White, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "синій",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1222,
+      "pricePerKg": 1222,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-luminous-blue",
+      "image": "https://i55.psgsm.net/masteram.com.ua/p/929601/360/929601.jpg?74f5ad772a00111f9beea9dac89a6d93",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Luminous Blue, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "синій",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1222,
+      "pricePerKg": 1222,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-luminous-cored-blue",
+      "image": "https://i19.psgsm.net/masteram.com.ua/p/929671/360/929671.jpg?a04ff290df762e4106423967b7d12452",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Luminous Cored Blue, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "зелений",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1222,
+      "pricePerKg": 1222,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-luminous-cored-green",
+      "image": "https://i27.psgsm.net/masteram.com.ua/p/929672/360/929672.jpg?f670af68a6f939d2eba7dcc496fce937",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Luminous Cored Green, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "зелений",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1222,
+      "pricePerKg": 1222,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-luminous-green",
+      "image": "https://i03.psgsm.net/masteram.com.ua/p/929602/360/929602.jpg?e1cfd24b41ceaab51584024db40495df",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Luminous Green, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "білий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 2021,
+      "pricePerKg": 2021,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-lw-white",
+      "image": "https://i48.psgsm.net/masteram.com.ua/p/929622/360/929622.jpg?93cdcc7964ebf76ac8ea091f6b2bf583",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-LW White, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "золото",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1222,
+      "pricePerKg": 1222,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-magic-dark-twinkling-gold",
+      "image": "https://i70.psgsm.net/masteram.com.ua/p/929614/360/929614.jpg?ab2e38d849882eae69bf793d4a7c8c53",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Magic Dark Twinkling Gold, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "фіолетовий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1222,
+      "pricePerKg": 1222,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-magic-dark-twinkling-purple",
+      "image": "https://i38.psgsm.net/masteram.com.ua/p/929611/360/929611.jpg?fbd514efe2df32b27d8bf6132840927a",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Magic Dark Twinkling Purple, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "перехідний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 987,
+      "pricePerKg": 987,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-matte-rainbow-macaron",
+      "image": "https://i46.psgsm.net/masteram.com.ua/p/929665/360/929665.jpg?da5b6d460aa07a68dcdd5b0e6242b617",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN PLA-Matte Rainbow Macaron, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "перехідний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 987,
+      "pricePerKg": 987,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-matte-rainbow-ocean",
+      "image": "https://i50.psgsm.net/masteram.com.ua/p/929667/360/929667.jpg?f16c770b9e17782b97a8c09777dbcec8",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Matte Rainbow Ocean, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "перехідний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 987,
+      "pricePerKg": 987,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-matte-rainbow-paddy-field",
+      "image": "https://i95.psgsm.net/masteram.com.ua/p/929668/360/929668.jpg?b58dd345f9dffd0d7cf55a2e07a05c3b",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Matte Rainbow Paddy Field, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "перехідний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 987,
+      "pricePerKg": 987,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-matte-rainbow-sunrise",
+      "image": "https://i87.psgsm.net/masteram.com.ua/p/929669/360/929669.jpg?644337ab855479c045ce6b291170737a",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Matte Rainbow Sunrise, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "мармуровий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 987,
+      "pricePerKg": 987,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-rock-limestone",
+      "image": "https://i26.psgsm.net/masteram.com.ua/p/929608/360/929608.jpg?b07dc4b9833c26d320952b946c9c1732",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Rock Limestone, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "мармуровий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 987,
+      "pricePerKg": 987,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-rock-pegmatite",
+      "image": "https://i47.psgsm.net/masteram.com.ua/p/929607/360/929607.jpg?b0840c3ea75da5470e6f48ee793b4a85",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Rock Pegmatite, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "сірий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1128,
+      "pricePerKg": 1128,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-st-grey",
+      "image": "https://i98.psgsm.net/masteram.com.ua/p/929610/360/929610.jpg?280a48644201634fac5423224bd6e336",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-ST Grey, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": null,
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1504,
+      "pricePerKg": 1504,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-stars",
+      "image": "https://i67.psgsm.net/masteram.com.ua/p/929603/360/929603.jpg?c5708c2c78a6f265c0c514f02d950df1",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-Stars, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "блакитний прозорий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 893,
+      "pricePerKg": 893,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-translucent-light-blue",
+      "image": "https://i51.psgsm.net/masteram.com.ua/p/929600/360/929600.jpg?4c6aba720fa6578fd002e5abcb55043d",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA Translucent Light Blue, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "зі зміною кольору",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1081,
+      "pricePerKg": 1081,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-uv-color-change-blue",
+      "image": "https://i59.psgsm.net/masteram.com.ua/p/929605/360/929605.jpg?919ac2126c1719e16f23c3eb5b825b79",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-UV Color Change Blue, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "зі зміною кольору",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1081,
+      "pricePerKg": 1081,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-uv-color-change-fuchsia",
+      "image": "https://i19.psgsm.net/masteram.com.ua/p/929606/360/929606.jpg?9ea5eca16cb342de8be9f7ecd8bad6de",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-UV Color Change Fuchsia, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "PLA",
+      "color": "зі зміною кольору",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1081,
+      "pricePerKg": 1081,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-pla-uv-color-change-red",
+      "image": "https://i19.psgsm.net/masteram.com.ua/p/929604/360/929604.jpg?30854d68605f57ee16514605efd77ebf",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN PLA-UV Color Change Red, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "TPE",
+      "color": "чорний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1927,
+      "pricePerKg": 1927,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-tpe-83a-black",
+      "image": "https://i10.psgsm.net/masteram.com.ua/p/929660/360/929660.jpg?39aed89b5cb44d12847ba745ab771962",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN TPE-83A Black, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "TPU",
+      "color": "прозорий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 2115,
+      "pricePerKg": 2115,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-tpu-87a-clear",
+      "image": "https://i51.psgsm.net/masteram.com.ua/p/929670/360/929670.jpg?799ab9621b0e5240ec3c341fc39f4580",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN TPU-87A CLEAR, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "TPU",
+      "color": "чорний",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1269,
+      "pricePerKg": 1269,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-tpu-95a-black",
+      "image": "https://i21.psgsm.net/masteram.com.ua/p/929647/360/929647.jpg?e3b8d5a591ff9a3b6dcb7e684d5e8542",
+      "inStock": false,
+      "name": "Філамент для 3D-принтера eSUN TPU-95A Black, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "TPU",
+      "color": "прозорий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1269,
+      "pricePerKg": 1269,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-tpu-95a-clear",
+      "image": "https://i56.psgsm.net/masteram.com.ua/p/929649/360/929649.jpg?0e3c66056ab3e1c0ea84420850f49e64",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN TPU-95A Clear, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "TPU",
+      "color": "зі зміною кольору",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1833,
+      "pricePerKg": 1833,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-tpu-95a-color-change-by-temp",
+      "image": "https://i50.psgsm.net/masteram.com.ua/p/929661/360/929661.jpg?3fba69850a8bf412b0e583bb784dc18b",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN TPU-95A зі зміною кольору, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "TPU",
+      "color": "помаранчевий прозорий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1269,
+      "pricePerKg": 1269,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-tpu-95a-translucent-orange",
+      "image": "https://i68.psgsm.net/masteram.com.ua/p/929650/360/929650.jpg?588ee774b65b8acfa85ba776e2bfa62e",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN TPU-95A Translucent Orange, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
+    },
+    {
+      "store": "esunua",
+      "storeType": "shop",
+      "brand": "eSUN",
+      "material": "TPU",
+      "color": "білий",
+      "weightKg": 1,
+      "lengthM": null,
+      "diameterMm": 1.75,
+      "pricePerSpool": 1269,
+      "pricePerKg": 1269,
+      "currency": "UAH",
+      "sku": null,
+      "url": "https://esunua.com/products/esun-tpu-95a-white",
+      "image": "https://i24.psgsm.net/masteram.com.ua/p/929648/360/929648.jpg?26d13744cc95c8addd8a511a223a23c3",
+      "inStock": true,
+      "name": "Філамент для 3D-принтера eSUN TPU-95A White, 1 кг",
+      "origin": "imported",
+      "brandCountry": "CN",
+      "checkedAt": "2026-12-31T17:31:43.680Z"
     }
   ],
   "errors": [
-    {
-      "store": "skywire",
-      "fatal": "The operation timed out."
-    },
     {
       "store": "armyprint",
       "fatal": "HTTP 520 https://armyprint.com/products.json"
