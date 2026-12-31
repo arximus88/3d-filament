@@ -84,7 +84,7 @@
       "PC": "in",
       "FLEX": "in",
       "HIPS": "out",
-      "checkedAt": "2026-12-18T17:38:38.419Z"
+      "checkedAt": "2026-12-31T18:33:25.077Z"
     },
     "artline": {
       "PLA": "in",
@@ -124,7 +124,7 @@
       "TPU": "in",
       "PET": "out",
       "TPE": "out",
-      "checkedAt": "2026-12-31T17:31:43.680Z"
+      "checkedAt": "2026-12-31T18:33:25.077Z"
     },
     "armyprint": {
       "PETG": "in",
