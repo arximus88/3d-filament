@@ -34,6 +34,18 @@ const readJson = async (file, fallback) => {
 const writeJson = (file, data) => fs.writeFile(file, JSON.stringify(data, null, 2) + "\n");
 const log = (line) => process.stderr.write(line + "\n");
 
+// One unresponsive site (every page timing out three times) must not run the
+// whole job into the 30-minute limit of scrape.yml, or no store gets saved.
+const STORE_LIMIT_MS = Number(process.env.STORE_LIMIT_MS) || 12 * 60_000;
+
+function withinLimit(promise) {
+  let timer;
+  const limit = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`gave up after ${Math.round(STORE_LIMIT_MS / 1000)}s`)), STORE_LIMIT_MS);
+  });
+  return Promise.race([promise, limit]).finally(() => clearTimeout(timer));
+}
+
 async function scrapeStore(entry, company) {
   const store = { ...entry, type: company.type };
   const http = createClient(entry.http);
@@ -69,7 +81,7 @@ async function main() {
       const company = companies.find((c) => c.id === entry.id);
       try {
         if (!company) throw new Error(`"${entry.id}" is missing from companies.json`);
-        const r = await scrapeStore(entry, company);
+        const r = await withinLimit(scrapeStore(entry, company));
         if (r.products.length === 0) {
           // An adapter that caught its own request errors returns nothing;
           // name the first one, or a blocked request reads as changed markup.
@@ -131,3 +143,4 @@ async function main() {
 }
 
 await main();
+process.exit(0); // a store given up on may still be fetching
