@@ -25,6 +25,8 @@ jobs:
       - run: bun test
       # Скрейп також дописує в src/data/landings.json сторінки, що вперше пройшли поріг.
       - run: bun run scrape
+        env:
+          STORE_LIMIT_MS: 720000 # 12 min per store, well inside timeout-minutes
       - name: Commit data
         run: |
           git config user.name "github-actions[bot]"

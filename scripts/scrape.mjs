@@ -36,9 +36,11 @@ const log = (line) => process.stderr.write(line + "\n");
 
 // One unresponsive site (every page timing out three times) must not run the
 // whole job into the 30-minute limit of scrape.yml, or no store gets saved.
-const STORE_LIMIT_MS = Number(process.env.STORE_LIMIT_MS) || 12 * 60_000;
+// Set there; a local run has no limit (3D4U alone takes about 13 minutes).
+const STORE_LIMIT_MS = Number(process.env.STORE_LIMIT_MS) || null;
 
 function withinLimit(promise) {
+  if (!STORE_LIMIT_MS) return promise;
   let timer;
   const limit = new Promise((_, reject) => {
     timer = setTimeout(() => reject(new Error(`gave up after ${Math.round(STORE_LIMIT_MS / 1000)}s`)), STORE_LIMIT_MS);
