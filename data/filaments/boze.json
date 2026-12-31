@@ -1,0 +1,1251 @@
+{
+ "brand": "BOZE",
+ "storeId": "boze",
+ "site": "https://boze.com.ua/",
+ "country": "UA",
+ "checkedAt": "2026-12-31",
+ "lines": [
+  {
+   "id": "boze-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [245, 260],
+    "bedTemp": [70, 80],
+    "speed": [30, 80],
+    "cooling": "small-parts",
+    "density": 1.25,
+    "tensile": 50,
+    "elongation": 24,
+    "youngModulus": 1920,
+    "flexuralModulus": 1980,
+    "flexuralStrength": 76,
+    "impactUnnotched": 104,
+    "maxUseTemp": 70
+   },
+   "specSource": "https://boze.com.ua/copet-petg-bezh-1kg-ua",
+   "colors": [
+    {
+     "name": "бежевий",
+     "hex": ["#beba9e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-bezh-1kg-ua",
+       "sku": "CoPET (PETg) 09210"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pet_boze_beg-228x228.webp"
+    },
+    {
+     "name": "блакитний",
+     "hex": ["#6aa4bd"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-blakytnyi-1kg-ua",
+       "sku": "CoPET (PETg) LB0001"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_light_blue-228x228.webp"
+    },
+    {
+     "name": "білий",
+     "hex": ["#f1f2f0"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-bilyi-1kg-copet-petg-00010-ua",
+       "sku": "CoPET (PETg) 00210"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_white-228x228.webp"
+    },
+    {
+     "name": "галактичний синій",
+     "hex": ["#1e255f"],
+     "hexSource": "photo",
+     "finish": "sparkle",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-halaktychnyi-synii-1kg-ua",
+       "sku": "CoPET (PETg) GB06810"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_galaxy_blue-228x228.webp"
+    },
+    {
+     "name": "галактичний червоний",
+     "hex": ["#9b191c"],
+     "hexSource": "photo",
+     "finish": "sparkle",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-halaktychnyi-chervonyi-1kg-ua",
+       "sku": "CoPET (PETg) GR06910"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_galaxy_red-228x228.webp"
+    },
+    {
+     "name": "жовтий кремовий",
+     "hex": ["#ede25b"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-zhovtyi-kremovyi-1kg-copet-petg-00210-ua",
+       "sku": "CoPET (PETg) 00347"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/yelov kream pet_g-2-228x228.webp"
+    },
+    {
+     "name": "зелений мілітарі",
+     "hex": ["#5d8f2e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-zelenyi-militari-1kg-copet-petg-00167-ua",
+       "sku": "CoPET (PETg) 00167"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/CoPET (PETg) Green military-228x228.webp"
+    },
+    {
+     "name": "золото",
+     "hex": ["#d57e0a"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-zolotyi-1kg-ua",
+       "sku": "CoPET (PETg) PG003"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_gold_boze3d-228x228.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#6b4c45"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-korychnevyi-1kg-copet-petg-000135-ua",
+       "sku": "CoPET (PETg) 000135"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_broun-228x228.webp"
+    },
+    {
+     "name": "коричневий койот",
+     "hex": ["#d09540"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-korychnevyi-koiot-1kg-ua",
+       "sku": "CoPET (PETg) 000179"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_koyot2-228x228.webp"
+    },
+    {
+     "name": "мілітарі",
+     "hex": ["#99bd91"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-bilij-uk",
+       "sku": "CoPET (PETg) 00097"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_militari-228x228.webp"
+    },
+    {
+     "name": "пляшково-синій",
+     "hex": ["#13205f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-pliashechno-synii-1kg-ua",
+       "sku": "CoPET (PETg) TBB06510"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_bottle_blue-228x228.webp"
+    },
+    {
+     "name": "пляшково-червоний",
+     "hex": ["#a41519"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-pliashechno-chervonyi-1kg-ua",
+       "sku": "CoPET (PETg) TBR06410"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_bottle_red-228x228.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#ff2805"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-pomaranchevyi-1kg-copet-petg-00238-ua",
+       "sku": "CoPET (PETg) 00238"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_orange-228x228.webp"
+    },
+    {
+     "name": "світло-жовтий",
+     "hex": ["#f2c908"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-zhovtyi-pisok-1kg-copet-petg-00010-ua",
+       "sku": "CoPET (PETg) 000136"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/light_yellow-228x228.webp"
+    },
+    {
+     "name": "світло-зелений",
+     "hex": ["#12b54c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-svitlo-zelenyi-1kg-ua",
+       "sku": "CoPET (PETg) 00139"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_light_grin2-228x228.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#0b63cc"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-synii-1kg-copet-petg-00010-ua",
+       "sku": "CoPET (PETg) 00010"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_blue_2-228x228.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#c9d0c4"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-sirij-uk",
+       "sku": "CoPET (PETg) 0006"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_grey-2-228x228.webp"
+    },
+    {
+     "name": "сірий антрацит",
+     "hex": ["#4f6568"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-siryi-antratsyt-1kg-copet-petg-00143-ua",
+       "sku": "CoPET (PETg) 00143"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/anthracite_gray-228x228.webp"
+    },
+    {
+     "name": "темне зелене яблуко",
+     "hex": ["#02c10a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-temne-zelene-iabluko-1kg-copet-petg-00312-ua",
+       "sku": "CoPET (PETg) 00312"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/dark_green _apple-228x228.webp"
+    },
+    {
+     "name": "темно-сірий",
+     "hex": ["#182c32"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-temno-sirij-1kg-uk",
+       "sku": "CoPET (PETg) 00041"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_dark-grey-228x228.webp"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#592eb9"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-fioletovyi-1kg-ua",
+       "sku": "CoPET (PETg) 00710"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_violet_boze-228x228.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#f60603"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-chervonij-uk",
+       "sku": "CoPET (PETg) 0007"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_red-228x228.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#151919"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-chornij-1kg-uk",
+       "sku": "CoPET (PETg) 00011"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_bleck-228x228.webp"
+    }
+   ]
+  },
+  {
+   "id": "boze-petg-clear",
+   "name": "PETG Clear",
+   "material": "PETG",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [245, 260],
+    "bedTemp": [70, 80],
+    "speed": [30, 80],
+    "cooling": "small-parts",
+    "density": 1.25,
+    "tensile": 50,
+    "elongation": 24,
+    "youngModulus": 1920,
+    "flexuralModulus": 1980,
+    "flexuralStrength": 76,
+    "impactUnnotched": 104,
+    "maxUseTemp": 70
+   },
+   "specSource": "https://boze.com.ua/copet-petg-prozoryi-1kg-ua",
+   "colors": [
+    {
+     "name": "прозорий",
+     "hex": ["#e9f0ea"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-prozoryi-1kg-ua",
+       "sku": "CoPET (PETg) 00710"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_transparent-228x228.webp"
+    }
+   ]
+  },
+  {
+   "id": "boze-petg-metallic",
+   "name": "PETG Metallic",
+   "material": "PETG",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [245, 260],
+    "bedTemp": [70, 80],
+    "speed": [30, 80],
+    "cooling": "small-parts",
+    "density": 1.25,
+    "tensile": 50,
+    "elongation": 24,
+    "youngModulus": 1920,
+    "flexuralModulus": 1980,
+    "flexuralStrength": 76,
+    "impactUnnotched": 104,
+    "maxUseTemp": 70
+   },
+   "specSource": "https://boze.com.ua/copet-petg-siryi-metalik-1kg-ua",
+   "colors": [
+    {
+     "name": "сірий металік",
+     "hex": ["#626b6c"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-siryi-metalik-1kg-ua",
+       "sku": "CoPET (PETg) GM2309"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_grey_metal-228x228.webp"
+    }
+   ]
+  },
+  {
+   "id": "boze-petg-neon",
+   "name": "PETG Neon",
+   "material": "PETG",
+   "series": "Neon",
+   "specs": {
+    "nozzleTemp": [245, 260],
+    "bedTemp": [70, 80],
+    "speed": [30, 80],
+    "cooling": "small-parts",
+    "density": 1.25,
+    "tensile": 50,
+    "elongation": 24,
+    "youngModulus": 1920,
+    "flexuralModulus": 1980,
+    "flexuralStrength": 76,
+    "impactUnnotched": 104,
+    "maxUseTemp": 70
+   },
+   "specSource": "https://boze.com.ua/copet-petg-chervonyi-neon-1kg-ua",
+   "colors": [
+    {
+     "name": "жовтий неон",
+     "hex": ["#b5d501"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-zhovtyi-neon-1kg-ua",
+       "sku": "CoPET (PETg) 01210"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/yellow_lemon_-228x228.webp"
+    },
+    {
+     "name": "рожевий неон",
+     "hex": ["#fa0236"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-rozhevyi-neon-1kg-ua",
+       "sku": "CoPET (PETg) 04810"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg__pink_neon-228x228.webp"
+    },
+    {
+     "name": "червоний неон",
+     "hex": ["#e71408"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/copet-petg-chervonyi-neon-1kg-ua",
+       "sku": "CoPET (PETg) 09710"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg__red_neon__2-228x228.webp"
+    }
+   ]
+  },
+  {
+   "id": "boze-pla",
+   "name": "PLA",
+   "material": "PLA",
+   "series": null,
+   "specs": {
+    "density": 1.25,
+    "tensileXY": 34.8,
+    "flexuralStrength": 94.2,
+    "flexuralModulus": 3040,
+    "impact": 5.62,
+    "elongation": 30,
+    "maxUseTemp": 40
+   },
+   "specSource": "https://boze.com.ua/pla-bezh-1kg-plab0014-ua",
+   "specNote": "Температур і швидкості друку на сторінках немає, лише властивості матеріалу",
+   "colors": [
+    {
+     "name": "бежевий",
+     "hex": ["#dcd394"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-bezh-1kg-plab0014-ua",
+       "sku": "PLAB0014"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_begh_boze-228x228.webp"
+    },
+    {
+     "name": "блакитний",
+     "hex": ["#194cce"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-blakitnij-uk",
+       "sku": "PLA0034"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/blue-228x228.webp"
+    },
+    {
+     "name": "білий",
+     "hex": ["#f3f3ed"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-bilij-uk",
+       "sku": "PLA0004"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_white_boze-228x228.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#f5d108"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/PLA-YELLOW-UK",
+       "sku": "PLA0003"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/yellow_561-228x228.webp"
+    },
+    {
+     "name": "жовтий банан",
+     "hex": ["#e9bd07"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-zhovtyi-banan-1kg-pla0204-ua",
+       "sku": "PLA0204"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_banana-228x228.webp"
+    },
+    {
+     "name": "жовтий кремовий",
+     "hex": ["#ede680"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-zhovtyi-kremovyi-1kg-pla0104-ua",
+       "sku": "PLA0104"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/ кремовий PLA-2-228x228.webp"
+    },
+    {
+     "name": "жовтий місячний",
+     "hex": ["#fd9a05"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-temno-zhovtij-uk",
+       "sku": "PLA0003"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_yelow_boze-228x228.webp"
+    },
+    {
+     "name": "зелене яблуко",
+     "hex": ["#9bd752"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-zelenij-uk-1",
+       "sku": "PLA0010"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/gren-228x228.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#139128"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-zelenij-uk",
+       "sku": "PLA0011"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/gren3-228x228.webp"
+    },
+    {
+     "name": "зелений мілітарі",
+     "hex": ["#578529"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-MILITARI-GREEN-uk",
+       "sku": "PLA0011"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/gren2-228x228.webp"
+    },
+    {
+     "name": "золото",
+     "hex": ["#c87a13"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-zolotyi-1kg-pla0804-ua",
+       "sku": "PLA0804"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_gold2-228x228.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#633b27"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-korichnovij-uk-1",
+       "sku": "PLA00019"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/brown2-228x228.webp"
+    },
+    {
+     "name": "коричневий койот",
+     "hex": ["#835740"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-korichnovij-uk",
+       "sku": "PLA0009"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/brown-228x228.webp"
+    },
+    {
+     "name": "ніжно-рожевий",
+     "hex": ["#f4a9c2"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-nizhno-rozhevyi-1kg-ua",
+       "sku": "PLA01SR4"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/soft_pink-228x228.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#fc9108"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-pomaranchevij-uk",
+       "sku": "PLA0094"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/orange-228x228.webp"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#d3368e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-PINK-uk",
+       "sku": "PLA0007"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pink-228x228.webp"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#a7b1a4"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-svitlo-siryi-1kg-ua",
+       "sku": "PLALG0204"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/light_gray_pla_boze3d-228x228.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#0b63cc"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-synii-1kg-pla0034-ua",
+       "sku": "PLA00034"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_blue_2-228x228.webp"
+    },
+    {
+     "name": "синій морський",
+     "hex": ["#3bb7ba"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-synii-morskyi-1kg-ua",
+       "sku": "PLANBG003"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_blue_sea_glitter-228x228.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#919290"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/PLA-grey-uk",
+       "sku": "PLA0006"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/grey-228x228.webp"
+    },
+    {
+     "name": "темне зелене яблуко",
+     "hex": ["#04da54"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-temne-zelene-iabluko-1kg-pla0020-ua",
+       "sku": "PLA0020"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_grin2-228x228.webp"
+    },
+    {
+     "name": "темно-помаранчевий",
+     "hex": ["#d43a06"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-temno-pomaranchevyi-1kg-ua",
+       "sku": "PLADO0904"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/darck_orang_pla_boze3d-228x228.webp"
+    },
+    {
+     "name": "темно-синій",
+     "hex": ["#3a3ed3"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-temno-synii-1kg-pla00145-ua",
+       "sku": "PLA00145"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_blue-228x228.webp"
+    },
+    {
+     "name": "темно-сірий",
+     "hex": ["#182c32"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-temno-siryi-1kg-ua",
+       "sku": "PLA15004"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/petg_dark-grey-228x228.webp"
+    },
+    {
+     "name": "темно-червоний",
+     "hex": ["#f80402"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-temno-chervonij-1kg-uk",
+       "sku": "PLA1804"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/dark_red-228x228.webp"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#4f358d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-VIOLET-uk",
+       "sku": "PLA00015"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/violet-228x228.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#d23a26"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-chervonui-uk",
+       "sku": "PLA0001"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/red-228x228.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#2e2d2f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-chornyi-1kg-pla0005-ua",
+       "sku": "PLA0005"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/bleck-228x228.webp"
+    }
+   ]
+  },
+  {
+   "id": "boze-pla-glitter",
+   "name": "PLA Glitter",
+   "material": "PLA",
+   "series": "Glitter",
+   "specs": {
+    "density": 1.25,
+    "tensileXY": 34.8,
+    "flexuralStrength": 94.2,
+    "flexuralModulus": 3040,
+    "impact": 5.62,
+    "elongation": 30,
+    "maxUseTemp": 40
+   },
+   "specSource": "https://boze.com.ua/pla-chornyi-hliter-1kg-ua",
+   "specNote": "Температур і швидкості друку на сторінках немає, лише властивості матеріалу",
+   "colors": [
+    {
+     "name": "зелений глітер",
+     "hex": ["#133b31"],
+     "hexSource": "photo",
+     "finish": "sparkle",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-zelenyi-hliter-1kg-ua",
+       "sku": "PLAGG001"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_grin_gliter-228x228.webp"
+    },
+    {
+     "name": "чорний глітер",
+     "hex": ["#2d302e"],
+     "hexSource": "photo",
+     "finish": "sparkle",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-chornyi-hliter-1kg-ua",
+       "sku": "PLAGB002"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_bleck_gliter-228x228.webp"
+    }
+   ]
+  },
+  {
+   "id": "boze-pla-glow",
+   "name": "PLA Glow",
+   "material": "PLA",
+   "series": "Glow",
+   "specs": {
+    "density": 1.25,
+    "tensileXY": 34.8,
+    "flexuralStrength": 94.2,
+    "flexuralModulus": 3040,
+    "impact": 5.62,
+    "elongation": 30,
+    "maxUseTemp": 40
+   },
+   "specSource": "https://boze.com.ua/pla-synii-liuministsentnyi-1kg-plabl001-ua",
+   "specNote": "Температур і швидкості друку на сторінках немає, лише властивості матеріалу",
+   "colors": [
+    {
+     "name": "зелений люмінесцентний",
+     "hex": ["#cbcb9a"],
+     "hexSource": "photo",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-zelenyi-liuministsentnyi-1kg-ua",
+       "sku": "PLAGL001"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_luminofor_zelenui_-228x228.webp"
+    },
+    {
+     "name": "синій люмінесцентний",
+     "hex": ["#cbcc9a"],
+     "hexSource": "photo",
+     "finish": "glow",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-synii-liuministsentnyi-1kg-plabl001-ua",
+       "sku": "PLABL001"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_luminofor_sunii_-228x228.webp"
+    }
+   ]
+  },
+  {
+   "id": "boze-pla-marble",
+   "name": "PLA Marble",
+   "material": "PLA",
+   "series": "Marble",
+   "specs": {
+    "density": 1.25,
+    "tensileXY": 34.8,
+    "flexuralStrength": 94.2,
+    "flexuralModulus": 3040,
+    "impact": 5.62,
+    "elongation": 30,
+    "maxUseTemp": 40
+   },
+   "specSource": "https://boze.com.ua/pla-bilyi-mramor-1kg-ua",
+   "specNote": "Температур і швидкості друку на сторінках немає, лише властивості матеріалу",
+   "colors": [
+    {
+     "name": "білий мармур",
+     "hex": ["#f1f3ef"],
+     "hexSource": "photo",
+     "finish": "marble",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-bilyi-mramor-1kg-ua",
+       "sku": "PLA00W4"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_white_mram-228x228.webp"
+    }
+   ]
+  },
+  {
+   "id": "boze-pla-metallic",
+   "name": "PLA Metallic",
+   "material": "PLA",
+   "series": "Metallic",
+   "specs": {
+    "density": 1.25,
+    "tensileXY": 34.8,
+    "flexuralStrength": 94.2,
+    "flexuralModulus": 3040,
+    "impact": 5.62,
+    "elongation": 30,
+    "maxUseTemp": 40
+   },
+   "specSource": "https://boze.com.ua/pla-fioletovyi-perlystyi-1kg-ua",
+   "specNote": "Температур і швидкості друку на сторінках немає, лише властивості матеріалу",
+   "colors": [
+    {
+     "name": "сірий металік",
+     "hex": ["#616a6b"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-siryi-metalik-1kg-ua",
+       "sku": "PLAGM003"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_grey_metal_-228x228.webp"
+    },
+    {
+     "name": "фіолетовий перлистий",
+     "hex": ["#6a549b"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-fioletovyi-perlystyi-1kg-ua",
+       "sku": "PLAFP027"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_fioletova_perluna-228x228.webp"
+    }
+   ]
+  },
+  {
+   "id": "boze-pla-neon",
+   "name": "PLA Neon",
+   "material": "PLA",
+   "series": "Neon",
+   "specs": {
+    "density": 1.25,
+    "tensileXY": 34.8,
+    "flexuralStrength": 94.2,
+    "flexuralModulus": 3040,
+    "impact": 5.62,
+    "elongation": 30,
+    "maxUseTemp": 40
+   },
+   "specSource": "https://boze.com.ua/pla-zhovtyi-lymon-1kg-pla006894-ua",
+   "specNote": "Температур і швидкості друку на сторінках немає, лише властивості матеріалу",
+   "colors": [
+    {
+     "name": "жовтий неон",
+     "hex": ["#b5d501"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-zhovtyi-lymon-1kg-pla006894-ua",
+       "sku": "PLA006894"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/yellow_lemon_-228x228.webp"
+    }
+   ]
+  },
+  {
+   "id": "boze-pla-silk",
+   "name": "PLA Silk",
+   "material": "PLA",
+   "series": "Silk",
+   "specs": {
+    "density": 1.25,
+    "tensileXY": 34.8,
+    "flexuralStrength": 94.2,
+    "flexuralModulus": 3040,
+    "impact": 5.62,
+    "elongation": 30,
+    "maxUseTemp": 40
+   },
+   "specSource": "https://boze.com.ua/pla-bilyi-perlystyi-1kg-plaswp0015-ua",
+   "specNote": "Температур і швидкості друку на сторінках немає, лише властивості матеріалу",
+   "colors": [
+    {
+     "name": "блакитний",
+     "hex": ["#4689d0"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-silk-blakytnyi-1kg-ua",
+       "sku": "PLASB0014"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/silk_blue_boze-228x228.webp"
+    },
+    {
+     "name": "бронза",
+     "hex": ["#6c413f"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-silk-bronza-1kg-ua",
+       "sku": "PLAS0004"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_silk_bronz_2-228x228.webp"
+    },
+    {
+     "name": "білий перлистий",
+     "hex": ["#eff5f0"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-bilyi-perlystyi-1kg-plaswp0015-ua",
+       "sku": "PLASWP0015"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/silk_bilui_perlustui-228x228.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#dcca03"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-silk-zhovtyi-1kg-ua",
+       "sku": "PLASLY05"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/silk_yelow_boze-1-228x228.webp"
+    },
+    {
+     "name": "золото",
+     "hex": ["#cb9f0f"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-SILK-GOLD-uk",
+       "sku": "PLA0003"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/silk_gold_boze-228x228.webp"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#fc5676"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-silk-rozhevyi-1kg-ua",
+       "sku": "PLASP0015"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/silk_pink_boze-228x228.webp"
+    },
+    {
+     "name": "рожево-червоний",
+     "hex": ["#c94343"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-silk-rozhevo-chervonyi-1kg-ua",
+       "sku": "PLASPR071"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_pinck_silk-228x228.webp"
+    },
+    {
+     "name": "світло-зелений",
+     "hex": ["#6abe25"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-silk-svitlozelenii-1kg-ua",
+       "sku": "PLASLG0016"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/silk_svitlozelenui-228x228.webp"
+    },
+    {
+     "name": "срібло",
+     "hex": ["#7a8e9c"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-silk-sribnyi-1kg-ua",
+       "sku": "PLASC0074"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/pla_silver_silk-228x228.webp"
+    },
+    {
+     "name": "сірий графіт",
+     "hex": ["#57666b"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-silk-siryi-hrafit-1kg-pla0003-ua",
+       "sku": "PLASSG0017"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/silk_sirui_grafit-228x228.webp"
+    },
+    {
+     "name": "темно-зелений",
+     "hex": ["#0d793d"],
+     "hexSource": "photo",
+     "finish": "silk",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://boze.com.ua/pla-silk-temno-zelenyi-1kg-ua",
+       "sku": "PLASDG0015"
+      }
+     ],
+     "photo": "https://boze.com.ua/image/cache/webp/catalog/+plastuk/silk_dark_green-228x228.webp"
+    }
+   ]
+  }
+ ]
+}

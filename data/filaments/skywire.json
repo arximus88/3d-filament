@@ -1,0 +1,1664 @@
+{
+ "brand": "SkyWire",
+ "storeId": "skywire",
+ "site": "https://skywire.com.ua/",
+ "country": "UA",
+ "checkedAt": "2026-12-31",
+ "lines": [
+  {
+   "id": "skywire-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [230, 250],
+    "bedTemp": [70, 85],
+    "fan": [30, 50],
+    "drying": {
+     "temp": [60, 65],
+     "hours": [6, 8]
+    }
+   },
+   "specSource": "https://skywire.com.ua/plastyk-petg-ta-jogo-osoblyvosti/",
+   "specNote": "Орієнтовні режими зі статей виробника; на сторінках товарів їх немає",
+   "colors": [
+    {
+     "name": "болотяний хакі",
+     "code": "010",
+     "hex": ["#545f50"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-bolotyanyj-haki-010/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-bolotyanyj-haki-010-2-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-bolotyanyj-haki-010/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-bolotyanyj-haki-010-2-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-bolotyanyj-haki-010-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-bolotyanyj-haki-010-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-bolotyanyj-haki-010-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-bolotyanyj-haki-010-3-kg-bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/12/petg-bolotianyi-khaki-010-3kg-kotushka.webp"
+    },
+    {
+     "name": "білий",
+     "code": "01",
+     "hex": ["#f2f1f0"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-bilyj-01-5/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-1-kg-bil-01-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-bilyj-01-5/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-1-kg-grafitovyj-01-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-bilyj-01-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-bilyj-01-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-bilyj-01-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-bilyj-01-3-kg-bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13081-bilyj.webp"
+    },
+    {
+     "name": "графіт",
+     "code": "04",
+     "hex": ["#3a3e45"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-grafitovyj-04-5/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-1-kg-grafitovyj-04-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-grafitovyj-04-5/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-1-kg-grafitovyj-04-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-grafitovyj-04-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-grafitovyj-04-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-grafitovyj-04-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-grafitovyj-04-3-kg-bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13085-petg_petdzh_grafit_3kg_kotushka-1.webp"
+    },
+    {
+     "name": "жовтий",
+     "code": "08",
+     "hex": ["#efd402"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-yaskravo-zhovtyj-08-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-yaskravo-zhovtyj-08-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-yaskravo-zhovtyj-08-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-yaskravo-zhovtyj-08-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-yaskravo-zhovtyj-08/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-yaskravo-zhovtyj-08-2-3-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-yaskravo-zhovtyj-08/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-yaskravo-zhovtyj-08-2-3-kg-bez-katushky-1"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/14294-petdzh-1-kg-zhovtyj-na-plastyku_fajnal-1.webp"
+    },
+    {
+     "name": "капучино",
+     "code": "022",
+     "hex": ["#aa977f"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-kapuchyno-022/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-kapuchyno-022-katushkoyu-1kg"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-kapuchyno-022/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-kapuchyno-022-refill-universal-1kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/10/petg-cappuccino-022-spool.webp"
+    },
+    {
+     "name": "каштановий",
+     "code": "013",
+     "hex": ["#693620"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-nutella-012-5/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-kashtanovyj-13-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-nutella-012-5/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-kashtanovyj-13-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-nutella-012/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-kashtanovyj-13-2-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-nutella-012/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-kashtanovyj-13-2-3-kg-bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/14291-petdzh-1-kg-kashtan-na-plastyku_fajnal-1.webp"
+    },
+    {
+     "name": "койот",
+     "code": "05",
+     "hex": ["#847246"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-kojot-05/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-kojot-05-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-kojot-05/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-kojot-05-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-kojot-05-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-kojot-05-2-3-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-kojot-05-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-kojot-05-2-3-kg-bez-katushky-1"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13087-pla_kojot_3kg_kotushka-1.webp"
+    },
+    {
+     "name": "ляльковий",
+     "code": "021",
+     "hex": ["#fb1a84"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-lyalkovyj-021/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg&#8211;lyal-021-katushkoyu-1-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-lyalkovyj-021/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg&#8211;lyal-021-bez-kotushky-universal-1-kg-1-1"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/14410-lyalkovyj-1.webp"
+    },
+    {
+     "name": "сигнальний лайм",
+     "code": "017",
+     "hex": ["#b7e912"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-sygnalnyj-lajm-017/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-sygnalnyj-17-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-sygnalnyj-lajm-017/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-sygnalnyj-lajm-017-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/14300-petdzh-1-kg-sygnalnyj-lajm-na-plastyku_fajnal-2.webp"
+    },
+    {
+     "name": "синій",
+     "code": "09",
+     "hex": ["#0157e9"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-synij-09/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-synij-09-2-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-synij-09/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-synij-09-2-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-synij-09-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-synij-09-3-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-synij-09-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-synij-09-3-kg-bez-katushky-1"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/14311-pla_petdzh_cynij_3kg_kotushka-1.webp"
+    },
+    {
+     "name": "слонова кістка",
+     "code": "07",
+     "hex": ["#d9cebb"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-slonova-kistka-bone-07-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-slonova-kistka-bone-07-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-slonova-kistka-bone-07-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-slonova-kistka-bone-07-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-slonova-kistka-bone-07/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-slonova-kistka-bone-07-2-3-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-slonova-kistka-bone-07/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-slonova-kistka-bone-07-2-3-kg-bez-katushky-1"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/14305-petdzh-slonova-kistka-1-kg-na-kot.webp"
+    },
+    {
+     "name": "смарагдовий",
+     "code": "018",
+     "hex": ["#017b44"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-smaragdovyj-018/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg&#8211;smaragdovyj-18-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-smaragdovyj-018/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-smaragdovyj-018-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-smaragdovyj-018-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg&#8211;smaragdovyj-18-kg-z-katushkoyu-2"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-smaragdovyj-018-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-smaragdovyj-018-bez-kotushky-universal-1-kg-2"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/14314-petedzh-3-kg-smaragd.webp"
+    },
+    {
+     "name": "титановий сірий",
+     "code": "020",
+     "hex": ["#817c82"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-tytanovyj-siryj-020/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg&#8211;tit-020-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-tytanovyj-siryj-020/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg&#8211;tit-020-bez-kotushky-universal-1-kg-1"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-tytanovyj-siryj-020-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg&#8211;tit-020-katushkoyu-2"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-tytanovyj-siryj-020-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg&#8211;tit-020-bez-kotushky-universal-1-kg-2"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/14313-petdzh-tytanovyj-3-kg-kot.webp"
+    },
+    {
+     "name": "фіолетовий",
+     "code": "015",
+     "hex": ["#7050b1"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-fioletovyj-015-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "kopiyafilament-petg-fioletovyj-15-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-fioletovyj-015-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "kopiyafilament-petg-fioletovyj-15-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-fioletovyj-015/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-fioletovyj-15-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-fioletovyj-015/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-fioletovyj-15-3-kg-bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/10/petg-purple-015-spool.webp"
+    },
+    {
+     "name": "червоний",
+     "code": "014",
+     "hex": ["#d21919"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-chervonyj-014-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-chervonyj-14-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-chervonyj-014-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-chervonyj-14-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-chervonyj-014/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-chervonyj-14-2-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-chervonyj-014/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-chervonyj-14-2-3-kg-bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/14303-petdzh-1-kg-chervonyj-na-plastyku_fajnal-1.webp"
+    },
+    {
+     "name": "чорний",
+     "code": "02",
+     "hex": ["#20201f"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-chornyj-02-5/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-1-kg-chornyj-02-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-chornyj-02-5/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-1-kg-chornyj-02-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-chornyj-02/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-chornyj-02-3-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-chornyj-02/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-chornyj-02-3-kg-bez-katushky-1"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/14304-petdzh-1-kg-chornyj-na-plastyku_fajnal-1.webp"
+    }
+   ]
+  },
+  {
+   "id": "skywire-petg-clear",
+   "name": "PETG Clear",
+   "material": "PETG",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [230, 250],
+    "bedTemp": [70, 85],
+    "fan": [30, 50],
+    "drying": {
+     "temp": [60, 65],
+     "hours": [6, 8]
+    }
+   },
+   "specSource": "https://skywire.com.ua/plastyk-petg-ta-jogo-osoblyvosti/",
+   "specNote": "Орієнтовні режими зі статей виробника; на сторінках товарів їх немає",
+   "colors": [
+    {
+     "name": "прозорий",
+     "code": "05",
+     "hex": ["#eeecea"],
+     "hexSource": "render",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-prozoryj-05/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-prozoryj-05-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-prozoryj-05/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-prozoryj-05-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-petg-prozoryj-05-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-prozoryj-05-2-3-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-prozoryj-05-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-petg-prozoryj-05-2-3-kg-bez-katushky-1"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13089-prozoryj.webp"
+    }
+   ]
+  },
+  {
+   "id": "skywire-petg-neon",
+   "name": "PETG Neon",
+   "material": "PETG",
+   "series": "Neon",
+   "specs": {
+    "nozzleTemp": [230, 250],
+    "bedTemp": [70, 85],
+    "fan": [30, 50],
+    "drying": {
+     "temp": [60, 65],
+     "hours": [6, 8]
+    }
+   },
+   "specSource": "https://skywire.com.ua/plastyk-petg-ta-jogo-osoblyvosti/",
+   "specNote": "Орієнтовні режими зі статей виробника; на сторінках товарів їх немає",
+   "colors": [
+    {
+     "name": "неоновий яблучний",
+     "code": "016",
+     "hex": ["#76e910"],
+     "hexSource": "render",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-neonovyj-yabluchnyj-016/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-neonovyj-yabluchnyj-16-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-neonovyj-yabluchnyj-016/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-neonovyj-yabluchnyj-016-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/14297-petdzh-1-kg-neonovyj-yabluchnyj-na-plastyku_fajnal-1.webp"
+    },
+    {
+     "name": "персиковий неон",
+     "code": "019",
+     "hex": ["#fe2532"],
+     "hexSource": "render",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-petg-persykovyj-neon-019/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg&#8211;spersykovyj-neon-19-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-petg-persykovyj-neon-019/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-petg-persykovyj-neon-019-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/14298-petdzh-1-kg-persykovyj-neon-na-plastyku_fajnal-2.webp"
+    }
+   ]
+  },
+  {
+   "id": "skywire-petg-transition",
+   "name": "PETG Transition",
+   "material": "PETG",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [240, 270],
+    "bedTemp": [50, 70],
+    "speed": [40, 300],
+    "cooling": "small-parts",
+    "drying": {
+     "temp": [60, 65],
+     "hours": [6, 8]
+    },
+    "maxUseTemp": 40
+   },
+   "specSource": "https://skywire.com.ua/product/perehidnyj-petg-1-kg/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal",
+   "specNote": "Для звичайного PETG виробник радить 230–250 °C і стіл 70–85 °C. Сушіння — зі статті виробника",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/perehidnyj-petg-1-kg/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu",
+       "sku": "perehidnyj-petg-1-kg-z-kotushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/perehidnyj-petg-1-kg/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal",
+       "sku": "perehidnyj-petg-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/perehidnyj-petg-3-kg/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu",
+       "sku": "perehidnyj-petg-1-kg-z-kotushkoyu-1"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/perehidnyj-petg-3-kg/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal",
+       "sku": "perehidnyj-petg-1-kg-1"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/11320-perehid.webp"
+    }
+   ]
+  },
+  {
+   "id": "skywire-pla-transition",
+   "name": "PLA Transition",
+   "material": "PLA",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [200, 240],
+    "bedTemp": [50, 70],
+    "speed": [50, 300],
+    "cooling": "on",
+    "drying": {
+     "temp": [45, 55],
+     "hours": [4, 6]
+    },
+    "maxUseTemp": 40
+   },
+   "specSource": "https://skywire.com.ua/product/perehidnyj-pla-1-kg/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal",
+   "specNote": "Сушіння — зі статті виробника",
+   "colors": [
+    {
+     "name": "перехідний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/perehidnyj-pla-1-kg/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu",
+       "sku": "perehidnyj-pla-1-kg-z-kotushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/perehidnyj-pla-1-kg/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal",
+       "sku": "perehidnyj-pla-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/perehidnyj-pla-3-kg/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu",
+       "sku": "perehidnyj-pla-1-kg-z-kotushkoyu-1"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/perehidnyj-pla-3-kg/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal",
+       "sku": "perehidnyj-pla-3-kg-1"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/11320-perehid.webp"
+    }
+   ]
+  },
+  {
+   "id": "skywire-pla-plus",
+   "name": "PLA+",
+   "material": "PLA+",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [200, 240],
+    "bedTemp": [50, 70],
+    "drying": {
+     "temp": [45, 55],
+     "hours": [4, 6]
+    },
+    "resin": "NatureWorks Ingeo"
+   },
+   "specSource": "https://skywire.com.ua/pla-metallic-metalevyj-filament-skywire/",
+   "specNote": "Швидкість — «до 300 мм/с». Сушіння — зі статті виробника",
+   "colors": [
+    {
+     "name": "блакитний",
+     "code": "040",
+     "hex": ["#438beb"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-blakytnyj-040/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-blakytnyj-040-z-kotushkoyu-1-kg"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-blakytnyj-040/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-blakytnyj-040-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-blakytnyj-040-kotushka.webp"
+    },
+    {
+     "name": "бургунді",
+     "code": "028",
+     "hex": ["#7b1529"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-burgundi-028/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-burgundi-028-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-burgundi-028/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-burgundi-028-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-pla-burgundi-028-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-burgundi-028-1-kg-z-katushkoyu-1-1"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-burgundi-028-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-burgundi-028-1-kg-bez-katushky-1-1"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13112-fajnal-burgundi-2.webp"
+    },
+    {
+     "name": "білий",
+     "code": "01",
+     "hex": ["#f1f1f1"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-bilyj-01-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-bilyj-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-bilyj-01-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-bilyj-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-pla-bilyj-01-5/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-bilyj-01-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-bilyj-01-5/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-bilyj-01-3-kg-bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13044-pla_bilyj1kgnakot-2.webp"
+    },
+    {
+     "name": "волошковий",
+     "code": "033",
+     "hex": ["#838dc1"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-voloshkovyj-033/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-voloshkovyj-033-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-voloshkovyj-033/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-voloshkovyj-033-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13022-voloshkovyj.webp"
+    },
+    {
+     "name": "гелловін",
+     "code": "023",
+     "hex": ["#f8490b"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-gellovin-023/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-gellovin-023-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-gellovin-023/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-gellovin-023-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13023-gellovin.webp"
+    },
+    {
+     "name": "глибока бірюза",
+     "code": "031",
+     "hex": ["#078f9e"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-glyboka-biryuza-031-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-glyboka-biryuza-028-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-glyboka-biryuza-031-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-glyboka-biryuza-028-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13033-pla-glyboka-biryuza-1.webp"
+    },
+    {
+     "name": "графіт",
+     "code": "03",
+     "hex": ["#4f5357"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-grafitovyj-03-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-grafitovyj-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-grafitovyj-03-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-grafitovyj-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-pla-grafitovyj-03-5/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-grafitovyj-03-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-grafitovyj-03-5/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-grafitovyj-03-3-kg-bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13024-grafitovyj-1.webp"
+    },
+    {
+     "name": "згущене молоко",
+     "code": "021",
+     "hex": ["#d8c0a4"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-zgushhene-moloko-021-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-zgushhene-moloko-021-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-zgushhene-moloko-021-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-zgushhene-moloko-021-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13025-zgushhenka-1.webp"
+    },
+    {
+     "name": "зефірний рожевий",
+     "code": "024",
+     "hex": ["#d7a5be"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-zefirnyj-rozhevyj-024/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-zefirnyj-rozhevyj-024-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-zefirnyj-rozhevyj-024/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-zefirnyj-rozhevyj-024-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13026-zefirnyj-rozhevyj.webp"
+    },
+    {
+     "name": "камуфляжний хакі",
+     "code": "037",
+     "hex": ["#74796c"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-kamuflyazhnyj-haki-037/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-komuflyazhnyj-haki-037-z-katushkoyu-1-kg"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-kamuflyazhnyj-haki-037/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-komuflyazhnyj-haki-037-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-pla-kamuflyazhnyj-haki-037-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-kamuflyazhnyj-haki-037&#8211;z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-kamuflyazhnyj-haki-037-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-kamuflyazhnyj-haki-037&#8211;bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13114-fajnal-kamuflyazhnyj_3kg_kot-1.webp"
+    },
+    {
+     "name": "карміновий",
+     "code": "027",
+     "hex": ["#94051e"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-karminovyj-027/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-karminovyj-027-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-karminovyj-027/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-karminovyj-027-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13034-pla-karmin.webp"
+    },
+    {
+     "name": "лимонний",
+     "code": "038",
+     "hex": ["#f2cd05"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-lymonnyj-038/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-lymonnyj-038-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-lymonnyj-038/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-lymonnyj-038-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13076-petdzh_zhovtyj-1.webp"
+    },
+    {
+     "name": "небесний блакитний",
+     "code": "030",
+     "hex": ["#72cee5"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-nebesnyj-blakytnyj-030/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-nebesnyj-blakytnyj-030-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-nebesnyj-blakytnyj-030/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-nebesnyj-blakytnyj-030-1kg-bez-katushky-universal"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13029-nebesnyj-blakytnyj.webp"
+    },
+    {
+     "name": "нутелла",
+     "code": "12",
+     "hex": ["#6d4332"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-nutella-12-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-nutella-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-nutella-12-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-nutella-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-pla-nutella-12-5/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-nutella-12-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-nutella-12-5/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-nutella-12-3-kg-bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13031-nutella.webp"
+    },
+    {
+     "name": "роял",
+     "code": "026",
+     "hex": ["#8f6231"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-royal-026/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-royal-026-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-royal-026/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-royal-026-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13105-royal.webp"
+    },
+    {
+     "name": "сапфір",
+     "code": "035",
+     "hex": ["#0235c4"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-sapfir-035/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-sapfir-035-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-sapfir-035/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-sapfir-035-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13035-pla-sapfir.webp"
+    },
+    {
+     "name": "смарагдовий",
+     "code": "07",
+     "hex": ["#05633a"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-smaragdovyj-07-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-smaragdovyj-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-smaragdovyj-07-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-smaragdovyj-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-pla-smaragdovyj-07/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-smaragdovyj-07-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-smaragdovyj-07/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-smaragdovyj-07-3-kg-bez-katushky-1"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13047-smaragdovyj-1.webp"
+    },
+    {
+     "name": "соняшниковий",
+     "code": "039",
+     "hex": ["#e7ac06"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-sonyashnykovyj-039/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-sonyashnykovyj-039-z-kotushkoyu-1-kg"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-sonyashnykovyj-039/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-sonyashnykovyj-039-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-sonyashnykovyj-039-kotushka.webp"
+    },
+    {
+     "name": "сірий",
+     "code": "016",
+     "hex": ["#a6aab2"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-siryj-016-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-klasychnyj-siryj-016-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-siryj-016-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-klasychnyj-siryj-016-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-pla-siryj-016-5/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-siryj-016-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-siryj-016-5/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-siryj-016-3-kg-bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13037-pla-siryj.webp"
+    },
+    {
+     "name": "темний фіолетовий",
+     "code": "05",
+     "hex": ["#321d4e"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-temnyj-fioletovyj-05/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-chorno-synij-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-temnyj-fioletovyj-05/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-chorno-synij-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13039-pla-temnyj-fioletovyj.webp"
+    },
+    {
+     "name": "тілесний",
+     "code": "022",
+     "hex": ["#c99789"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-tilesnyj-022-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "pla-tilesnyj-022-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-tilesnyj-022-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "pla-tilesnyj-022-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13040-pla-tilesnyj.webp"
+    },
+    {
+     "name": "тіффані",
+     "code": "029",
+     "hex": ["#4cc2c8"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-tiffani-029/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-tiffani-029-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-tiffani-029/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-tiffani-029-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13048-tifani.webp"
+    },
+    {
+     "name": "фіалковий",
+     "code": "034",
+     "hex": ["#8d70d1"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-fialkovyj-034/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-fialkovyj-034-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-fialkovyj-034/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-fialkovyj-034-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13049-fialka.webp"
+    },
+    {
+     "name": "хакі",
+     "code": "017",
+     "hex": ["#3b4235"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-haki-017-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-haki-017-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-haki-017-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-haki-017-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-pla-haki-017-5/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-haki-017-2-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-haki-017-5/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-haki-017-2-3-kg-bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13041-pla-haki.webp"
+    },
+    {
+     "name": "цегляний",
+     "code": "11",
+     "hex": ["#a1512f"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-czeglyanyj-11/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-czeglyanyj-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-czeglyanyj-11/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-czeglyanyj-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13042-pla-czeglyanyj.webp"
+    },
+    {
+     "name": "червоний",
+     "code": "041",
+     "hex": ["#db1f1b"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-chervonyj-041/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-chervonyj-041-z-kotushkoyu-1-kg"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-chervonyj-041/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-chervonyj-041-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-chervonyj-041-kotushka.webp"
+    },
+    {
+     "name": "чорний",
+     "code": "02",
+     "hex": ["#2e2a26"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-chornyj-02-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-chornyj-1-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-chornyj-02-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-chornyj-bez-kotushky-universal-1-kg"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-pla-chornyj-02-5/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-chornyj-02-3-kg-z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-chornyj-02-5/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-chornyj-02-3-kg-bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13043-pla-chornyj_1kg_na_kot.webp"
+    },
+    {
+     "name": "ягідний",
+     "code": "025",
+     "hex": ["#cd143e"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-yagidnyj-025/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-yagidnyj-025-2-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-yagidnyj-025/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-yagidnyj-025-2-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13050-yagidnyj.webp"
+    },
+    {
+     "name": "яскравий салатовий",
+     "code": "036",
+     "hex": ["#8bb331"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-yaskravyj-salatovyj-036/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-yaskravyj-salatovyj-036-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-yaskravyj-salatovyj-036/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-yaskravyj-salatovyj-036-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13051-yaskravyj-salatovyj.webp"
+    }
+   ]
+  },
+  {
+   "id": "skywire-pla-plus-clear",
+   "name": "PLA+ Clear",
+   "material": "PLA+",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [200, 240],
+    "bedTemp": [50, 70],
+    "drying": {
+     "temp": [45, 55],
+     "hours": [4, 6]
+    },
+    "resin": "NatureWorks Ingeo"
+   },
+   "specSource": "https://skywire.com.ua/pla-metallic-metalevyj-filament-skywire/",
+   "specNote": "Швидкість — «до 300 мм/с». Сушіння — зі статті виробника",
+   "colors": [
+    {
+     "name": "прозорий",
+     "code": "032",
+     "hex": ["#eeecea"],
+     "hexSource": "render",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-prozoryj-032/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-yagidnyj-025-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-prozoryj-032/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-yagidnyj-025-1kg-bez-katushky-universal"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://skywire.com.ua/product/filament-pla-prozoryj-032-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-prozoryj-032&#8211;z-katushkoyu"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-prozoryj-032-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-pid-rozbirni-kotushky-sunlu&attribute_pa_vaga=3-kg",
+       "sku": "filament-pla-prozoryj-032&#8211;bez-katushky"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13089-prozoryj.webp"
+    }
+   ]
+  },
+  {
+   "id": "skywire-pla-plus-marble",
+   "name": "PLA+ Marble",
+   "material": "PLA+",
+   "series": "Marble",
+   "specs": {
+    "nozzleTemp": [200, 240],
+    "bedTemp": [50, 70],
+    "drying": {
+     "temp": [45, 55],
+     "hours": [4, 6]
+    },
+    "resin": "NatureWorks Ingeo"
+   },
+   "specSource": "https://skywire.com.ua/pla-metallic-metalevyj-filament-skywire/",
+   "specNote": "Швидкість — «до 300 мм/с». Сушіння — зі статті виробника",
+   "colors": [
+    {
+     "name": "білий мармур",
+     "code": "020",
+     "hex": ["#f1f0f2"],
+     "hexSource": "render",
+     "finish": "marble",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/filament-pla-bilyj-marmur-020/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-bilyj-marmur-020-1-kg-z-katushkoyu-1"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/filament-pla-bilyj-marmur-020/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "filament-pla-bilyj-marmur-020-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13032-pla-bilyj-marmur-1kgnakotjpg-1.webp"
+    }
+   ]
+  },
+  {
+   "id": "skywire-pla-plus-metallic",
+   "name": "PLA+ Metallic",
+   "material": "PLA+",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [200, 240],
+    "bedTemp": [50, 70],
+    "drying": {
+     "temp": [45, 55],
+     "hours": [4, 6]
+    },
+    "resin": "NatureWorks Ingeo"
+   },
+   "specSource": "https://skywire.com.ua/pla-metallic-metalevyj-filament-skywire/",
+   "specNote": "Швидкість — «до 300 мм/с». Сушіння — зі статті виробника",
+   "colors": [
+    {
+     "name": "антрацитовий",
+     "code": "003",
+     "hex": ["#313034"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/pla-metallic-antratsytovyj-003/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "pla-metallic-antratsytovyj-003-z-kotushkoyu-1-kg"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/pla-metallic-antratsytovyj-003/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "pla-metallic-antratsytovyj-003-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-metallic-antratsytovyj-003-refil-i-vaza.webp"
+    },
+    {
+     "name": "бірюзово-зелений перламутр",
+     "code": "0003",
+     "hex": ["#0b847b"],
+     "hexSource": "render",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/pla-biryuzovo-zelenyj-perlamutr-0003/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "pla-biryuzovo-zelenyj-perlamutr-0003-z-kotushkoyu-1-kg"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/pla-biryuzovo-zelenyj-perlamutr-0003/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "pla-biryuzovo-zelenyj-perlamutr-0003-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-biryuzovo-zelenyj-perlamutr-0003-kotushka.webp"
+    },
+    {
+     "name": "малиновий перламутр",
+     "code": "0001",
+     "hex": ["#bf274f"],
+     "hexSource": "render",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/pla-silk-malynovyj-perlamutr-0001-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "pla-silk-malynovyj-perlamutr-0001-2-z-kotushkoyu-1-kg"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/pla-silk-malynovyj-perlamutr-0001-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "pla-silk-malynovyj-perlamutr-0001-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13036-pla-silk-malynovyj-perlamutr.webp"
+    },
+    {
+     "name": "молочний перламутр",
+     "code": "0002",
+     "hex": ["#cbc1b8"],
+     "hexSource": "render",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/pla-silk-molochnyj-perlamutr-0002-2/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "pla-silk-molochnyj-perlamutr-0002-2-z-kotushkoyu-1-kg"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/pla-silk-molochnyj-perlamutr-0002-2/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "pla-silk-molochnyj-perlamutr-0002-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/07/13046-silk-molochnyj-perlamutr.webp"
+    },
+    {
+     "name": "смарагдовий",
+     "code": "001",
+     "hex": ["#438457"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/pla-metallic-smaragdovyj-001/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "pla-metallic-smaragdovyj-001-z-kotushkoyu-1-kg"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/pla-metallic-smaragdovyj-001/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "pla-metallic-smaragdovyj-001-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-silk-smaragdovyj-perlamutr-0003-refil-i-vaza.webp"
+    },
+    {
+     "name": "сталево-синій",
+     "code": "002",
+     "hex": ["#3356a9"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/pla-metallic-stalevo-synij-002/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "pla-metallic-stalevo-synij-002-z-kotushkoyu-1-kg"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/pla-metallic-stalevo-synij-002/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "pla-metallic-stalevo-synij-002-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-metallic-stalevo-synij-002-vaza-v7.webp"
+    },
+    {
+     "name": "індиго",
+     "code": "004",
+     "hex": ["#4a557b"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 1,
+       "url": "https://skywire.com.ua/product/pla-metallic-indygo-004/?attribute_pa_z-kotushkoyu-chy-bez=z-kotushkoyu&attribute_pa_vaga=1-kg",
+       "sku": "pla-metallic-indygo-004-z-kotushkoyu-1-kg"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://skywire.com.ua/product/pla-metallic-indygo-004/?attribute_pa_z-kotushkoyu-chy-bez=bez-kotushky-universal&attribute_pa_vaga=1-kg",
+       "sku": "pla-metallic-indygo-004-bez-kotushky-universal-1-kg"
+      }
+     ],
+     "photo": "https://skywire.com.ua/wp-content/uploads/2026/12/pla-metallic-indygo-004-refil-i-vaza.webp"
+    }
+   ]
+  }
+ ]
+}

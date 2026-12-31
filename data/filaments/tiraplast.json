@@ -1,0 +1,1584 @@
+{
+ "brand": "Тірапласт",
+ "storeId": "tiraplast",
+ "site": "https://tiraplast.com.ua/",
+ "country": "UA",
+ "checkedAt": "2026-12-31",
+ "lines": [
+  {
+   "id": "tiraplast-abs",
+   "name": "ABS",
+   "material": "ABS",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [230, 250],
+    "bedTemp": [95, 110],
+    "speed": [40, 60],
+    "fan": [0, 15],
+    "enclosure": "recommended",
+    "maxUseTemp": 90
+   },
+   "specSource": "https://tiraplast.com.ua/product/abs-plastyk-1-75-mm-chervonyj-065-kg/",
+   "specNote": "На сторінках окремих кольорів сопло від 220 або 225 °C, стіл від 90 °C",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f9f5e5"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.65,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-abs-065-kg-bilyj-do-3d-pryntera-2/",
+       "sku": "24683"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/11/bilyj-abs-065.jpg"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#9a9a9a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.65,
+       "url": "https://tiraplast.com.ua/product/abs-plastyk-1-75-mm-siryj-065-kg/",
+       "sku": "24549"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/11/siryj-abs-065.jpg"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#555232"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.65,
+       "url": "https://tiraplast.com.ua/product/abs-plastyk-1-75-mm-haki-065-kg/",
+       "sku": "24560"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/11/haki-abs065.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#dc0e13"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.65,
+       "url": "https://tiraplast.com.ua/product/abs-plastyk-1-75-mm-chervonyj-065-kg/",
+       "sku": "25455"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/11/chervonyj-abs-065.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#353232"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.65,
+       "url": "https://tiraplast.com.ua/product/abs-plastik-1-75-mm-065-kg-chornyj/",
+       "sku": "24539"
+      },
+      {
+       "weightKg": 2.5,
+       "url": "https://tiraplast.com.ua/product/abs-plastik-1-75-mm-25-kg-chornyj/",
+       "sku": "25106"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/08/chornyy_petg.png"
+    }
+   ]
+  },
+  {
+   "id": "tiraplast-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [220, 245],
+    "bedTemp": [70, 85],
+    "speed": [40, 80],
+    "fan": [20, 50]
+   },
+   "specSource": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-petg-1-75-mm-1-kg-rozhevyj/",
+   "specNote": "На двох сторінках рефілів інше: сопло 225–245 °C, стіл 65–80 °C",
+   "colors": [
+    {
+     "name": "блакитний",
+     "hex": ["#3594bd"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-biryuzovyj-do-3d-pryntera/",
+       "sku": "25319"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-1-kg-blakytnyj-do-3d-pryntera/",
+       "sku": "25328"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-blakytnyj/",
+       "sku": "25322"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/refil-petg-175-3kg-blue/",
+       "sku": "25402"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/08/blakytnyj-petedzh.jpg"
+    },
+    {
+     "name": "бордовий",
+     "hex": ["#691717"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-bordovyj-do-3d-pryntera-2/",
+       "sku": "25320"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-1-kg-bordovyj-do-3d-pryntera/",
+       "sku": "25329"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-bordovyj-do-3d-pryntera/",
+       "sku": "25323"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/refil-petg-175-3kg-bordo/",
+       "sku": "25401"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/08/bordo-petedzh.jpg"
+    },
+    {
+     "name": "білий",
+     "hex": ["#f1f1f1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-bilyj-do-3d-pryntera/",
+       "sku": "24629"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/petg-plastyk-1-75-mm-bilyj-refil-1-kg-tiraplast/",
+       "sku": "25219"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-bilyj-do-3d-pryntera/",
+       "sku": "25068"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/petg-refil-1-75-mm-3-kg-bilyj-bez-kotushky/",
+       "sku": "25356"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/08/bilyy_pets.png"
+    },
+    {
+     "name": "бірюзовий",
+     "hex": ["#127993"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-biryuzovyj-do-3d-pryntera-2/",
+       "sku": "25318"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-1-kg-biryuzovyj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25327"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-biryuzovyj-do-3d-pryntera/",
+       "sku": "25325"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/08/byryuzovyj.jpg"
+    },
+    {
+     "name": "графіт",
+     "hex": ["#4c4b4e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-grafit-do-3d-pryntera/",
+       "sku": "25049"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-petg-1-75-mm-1-kg-grafit/",
+       "sku": "25222"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-30-kg-grafit-do-3d-pryntera/",
+       "sku": "25069"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2025/08/grafit_petg.png"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#d3bc3e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-zhovtyj-do-3d-pryntera/",
+       "sku": "24650"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-1-kg-zhovtyj-do-3d-pryntera/",
+       "sku": "25223"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-zhovtyj-do-3d-pryntera/",
+       "sku": "25070"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/07/zhovtyy_petg.png"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#126e3c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-zelenyj-do-3d-pryntera/",
+       "sku": "25047"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-1-kg-zelenyj-do-3d-pryntera/",
+       "sku": "25224"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-zelenyj-do-3d-pryntera/",
+       "sku": "25071"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/refil-petg-175-3kg-green/",
+       "sku": "25405"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2025/08/zelenyjj.png"
+    },
+    {
+     "name": "койот",
+     "hex": ["#6e5732"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-haki-do-3d-pryntera-2/",
+       "sku": "24652"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-1-kg-kojot-do-3d-pryntera/",
+       "sku": "25221"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-kojot-do-3d-pryntera/",
+       "sku": "25072"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/refil-petg-175-3kg-coyote/",
+       "sku": "25406"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2025/04/koit_petg.png"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#32221f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-korychnevyj-do-3d-pryntera/",
+       "sku": "24532"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-petg-1-75-mm-1-kg-korychnevyj/",
+       "sku": "25225"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-korychnevyj-do-3d-pryntera/",
+       "sku": "25073"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/05/korychnevyy_petg.png"
+    },
+    {
+     "name": "лайм",
+     "hex": ["#69ac1e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-lajm-do-3d-pryntera/",
+       "sku": "25317"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-1-kg-lajm-do-3d-pryntera/",
+       "sku": "25330"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/petg-plastik-1-75-mm-3-kg-laym/",
+       "sku": "25324"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/08/lajm-petedzh.jpg"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#ae6626"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-pomaranchevyj-do-3d-pryntera/",
+       "sku": "24649"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/petg-plastik-1-75-mm-pomaranchevyj-1-kg/",
+       "sku": "25228"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/petg-1-75-mm-3-kg-pomaranchevyj/",
+       "sku": "25076"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/10/pomaranczevyj_petg.jpg"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#bb7482"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-rozhevyj-do-3d-pryntera/",
+       "sku": "25048"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-petg-1-75-mm-1-kg-rozhevyj/",
+       "sku": "25229"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-rozhevyj-do-3d-pryntera/",
+       "sku": "25077"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/refil-petg-175-3kg-pink/",
+       "sku": "25412"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2025/08/rozovyy_petg-1.jpg"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#adaea8"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-svitlo-siryj-do-3d-pryntera/",
+       "sku": "25321"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-1-kg-svitlo-siryj-do-3d-pryntera/",
+       "sku": "25331"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-svitlo-siryj-do-3d-pryntera/",
+       "sku": "25326"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-petg-1-75-mm-3-kg-svitlo-siryj-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25413"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/07/svitlo-siryj.jpg"
+    },
+    {
+     "name": "синій",
+     "hex": ["#2c70c9"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-synij-do-3d-pryntera/",
+       "sku": "24651"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-1-kg-synij-do-3d-pryntera/",
+       "sku": "25230"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-synij-do-3d-pryntera-2/",
+       "sku": "25079"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/refil-petg-175-3kg-blue-2/",
+       "sku": "25415"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/07/syniy_petg.png"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#586069"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-siryj-do-3d-pryntera/",
+       "sku": "24530"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-siryi-1kg-tiraplast/",
+       "sku": "25218"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-siryj-do-3d-pryntera/",
+       "sku": "25078"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastik-dlya-3d-printera-refill-petg-1-75-mm-3-kg-siryi/",
+       "sku": "25446"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/05/siryy_pla.png"
+    },
+    {
+     "name": "темно-зелений",
+     "hex": ["#29484d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-temno-zelenyj-do-3d-pryntera/",
+       "sku": "24533"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-1-kg-temno-zelenyj-do-3d-pryntera/",
+       "sku": "25232"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-temno-zelenyj-do-3d-pryntera/",
+       "sku": "25066"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/05/temno-zelenyy_petg.png"
+    },
+    {
+     "name": "тілесний",
+     "hex": ["#d1baa3"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-tilesnyj-do-3d-pryntera/",
+       "sku": "25118"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-10-kg-tilesnyj-do-3d-pryntera/",
+       "sku": "25231"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-tilesnyj-do-3d-pryntera-2/",
+       "sku": "25120"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/refil-petg-175-3kg-flesh/",
+       "sku": "25416"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/03/tilesnyy_pla.png"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#58409d"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-fioletovyj-do-3d-pryntera/",
+       "sku": "25046"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-1-kg-fioletovyj-do-3d-pryntera/",
+       "sku": "25233"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-fioletovyj-do-3d-pryntera/",
+       "sku": "25080"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/refil-petg-175-3kg-purple/",
+       "sku": "25418"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2025/08/fioletovyy_petg.png"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#807f65"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-haki-do-3d-pryntera/",
+       "sku": "24561"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-10-kg-haki-do-3d-pryntera-2/",
+       "sku": "25220"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-haki-do-3d-pryntera/",
+       "sku": "25081"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/refil-petg-175-3kg-khaki/",
+       "sku": "25419"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/05/khaki_petg.png"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#a42b23"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-chervonyj-do-3d-pryntera/",
+       "sku": "24653"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-1-kg-chervonyj-do-3d-pryntera/",
+       "sku": "25226"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-chervonyj-do-3d-pryntera/",
+       "sku": "25074"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/refil-petg-175-3kg-red/",
+       "sku": "25408"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/07/chervonyy_petg-1.png"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#353232"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-chornyj-do-3d-pryntera/",
+       "sku": "24529"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-10-kg-chornyj-do-3d-pryntera/",
+       "sku": "25211"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-chornyj-do-3d-pryntera/",
+       "sku": "25082"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-refill-petg-1-75-mm-3-kg-chornyj-tiraplast/",
+       "sku": "25316"
+      },
+      {
+       "weightKg": 5,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-petg-1-75-mm-5-kg-chornyj/",
+       "sku": "25294"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/08/chornyy_petg.png"
+    }
+   ]
+  },
+  {
+   "id": "tiraplast-petg-clear",
+   "name": "PETG Clear",
+   "material": "PETG",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [220, 245],
+    "bedTemp": [70, 85],
+    "speed": [40, 80],
+    "fan": [20, 50]
+   },
+   "specSource": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-petg-1-75-mm-1-kg-rozhevyj/",
+   "specNote": "На двох сторінках рефілів інше: сопло 225–245 °C, стіл 65–80 °C",
+   "colors": [
+    {
+     "name": "прозорий",
+     "hex": ["#e7e9f4"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-075-kg-prozoryj-do-3d-pryntera/",
+       "sku": "24531"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-petg-1-75-mm-1-kg-prozoryj/",
+       "sku": "25227"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-prozoryj-do-3d-pryntera/",
+       "sku": "25067"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/05/prozoryy_petg.png"
+    }
+   ]
+  },
+  {
+   "id": "tiraplast-petg-transition",
+   "name": "PETG Transition",
+   "material": "PETG",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [220, 245],
+    "bedTemp": [70, 85],
+    "speed": [40, 80],
+    "fan": [20, 50]
+   },
+   "specSource": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-petg-1-75-mm-1-kg-rozhevyj/",
+   "specNote": "На двох сторінках рефілів інше: сопло 225–245 °C, стіл 65–80 °C",
+   "colors": [
+    {
+     "name": "перехідний кольоровий",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-perehidnyj-kolorovyj-do-3d-pryntera/",
+       "sku": "25107"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/12/kolrovyj-petedzh.jpg"
+    },
+    {
+     "name": "перехідний темний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-petg-3-kg-perehidnyj-kolorovyj-do-3d-pryntera-2/",
+       "sku": "25108"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/12/temnyj-perehidnyj.jpg"
+    }
+   ]
+  },
+  {
+   "id": "tiraplast-pla",
+   "name": "PLA",
+   "material": "PLA",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [190, 220],
+    "bedTemp": [50, 65],
+    "speed": [40, 100],
+    "fan": [100, 100]
+   },
+   "specSource": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-laim-3kg-tiraplast/",
+   "colors": [
+    {
+     "name": "бузковий",
+     "hex": ["#9963a5"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-buzkovyi-tiraplast/",
+       "sku": "25038"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-pla-1-75-mm-1-kg-buzkovyj-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25443"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-buzkovyj-do-3d-pryntera/",
+       "sku": "25099"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/pla-buzkovyj.jpg"
+    },
+    {
+     "name": "білий",
+     "hex": ["#f1f1f1"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-bilyj-do-3d-pryntera/",
+       "sku": "24929"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-pla-1-75-mm-1-kg-bilyj-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25313"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-bilyj-do-3d-pryntera/",
+       "sku": "25102"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-rozhevyj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25447"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/08/bilyy_pets.png"
+    },
+    {
+     "name": "бірюзовий",
+     "hex": ["#09567f"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-biryuzovyi-tiraplast/",
+       "sku": "25062"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-1-kg-biryuzovyj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25387"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-biryuzovyj-do-3d-pryntera/",
+       "sku": "25085"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-3-kg-biryuzovyj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25448"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/byryuzovyj_pla.jpg"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#e4bf02"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-zhovtyj-do-3d-pryntera/",
+       "sku": "24928"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-1-kg-zhovtyj-do-3d-pryntera/",
+       "sku": "25357"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-zhovtyj-do-3d-pryntera/",
+       "sku": "25086"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-3-kg-zhovtyj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25449"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/zhovtyj_pla.jpg"
+    },
+    {
+     "name": "капучино",
+     "hex": ["#784c22"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-kapuchyno-do-3d-pryntera/",
+       "sku": "25278"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-1-kg-kojot-do-3d-pryntera/",
+       "sku": "25354"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-30-kg-kapuchyno-do-3d-pryntera/",
+       "sku": "25279"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-3-kg-kapuchyno-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25450"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/07/refil-pla-kapuchino.png"
+    },
+    {
+     "name": "койот",
+     "hex": ["#785e47"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-kojot-tiraplast/",
+       "sku": "24934"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-kojot-1kg-tiraplast/",
+       "sku": "25396"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-kojot-do-3d-pryntera/",
+       "sku": "25087"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/kojot-pla.jpg"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#231717"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-korychnevyi-tiraplast/",
+       "sku": "24939"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-korychnevyi-1kg-tiraplast/",
+       "sku": "25348"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-korychnevyj-do-3d-pryntera/",
+       "sku": "25088"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/korychnevyj-pla.jpg"
+    },
+    {
+     "name": "лайм",
+     "hex": ["#7ecc4c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-laim-tiraplast/",
+       "sku": "25037"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-laim-1kg-tiraplast/",
+       "sku": "25389"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-laim-3kg-tiraplast/",
+       "sku": "25094"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/lajm-pla.jpg"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#de6e1a"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/pla-1-75-mm-075-kg-pomaranchevyj/",
+       "sku": "24932"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-1-kg-pomaranchevyj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25355"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-pomaranchevyj-do-3d-pryntera/",
+       "sku": "25092"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/pomaranchevyj_pla.jpg"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#c31b3e"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-rozovyj-do-3d-pryntera/",
+       "sku": "25036"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-1-kg-rozhevyj-do-3d-pryntera/",
+       "sku": "25360"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-rozhevyj-do-3d-pryntera/",
+       "sku": "25093"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2025/05/rozovyj-pla.jpg"
+    },
+    {
+     "name": "синій",
+     "hex": ["#013b9c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-synij-do-3d-pryntera/",
+       "sku": "24935"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-1-kg-synij-do-3d-pryntera/",
+       "sku": "25361"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-synij-do-3d-pryntera/",
+       "sku": "25096"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/synij_pla.jpg"
+    },
+    {
+     "name": "слонова кістка",
+     "hex": ["#eacf8c"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-slonova-kistka-tiraplast/",
+       "sku": "25061"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-slonova-kistka-1kg-tiraplast/",
+       "sku": "25393"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-slonova-kistka-do-3d-pryntera/",
+       "sku": "25084"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/slonova-kistka.jpg"
+    },
+    {
+     "name": "срібло",
+     "hex": ["#646269"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-sriblo-tiraplast/",
+       "sku": "25277"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-1-kg-sriblo-do-3d-pryntera/",
+       "sku": "25353"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-sriblo-do-3d-pryntera/",
+       "sku": "25276"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-3-kg-sriblo-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25452"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/05/sriblo-pla.jpg"
+    },
+    {
+     "name": "сталевий сірий",
+     "hex": ["#7f8796"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-stalevyj-siryj-do-3d-pryntera/",
+       "sku": "25423"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-1-kg-stalevyj-siryj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25425"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-stalevyj-siryj-do-3d-pryntera/",
+       "sku": "25428"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-3-kg-stalevyj-siryj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25429"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/11/stalevyj-siryj-pla.jpg"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#616066"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-siryi-tiraplast/",
+       "sku": "24933"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-1-kg-siryj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25385"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-siryj-do-3d-pryntera/",
+       "sku": "25095"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/siryj.jpg"
+    },
+    {
+     "name": "темно-зелений",
+     "hex": ["#256446"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-temno-zelenyj-do-3d-pryntera/",
+       "sku": "24936"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-1-kg-temno-zelenyj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25349"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-temno-zelenyj-do-3d-pryntera/",
+       "sku": "25097"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2025/08/temno-zelenyy_pla.png"
+    },
+    {
+     "name": "темно-фіолетовий",
+     "hex": ["#3d2679"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-temno-fioletovyi-tiraplast/",
+       "sku": "25060"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-1-kg-temno-fioletovyj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25441"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-temno-fioletovyj-do-3d-pryntera/",
+       "sku": "25098"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/gemini_generated_image_d72hand72hand72h.jpg"
+    },
+    {
+     "name": "тілесний",
+     "hex": ["#d8aa95"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-tilesnyi-tiraplast/",
+       "sku": "24940"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-tilesnyi-1kg-tiraplast/",
+       "sku": "25391"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-tilesnyi-3kg-tiraplast/",
+       "sku": "25090"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/gemini_generated_image_196gzd196gzd196g.jpg"
+    },
+    {
+     "name": "фіолетовий",
+     "hex": ["#412487"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-fioletovyj-do-3d-pryntera/",
+       "sku": "25432"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-fioletovyi-1kg-tiraplast/",
+       "sku": "25435"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-fioletovyj-do-3d-pryntera/",
+       "sku": "25437"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-pla-1-75-mm-3-kg-temno-fioletovyjzavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25436"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/fioletovyj_pla.jpg"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#5d4f33"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-haki-do-3d-pryntera/",
+       "sku": "24937"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-1-kg-haki-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25397"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-haki-do-3d-pryntera/",
+       "sku": "25100"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/11/haky-pla.jpg"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#bb2625"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-chervonyj-kistka-do-3d-pryntera/",
+       "sku": "24938"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-1-kg-chervonyj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25400"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-chervonyj-do-3d-pryntera/",
+       "sku": "25089"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-3-kg-chervonyj-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25451"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/10/chervonyj-pla.jpg"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#353232"],
+     "hexSource": "photo",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-chornyj-do-3d-pryntera/",
+       "sku": "24930"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-pla-1-75-mm-1-kg-choornyjzavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25376"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-chornyj-do-3d-pryntera/",
+       "sku": "25101"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-30-kg-chornyj-do-3d-pryntera-2/"
+      },
+      {
+       "weightKg": 3,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/refil-pla-1-75-mm-plastyk-3-kg-chornyj-tiraplasta/",
+       "sku": "25445"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2024/08/chornyy_petg.png"
+    }
+   ]
+  },
+  {
+   "id": "tiraplast-pla-clear",
+   "name": "PLA Clear",
+   "material": "PLA",
+   "series": "Clear",
+   "specs": {
+    "nozzleTemp": [190, 220],
+    "bedTemp": [50, 65],
+    "speed": [40, 100],
+    "fan": [100, 100]
+   },
+   "specSource": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-laim-3kg-tiraplast/",
+   "colors": [
+    {
+     "name": "прозорий",
+     "hex": ["#fff0d5"],
+     "hexSource": "photo",
+     "finish": "translucent",
+     "clear": "full",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-prozoryj-do-3d-pryntera/",
+       "sku": "25243"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-pla-1-75-mm-1-kg-prozoryj-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25382"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-prozoryj-do-3d-pryntera/",
+       "sku": "25245"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/05/prozoryy_pla-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "tiraplast-pla-metallic",
+   "name": "PLA Metallic",
+   "material": "PLA",
+   "series": "Metallic",
+   "specs": {
+    "nozzleTemp": [190, 220],
+    "bedTemp": [50, 65],
+    "speed": [40, 100],
+    "fan": [100, 100]
+   },
+   "specSource": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-laim-3kg-tiraplast/",
+   "colors": [
+    {
+     "name": "перламутр фуксія",
+     "hex": ["#6b1227"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-perlamutr-fuksiya-do-3d-pryntera/",
+       "sku": "25273"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-refill-pla-1-kg-perlamutr-fuksiya-do-3d-pryntera-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25351"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-perlamutr-fuksiya-do-3d-pryntera/",
+       "sku": "25272"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/05/perlamutr-fuksiya_pla.png"
+    },
+    {
+     "name": "перламутр фіолет",
+     "hex": ["#3c314e"],
+     "hexSource": "photo",
+     "finish": "metal",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-perlamutr-fiolet-do-3d-pryntera/",
+       "sku": "25270"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-dlya-3d-pryntera-refil-pla-1-75-mm-1-kg-perlamutr-fiolet-zavantazhte-fajl-dlya-samostijnogo-druku-kotushky-tilky-dlya-kotushok-tiraplast/",
+       "sku": "25350"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-perlamutr-fiolet-do-3d-pryntera/",
+       "sku": "25271"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/05/perlamutr-fiolet_pla.png"
+    }
+   ]
+  },
+  {
+   "id": "tiraplast-pla-neon",
+   "name": "PLA Neon",
+   "material": "PLA",
+   "series": "Neon",
+   "specs": {
+    "nozzleTemp": [190, 220],
+    "bedTemp": [50, 65],
+    "speed": [40, 100],
+    "fan": [100, 100]
+   },
+   "specSource": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-laim-3kg-tiraplast/",
+   "colors": [
+    {
+     "name": "неоновий лайм",
+     "hex": ["#79b24f"],
+     "hexSource": "photo",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 0.75,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-075-kg-neonovyj-lajm-do-3d-pryntera/",
+       "sku": "25274"
+      },
+      {
+       "weightKg": 1,
+       "refill": true,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-1-kg-neonovyj-lajm-do-3d-pryntera/",
+       "sku": "25352"
+      },
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-neonovyj-lajm-do-3d-pryntera/",
+       "sku": "25275"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/05/neonovyy-laym_pla.png"
+    }
+   ]
+  },
+  {
+   "id": "tiraplast-pla-transition",
+   "name": "PLA Transition",
+   "material": "PLA",
+   "series": "Transition",
+   "specs": {
+    "nozzleTemp": [190, 220],
+    "bedTemp": [50, 65],
+    "speed": [40, 100],
+    "fan": [100, 100]
+   },
+   "specSource": "https://tiraplast.com.ua/product/pla-plastik-1-75-mm-laim-3kg-tiraplast/",
+   "colors": [
+    {
+     "name": "перехідний кольоровий",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastik-filament-1-75-mm-pla-3-kg-perekhidnyi-kolorovyi/",
+       "sku": "25263"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/12/perehidnyj-kolorovyj.jpg"
+    },
+    {
+     "name": "перехідний темний",
+     "hex": [],
+     "hexSource": "none",
+     "finish": "transition",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://tiraplast.com.ua/product/plastyk-filament-1-75-mm-pla-3-kg-perehidnyj-kolorovyj-vypadkovyj-kolir-do-3d-pryntera/",
+       "sku": "25262"
+      }
+     ],
+     "photo": "https://tiraplast.com.ua/wp-content/uploads/2026/12/temnyj-perehidnyj.jpg"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,495 @@
+{
+ "brand": "DRUKAR",
+ "storeId": "drukar",
+ "site": "https://shop.drukar.ua/",
+ "country": "UA",
+ "checkedAt": "2026-12-31",
+ "lines": [
+  {
+   "id": "drukar-petg",
+   "name": "PETG",
+   "material": "PETG",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [230, 255],
+    "bedTemp": [50, 70],
+    "speed": [40, 120],
+    "fan": [0, 100],
+    "enclosure": "no",
+    "density": 1.24
+   },
+   "specSource": "https://shop.drukar.ua/petg-black-3kg/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f1f1f0"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-white-3kg/",
+       "sku": "DRK-PETG-WE-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/17/1254x1254l80mc0/petg-white-3kg-90043514288379.webp"
+    },
+    {
+     "name": "графіт",
+     "hex": ["#3e4347"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-graphite-3kg/",
+       "sku": "DRK-PETG-GE-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/23/1254x1254l80mc0/petg-graphite-3kg-71115181634705.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#fbd007"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-yellow-3kg/",
+       "sku": "DRK-PETG-YW-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/22/1254x1254l80mc0/petg-yellow-3kg-73821790855118.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#1b6a23"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-green-3kg/",
+       "sku": "DRK-PETG-GN-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/18/1254x1254l80mc0/petg-green-3kg-12643703061106.webp"
+    },
+    {
+     "name": "койот",
+     "hex": ["#b48e5f"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-coyote-3kg/",
+       "sku": "DRK-PETG-CE-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/14/1254x1254l80mc0/petg-coyote-3kg-94455385981221.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#653c21"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-brown-3kg/",
+       "sku": "DRK-PETG-BN-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/24/1254x1254l80mc0/petg-brown-3kg-17375706868989.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#fb7109"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-orange-3kg/",
+       "sku": "DRK-PETG-OE-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/27/1254x1254l80mc0/petg-orange-3kg-28654440478855.webp"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#f58eb5"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-pink-3kg/",
+       "sku": "DRK-PETG-PK-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/25/1254x1254l80mc0/petg-pink-3kg-61823316124037.webp"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#c5c5c5"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-light-gray-3kg/",
+       "sku": "DRK-PETG-LG-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/19/1254x1254l80mc0/petg-light-gray-3kg-54779128249198.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#0937c2"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-blue-3kg/",
+       "sku": "DRK-PETG-BE-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/26/1254x1254l80mc0/petg-blue-3kg-51174997138554.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#818181"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-gray-3kg/",
+       "sku": "DRK-PETG-GY-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/16/1254x1254l80mc0/petg-gray-3kg-62245253327410.webp"
+    },
+    {
+     "name": "темно-сірий",
+     "hex": ["#5b5b5b"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-dark-gray-3kg/",
+       "sku": "DRK-PETG-DG-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/21/1254x1254l80mc0/petg-dark-gray-3kg-35470346952093.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#6d683d"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-khaki-3kg/",
+       "sku": "DRK-PETG-KI-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/15/1254x1254l80mc0/petg-khaki-3kg-26923419353875.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#e7181b"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-red-3kg/",
+       "sku": "DRK-PETG-RD-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/20/1254x1254l80mc0/petg-red-3kg-13449220040210.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#0c0c0c"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-black-3kg/",
+       "sku": "DRK-PETG-BK-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/13/1254x1254l80mc0/96664764994859.webp"
+    }
+   ]
+  },
+  {
+   "id": "drukar-petg-neon",
+   "name": "PETG Neon",
+   "material": "PETG",
+   "series": "Neon",
+   "specs": {
+    "nozzleTemp": [230, 255],
+    "bedTemp": [50, 70],
+    "speed": [40, 120],
+    "fan": [0, 100],
+    "enclosure": "no",
+    "density": 1.24
+   },
+   "specSource": "https://shop.drukar.ua/petg-fluorescent-pink-3kg/",
+   "colors": [
+    {
+     "name": "рожевий флуоресцентний",
+     "hex": ["#fb2192"],
+     "hexSource": "render",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/petg-fluorescent-pink-3kg/",
+       "sku": "DRK-PETG-FP-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/29/1254x1254l80mc0/petg-fluorescent-pink-3kg-46207529254107.webp"
+    }
+   ]
+  },
+  {
+   "id": "drukar-pla",
+   "name": "PLA",
+   "material": "PLA",
+   "series": null,
+   "specs": {
+    "nozzleTemp": [205, 220],
+    "bedTemp": [40, 60],
+    "speed": [40, 120],
+    "fan": [0, 100],
+    "enclosure": "no",
+    "density": 1.24
+   },
+   "specSource": "https://shop.drukar.ua/pla-black-3kg/",
+   "colors": [
+    {
+     "name": "білий",
+     "hex": ["#f1f1f0"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-white-3kg/",
+       "sku": "DRK-PLA-WE-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/33/1254x1254l80mc0/pla-white-3kg-54928384721355.webp"
+    },
+    {
+     "name": "графіт",
+     "hex": ["#3e4347"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-graphite-3kg/",
+       "sku": "DRK-PLA-GE-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/39/1254x1254l80mc0/pla-graphite-3kg-85431432115138.webp"
+    },
+    {
+     "name": "жовтий",
+     "hex": ["#fbd007"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-yellow-3kg/",
+       "sku": "DRK-PLA-YW-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/38/1254x1254l80mc0/pla-yellow-3kg-94916591093880.webp"
+    },
+    {
+     "name": "зелений",
+     "hex": ["#1b6a23"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-green-3kg/",
+       "sku": "DRK-PLA-GN-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/34/1254x1254l80mc0/pla-green-3kg-50341281691808.webp"
+    },
+    {
+     "name": "койот",
+     "hex": ["#b48e5f"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-coyote-3kg/",
+       "sku": "DRK-PLA-CE-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/30/1254x1254l80mc0/pla-coyote-3kg-75951139918259.webp"
+    },
+    {
+     "name": "коричневий",
+     "hex": ["#653c21"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-brown-3kg/",
+       "sku": "DRK-PLA-BN-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/40/1254x1254l80mc0/pla-brown-3kg-17900731638167.webp"
+    },
+    {
+     "name": "помаранчевий",
+     "hex": ["#fb7109"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-orange-3kg/",
+       "sku": "DRK-PLA-OE-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/43/1254x1254l80mc0/pla-orange-3kg-53554458421209.webp"
+    },
+    {
+     "name": "рожевий",
+     "hex": ["#f58eb5"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-pink-3kg/",
+       "sku": "DRK-PLA-PK-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/41/1254x1254l80mc0/pla-pink-3kg-50036516144297.webp"
+    },
+    {
+     "name": "світло-сірий",
+     "hex": ["#c5c5c5"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-light-gray-3kg/",
+       "sku": "DRK-PLA-LG-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/35/1254x1254l80mc0/pla-light-gray-3kg-53971490526282.webp"
+    },
+    {
+     "name": "синій",
+     "hex": ["#0937c2"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-blue-3kg/",
+       "sku": "DRK-PLA-BE-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/42/1254x1254l80mc0/pla-blue-3kg-47940323490902.webp"
+    },
+    {
+     "name": "сірий",
+     "hex": ["#818181"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-gray-3kg/",
+       "sku": "DRK-PLA-GY-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/32/1254x1254l80mc0/pla-gray-3kg-42916996595949.webp"
+    },
+    {
+     "name": "темно-сірий",
+     "hex": ["#5b5b5b"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-dark-gray-3kg/",
+       "sku": "DRK-PLA-DG-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/37/1254x1254l80mc0/pla-dark-gray-3kg-74217613696704.webp"
+    },
+    {
+     "name": "хакі",
+     "hex": ["#6d683d"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-khaki-3kg/",
+       "sku": "DRK-PLA-KI-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/31/1254x1254l80mc0/pla-khaki-3kg-74754159143600.webp"
+    },
+    {
+     "name": "червоний",
+     "hex": ["#e7181b"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-red-3kg/",
+       "sku": "DRK-PLA-RD-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/36/1254x1254l80mc0/pla-red-3kg-27777428633074.webp"
+    },
+    {
+     "name": "чорний",
+     "hex": ["#0c0c0c"],
+     "hexSource": "render",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-black-3kg/",
+       "sku": "DRK-PLA-BK-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/28/1254x1254l80mc0/pla-black-3kg-14748130370339.webp"
+    }
+   ]
+  },
+  {
+   "id": "drukar-pla-neon",
+   "name": "PLA Neon",
+   "material": "PLA",
+   "series": "Neon",
+   "specs": {
+    "nozzleTemp": [205, 220],
+    "bedTemp": [40, 60],
+    "speed": [40, 120],
+    "fan": [0, 100],
+    "enclosure": "no",
+    "density": 1.24
+   },
+   "specSource": "https://shop.drukar.ua/pla-fluorescent-pink-3kg/",
+   "colors": [
+    {
+     "name": "рожевий флуоресцентний",
+     "hex": ["#fb2192"],
+     "hexSource": "render",
+     "finish": "neon",
+     "packs": [
+      {
+       "weightKg": 3,
+       "url": "https://shop.drukar.ua/pla-fluorescent-pink-3kg/",
+       "sku": "DRK-PLA-FP-3000"
+      }
+     ],
+     "photo": "https://shop.drukar.ua/content/images/44/1254x1254l80mc0/pla-fluorescent-pink-3kg-25762735226642.webp"
+    }
+   ]
+  }
+ ]
+}
