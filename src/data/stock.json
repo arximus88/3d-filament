@@ -1,10 +1,10 @@
 {
-  "lastChecked": "2026-12-31T10:41:01.682Z",
+  "lastChecked": "2026-12-31T10:50:06.975Z",
   "companies": {
     "lbl-corp": {
       "PLA": "in",
       "PETG": "in",
-      "checkedAt": "2026-12-30T12:47:42.590Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "monofilament": {
       "PLA": "in",
@@ -21,7 +21,7 @@
       "PP": "out",
       "HIPS": "out",
       "Composite": "out",
-      "checkedAt": "2026-12-30T12:47:42.590Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "u3df": {
       "PLA": "in",
@@ -32,7 +32,7 @@
       "PCTG": "out",
       "Nylon": "out",
       "PC": "out",
-      "checkedAt": "2026-12-30T12:47:42.590Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "plexiwire": {
       "PLA": "in",
@@ -41,25 +41,25 @@
       "TPU": "in",
       "ASA": "in",
       "Nylon": "in",
-      "checkedAt": "2026-12-30T12:47:42.590Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "3dfilament": {
       "PLA": "in",
       "ABS": "out",
       "PETG": "in",
-      "checkedAt": "2026-12-30T12:47:42.590Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "pochatok-filament": {
       "PLA": "in",
       "PETG": "in",
       "PVA": "out",
-      "checkedAt": "2026-12-30T12:47:42.590Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "fainyi-3d": {
       "PLA": "in",
       "PETG": "in",
       "ABS": "unknown",
-      "checkedAt": "2026-12-30T12:47:42.590Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "polydream": {
       "ABS": "out",
@@ -69,7 +69,7 @@
       "TPU": "in",
       "Nylon": "in",
       "mABS": "in",
-      "checkedAt": "2026-12-30T12:47:42.590Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "3d4u": {
       "PLA": "in",
@@ -95,14 +95,14 @@
       "Nylon": "in",
       "ASA": "in",
       "PVA": "in",
-      "checkedAt": "2026-12-31T10:40:43.539Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "techfil": {
       "PLA": "unknown",
       "PETG": "in",
       "ABS": "in",
       "ASA": "in",
-      "checkedAt": "2026-12-30T12:47:42.590Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "ua3d": {
       "PLA": "in",
@@ -114,33 +114,33 @@
       "PC": "in",
       "TPE": "in",
       "PET": "in",
-      "checkedAt": "2026-12-31T10:33:42.904Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "armyprint": {
       "PETG": "in",
       "PETG-ESD": "in",
-      "checkedAt": "2026-12-30T12:47:42.590Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "drukar": {
       "PLA": "in",
       "PETG": "in",
-      "checkedAt": "2026-12-31T10:33:42.904Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "tiraplast": {
       "PLA": "in",
       "PETG": "in",
       "ABS": "in",
-      "checkedAt": "2026-12-31T10:33:42.904Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "skywire": {
       "PLA": "in",
       "PETG": "in",
-      "checkedAt": "2026-12-31T10:33:42.904Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     },
     "boze": {
       "PLA": "in",
       "PETG": "in",
-      "checkedAt": "2026-12-31T10:41:01.682Z"
+      "checkedAt": "2026-12-31T10:50:06.975Z"
     }
   }
 }
