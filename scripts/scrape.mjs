@@ -132,8 +132,11 @@ async function main() {
     log("dry run — nothing written");
     return;
   }
-  await writeJson(productsPath, { lastChecked: checkedAt, stats, products, errors });
-  await writeJson(stockPath, { lastChecked: checkedAt, companies: deriveStock(companies, products) });
+  // The site shows this as the date of the whole catalog, so a run of a few
+  // stores leaves it alone (each product keeps its own checkedAt).
+  const lastChecked = (ids.length && previous.lastChecked) || checkedAt;
+  await writeJson(productsPath, { lastChecked, stats, products, errors });
+  await writeJson(stockPath, { lastChecked, companies: deriveStock(companies, products) });
   log(`wrote ${path.relative(root, productsPath)}, ${path.relative(root, stockPath)}`);
   // Реєстр опублікованих SEO-сторінок поповнюється з щойно записаних даних
   // (імпорт саме тут: catalog.ts читає products.json під час завантаження).
