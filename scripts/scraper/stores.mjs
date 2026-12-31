@@ -12,6 +12,9 @@ import { scrapeMonofilament } from "./adapters/monofilament.mjs";
 import { scrapeJsonLd } from "./adapters/jsonld.mjs";
 import { scrapeArmyprint } from "./adapters/armyprint.mjs";
 import { scrapePrestashop } from "./adapters/prestashop.mjs";
+import { scrapeWooCommerce } from "./adapters/woocommerce.mjs";
+import { scrapeBoze } from "./adapters/boze.mjs";
+import { scrapeArtline } from "./adapters/artline.mjs";
 
 export const STORES = [
   // ---- Horoshop ----------------------------------------------------------
@@ -59,6 +62,31 @@ export const STORES = [
     ],
   },
 
+  {
+    // B2B shop of the maker; without a partner login it shows retail prices.
+    id: "drukar",
+    adapter: scrapeHoroshop,
+    brand: "DRUKAR",
+    base: "https://shop.drukar.ua",
+    productPath: /\/[a-z0-9-]*(?:pla|petg)-[a-z0-9-]+\//,
+    categories: [
+      { url: "/pla/", material: "PLA" },
+      { url: "/petg/", material: "PETG" },
+    ],
+  },
+
+  // ---- WooCommerce (Store API) -------------------------------------------
+  { id: "tiraplast", adapter: scrapeWooCommerce, brand: "Тірапласт", base: "https://tiraplast.com.ua", diameterMm: 1.75 },
+  {
+    // Every colour is sold with a spool or as a refill, at different prices.
+    id: "skywire",
+    adapter: scrapeWooCommerce,
+    brand: "SkyWire",
+    base: "https://skywire.com.ua",
+    variations: true,
+    diameterMm: 1.75,
+  },
+
   // ---- Prom.ua -----------------------------------------------------------
   { id: "u3df", adapter: scrapeProm, brand: "U3DF", base: "https://u3df.com.ua" },
   { id: "3dfilament", adapter: scrapeProm, brand: "3DFilament", base: "https://3dfilament.com.ua" },
@@ -76,6 +104,7 @@ export const STORES = [
     id: "polydream",
     adapter: scrapeJsonLd,
     brand: "Polydream",
+    diameterMm: 1.75, // only on product pages, never in names
     base: "https://polydream.com.ua",
     productPath: /\/shop\/[a-z0-9-]*plastik[a-z0-9-]*\//,
     categories: ["petg", "pla", "abs", "mabs", "asa", "tpu", "nylon", "kompozitni-materiali"].map(
@@ -114,6 +143,20 @@ export const STORES = [
     ],
   },
 
+  {
+    id: "boze",
+    adapter: scrapeBoze,
+    brand: "BOZE",
+    base: "https://boze.com.ua",
+    categories: [
+      { url: "/PLA-ua", material: "PLA" },
+      { url: "/pla-silk-ua", material: "PLA" },
+      { url: "/CoPET-PETg-ua", material: "PETG" }, // CoPET = PETG
+      { url: "/-91", material: "ABS" },
+      { url: "/-109", material: "HIPS" },
+    ],
+  },
+
   // ---- Imported brands (origin: "imported") ------------------------------
   // Shops reselling foreign filament. Their products are kept out of every
   // price summary and SEO page (see uaProducts in src/utils/catalog.ts) and
@@ -127,5 +170,30 @@ export const STORES = [
     origin: "imported",
     base: "https://3d4u.com.ua",
     categories: ["/uk/3d-materials/c6"],
+  },
+  {
+    // WooCommerce; category 649 is all filament. Only brands made abroad are
+    // taken: DSF (origin unclear) and Monofilament (scraped at the maker) are not.
+    id: "ua3d",
+    adapter: scrapeWooCommerce,
+    brand: "UA3D",
+    origin: "imported",
+    base: "https://ua3d.com.ua",
+    category: 649,
+    diameterMm: 1.75,
+    brands: {
+      "Bambu Lab": "CN", Sunlu: "CN", Kingroon: "CN", UA3D: "CN", "333 Print": "CN", Connexa: "CN", PERFEKT: "CN",
+      JABO: "CN", QIDI: "CN", TRONXY: "CN", Anycubic: "CN", Polymaker: "CN", Eryone: "CN", Inslogic: "CN",
+      Prusa: "CZ", Spectrum: "PL",
+    },
+  },
+  {
+    id: "artline",
+    adapter: scrapeArtline,
+    brand: "Artline",
+    origin: "imported",
+    base: "https://artline.ua",
+    brandPages: ["creality", "bambu-lab", "elegoo", "esun"],
+    brands: { Creality: "CN", "Bambu Lab": "CN", ELEGOO: "CN", eSUN: "CN" },
   },
 ];

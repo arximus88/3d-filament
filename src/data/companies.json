@@ -184,6 +184,7 @@
     "id": "ua3d",
     "name": "UA3D",
     "type": "shop",
+    "assortment": "mixed",
     "city": "Дніпро",
     "url": "https://ua3d.com.ua/",
     "materials": ["PLA", "PETG", "ABS"],
@@ -203,5 +204,53 @@
     "socials": { "telegram": "https://t.me/ArmyPrint", "instagram": "https://www.instagram.com/armyprint2026" },
     "minOrder": "15 кг — коробка з 5 котушок по 3 кг, кольори можна комбінувати",
     "description": "Армія Друк — український виробник філаменту для 3D-друку з високоякісної європейської полімерної гранули, з багатоступеневим сушінням та контролем якості на всіх етапах виробництва. Наш філамент забезпечує стабільну екструзію, високу міжшарову адгезію, точність геометрії нитки та повторюваність результатів друку, що особливо важливо для масштабного промислового виробництва та потреб оборонного сектору. Для військових та гуртових замовників передбачені спеціальні цінові умови."
+  },
+  {
+    "id": "drukar",
+    "name": "DRUKAR",
+    "type": "manufacturer",
+    "assortment": "ua_only",
+    "city": "Україна",
+    "url": "https://shop.drukar.ua/",
+    "materials": ["PLA", "PETG"],
+    "phone": "+380 93 803-23-34",
+    "socials": { "telegram": "https://t.me/drukarUA" },
+    "description": "Виробник PLA та PETG для серійного друку, котушки по 3 кг. Продає юрособам і ФОП; у каталозі — роздрібні ціни, гуртові після реєстрації."
+  },
+  {
+    "id": "tiraplast",
+    "name": "Тірапласт",
+    "type": "manufacturer",
+    "assortment": "ua_only",
+    "city": "Білгород-Дністровський",
+    "url": "https://tiraplast.com.ua/",
+    "materials": ["PLA", "PETG", "ABS"],
+    "phone": "+380 50 386-00-52, +380 50 207-39-27",
+    "socials": { "instagram": "https://www.instagram.com/tiraplast/" },
+    "description": "Філамент компанії «Гемопласт», виробника виробів із полімерів: котушки по 1 і 3 кг та рефіли."
+  },
+  {
+    "id": "skywire",
+    "name": "SkyWire",
+    "type": "manufacturer",
+    "assortment": "ua_only",
+    "city": "Львів",
+    "url": "https://skywire.com.ua/",
+    "materials": ["PLA", "PETG"],
+    "phone": "+380 98 824-08-08",
+    "socials": { "telegram": "https://t.me/epoxymart_skywire", "instagram": "https://www.instagram.com/skywire.ua/" },
+    "description": "Львівський виробник PLA+ та PETG: 1 і 3 кг, на котушці або рефіл під котушки Sunlu й Bambu Lab."
+  },
+  {
+    "id": "boze",
+    "name": "BOZE",
+    "type": "manufacturer",
+    "assortment": "ua_only",
+    "city": "Мостиська",
+    "url": "https://boze.com.ua/",
+    "materials": ["PLA", "PETG"],
+    "phone": "+38 098 093-86-68",
+    "socials": { "telegram": "https://t.me/Boze_3D", "instagram": "https://www.instagram.com/boze3_d/" },
+    "description": "Виробник філаменту з Мостиськ на Львівщині: PLA, PLA Silk та CoPET (PETG), котушки по 1 кг."
   }
 ]

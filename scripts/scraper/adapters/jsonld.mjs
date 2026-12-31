@@ -7,13 +7,14 @@
 // page of a listing is read — see the Polydream note in stores.mjs.
 
 import { extractProducts } from "../jsonld.mjs";
-import { buildProduct, looksLikeFilament } from "../normalise.mjs";
+import { buildProduct, looksLikeFilament, parseSpecs } from "../normalise.mjs";
 
 /**
  * @param {object} store
  * @param {string} store.base
  * @param {Array<{ url: string, material?: string }>} store.categories
  * @param {RegExp} store.productPath   matches product paths in listings
+ * @param {number} [store.diameterMm]  the one diameter a shop sells, when names don't say it
  */
 export async function scrapeJsonLd(store, { http, log }) {
   const products = [];
@@ -42,7 +43,9 @@ export async function scrapeJsonLd(store, { http, log }) {
           if (seenOffers.has(item.url)) continue;
           seenOffers.add(item.url);
           if (!cat.material && !looksLikeFilament(item.name)) continue;
-          products.push(buildProduct(store, { ...item, material: cat.material }));
+          products.push(
+            buildProduct(store, { ...item, material: cat.material, diameterMm: parseSpecs(item.name).diameterMm ?? store.diameterMm }),
+          );
         }
       } catch (err) {
         errors.push({ url, error: String(err.message ?? err) });

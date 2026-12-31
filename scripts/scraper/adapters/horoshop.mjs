@@ -125,7 +125,8 @@ export async function scrapeHoroshop(store, { http, log }) {
         products.push(
           buildProduct(store, {
             ...md,
-            name,
+            // DRUKAR repeats the article at the end of the name.
+            name: md.sku && name.endsWith(` ${md.sku}`) ? name.slice(0, -md.sku.length - 1) : name,
             url,
             material: cat.material,
             color: parseHoroshopColor(name),

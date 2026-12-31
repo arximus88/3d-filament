@@ -30,8 +30,8 @@ export default defineConfig({
   build: { inlineStylesheets: 'always' },
   integrations: [
     sitemap({
-      // The report form is noindex, so it stays out of the sitemap too.
-      filter: (page) => !page.endsWith('/report/'),
+      // The report form is noindex; /imported-cards/ is a fragment of the home page.
+      filter: (page) => !page.endsWith('/report/') && !page.endsWith('/imported-cards/'),
       // lastmod — дата зібраних цін, і лише для сторінок, які з них
       // будуються. Статичні сторінки (/about/) lastmod не отримують: дата
       // деплою нічого не каже про їхній зміст.

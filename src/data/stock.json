@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-30T12:47:42.590Z",
+  "lastChecked": "2026-12-31T10:41:01.682Z",
   "companies": {
     "lbl-corp": {
       "PLA": "in",
@@ -86,6 +86,17 @@
       "HIPS": "out",
       "checkedAt": "2026-12-18T17:38:38.419Z"
     },
+    "artline": {
+      "PLA": "in",
+      "PETG": "in",
+      "ABS": "in",
+      "TPU": "in",
+      "PC": "in",
+      "Nylon": "in",
+      "ASA": "in",
+      "PVA": "in",
+      "checkedAt": "2026-12-31T10:40:43.539Z"
+    },
     "techfil": {
       "PLA": "unknown",
       "PETG": "in",
@@ -93,10 +104,43 @@
       "ASA": "in",
       "checkedAt": "2026-12-30T12:47:42.590Z"
     },
+    "ua3d": {
+      "PLA": "in",
+      "PETG": "in",
+      "ABS": "in",
+      "TPU": "in",
+      "ASA": "in",
+      "Nylon": "in",
+      "PC": "in",
+      "TPE": "in",
+      "PET": "in",
+      "checkedAt": "2026-12-31T10:33:42.904Z"
+    },
     "armyprint": {
       "PETG": "in",
       "PETG-ESD": "in",
       "checkedAt": "2026-12-30T12:47:42.590Z"
+    },
+    "drukar": {
+      "PLA": "in",
+      "PETG": "in",
+      "checkedAt": "2026-12-31T10:33:42.904Z"
+    },
+    "tiraplast": {
+      "PLA": "in",
+      "PETG": "in",
+      "ABS": "in",
+      "checkedAt": "2026-12-31T10:33:42.904Z"
+    },
+    "skywire": {
+      "PLA": "in",
+      "PETG": "in",
+      "checkedAt": "2026-12-31T10:33:42.904Z"
+    },
+    "boze": {
+      "PLA": "in",
+      "PETG": "in",
+      "checkedAt": "2026-12-31T10:41:01.682Z"
     }
   }
 }

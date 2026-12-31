@@ -1,0 +1,12 @@
+---
+// Cards of imported brands, fetched by the home page when the visitor turns on
+// «Показати імпортні бренди». There are more of them than Ukrainian ones, so
+// they don't weigh on the page everybody opens. A fragment, not a page: no
+// <head>, no links to it, not in the sitemap.
+import ProductCard from '../components/ProductCard.astro';
+import { allProducts, isImported } from '../utils/catalog';
+
+export const partial = true;
+---
+
+{allProducts.filter(isImported).map(p => <ProductCard product={p} />)}
