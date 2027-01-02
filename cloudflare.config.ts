@@ -1,5 +1,5 @@
 // The site is one Cloudflare Worker: the prerendered pages are its static
-// assets, and the few on-demand routes (/api/report) run in the Worker.
+// assets, and the few on-demand routes (/api/*) run in the Worker.
 // Deploy: Workers Builds runs `bun run build` and `bunx cf deploy --prebuilt`
 // on every push to main (by hand: `bun run deploy`).
 //
@@ -20,13 +20,16 @@ export default defineConfig({
       htmlHandling: 'auto-trailing-slash',
       // Unknown paths get dist/404.html with status 404, never the home page.
       notFoundHandling: '404-page',
-      // The form endpoint must reach the Worker, not the 404 page.
+      // The endpoints must reach the Worker, not the 404 page.
       runWorkerFirst: ['/api/*'],
     },
     env: {
       EMAIL: bindings.sendEmail({ allowedSenderAddresses: ['filaments@borys.app'] }),
       TURNSTILE_SECRET: bindings.secret(),
       REPORT_TO: bindings.secret(),
+      // Shop-click counter (/api/click); schema in scripts/clicks.sql.
+      CLICKS: bindings.d1({ id: 'e9e454f3-2b7f-4b1c-a2bb-bdb5a0c6a33a' }),
+      CLICK_LIMIT: bindings.rateLimit({ namespace: '4201', simple: { limit: 30, period: 60 } }),
     },
     domains: ['filaments.borys.app'],
     // One public address only: no duplicate copy of the site on workers.dev.

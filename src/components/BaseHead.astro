@@ -55,6 +55,26 @@ const {
 
 <title>{title}</title>
 
+<!-- Visit statistics: Cloudflare Web Analytics, no cookies. Only on the live
+     site. Open /#nocount to leave this browser out, /#count to undo. The
+     token is public by design. -->
+<script is:inline define:vars={{ liveHost: Astro.site.hostname }}>
+  try {
+    if (location.hash === "#nocount") localStorage.setItem("nocount", "1");
+    if (location.hash === "#count") localStorage.removeItem("nocount");
+    window.__counted = location.hostname === liveHost && !localStorage.getItem("nocount");
+  } catch (e) {
+    window.__counted = location.hostname === liveHost;
+  }
+  if (window.__counted) {
+    var s = document.createElement("script");
+    s.type = "module";
+    s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    s.dataset.cfBeacon = '{"token": "f725cd44415b451e865bfaf2243ad077"}';
+    document.head.append(s);
+  }
+</script>
+
 <!-- Prefetch same-site pages the visitor is about to open (hover / touch).
      Browsers without Speculation Rules ignore this. -->
 <script type="speculationrules" is:inline>

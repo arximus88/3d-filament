@@ -18,7 +18,7 @@ export default defineConfig({
   site: SITE,
   // Deployed as a Cloudflare Worker (cloudflare.config.ts). Every page is
   // still prerendered; only routes with `export const prerender = false`
-  // (the report form's /api/report) run in the Worker.
+  // (/api/report and /api/click) run in the Worker.
   adapter: cloudflare({
     // No astro:assets images on the site, so no Images binding.
     imageService: 'passthrough',
